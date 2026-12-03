@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-async function render(pathname = "/") {
+async function render(pathname = "/zh/") {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}-${pathname}`);
   const { default: worker } = await import(workerUrl.href);
@@ -58,8 +58,30 @@ test("server-renders the Pixkit homepage with usable and indexable content", asy
   assert.match(html, /相关工具/);
 });
 
+test("server-renders the Korean homepage with localized content", async () => {
+  const response = await render("/ko/");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /여러 이미지를, 간단하게/);
+  assert.match(html, /이미지를 여기에 끌어다 놓으세요/);
+  assert.match(html, /일괄 압축/);
+  assert.match(html, /자주 묻는 질문/);
+  assert.match(html, /관련 도구/);
+  // 语言标记由静态导出后处理修正；SSR 侧至少不该是其他语言的内容
+  assert.doesNotMatch(html, /批量图片，简单处理/);
+});
+
+test("server-renders the English homepage with localized content", async () => {
+  const response = await render("/en/");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /Many images, made simple/);
+  assert.match(html, /Drop images here/);
+  assert.match(html, /Batch Compress/);
+});
+
 test("server-renders an independent compressor page with unique intent", async () => {
-  const response = await render("/tools/batch-image-compressor");
+  const response = await render("/zh/tools/batch-image-compressor");
   assert.equal(response.status, 200);
 
   const html = await response.text();
@@ -71,8 +93,16 @@ test("server-renders an independent compressor page with unique intent", async (
   assert.match(html, /batch-image-compressor/);
 });
 
+test("server-renders the Korean compressor page with localized content", async () => {
+  const response = await render("/ko/tools/batch-image-compressor");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /이미지 일괄 압축으로 용량 줄이기/);
+  assert.match(html, /압축할 때 이미지가 서버로 올라가나요/);
+});
+
 test("server-renders the image watermark page with accurate capabilities", async () => {
-  const response = await render("/tools/batch-image-watermark-rename");
+  const response = await render("/zh/tools/batch-image-watermark-rename");
   assert.equal(response.status, 200);
 
   const html = await response.text();
@@ -83,7 +113,7 @@ test("server-renders the image watermark page with accurate capabilities", async
 });
 
 test("server-renders the crop page with positioning and flip guidance", async () => {
-  const response = await render("/tools/batch-image-crop-rotate");
+  const response = await render("/zh/tools/batch-image-crop-rotate");
   assert.equal(response.status, 200);
 
   const html = await response.text();
@@ -94,8 +124,8 @@ test("server-renders the crop page with positioning and flip guidance", async ()
 
 test("server-renders useful task pages with unique intent and working tools", async () => {
   const [jpgToWebp, squareCrop] = await Promise.all([
-    render("/tools/jpg-to-webp"),
-    render("/tools/crop-image-square"),
+    render("/zh/tools/jpg-to-webp"),
+    render("/zh/tools/crop-image-square"),
   ]);
   assert.equal(jpgToWebp.status, 200);
   assert.equal(squareCrop.status, 200);
@@ -110,7 +140,7 @@ test("server-renders useful task pages with unique intent and working tools", as
 
 test("publishes brand, privacy and change information", async () => {
   const [about, privacy, changelog] = await Promise.all([
-    render("/about"), render("/privacy"), render("/changelog"),
+    render("/zh/about"), render("/zh/privacy"), render("/zh/changelog"),
   ]);
   assert.equal(about.status, 200);
   assert.equal(privacy.status, 200);
@@ -123,7 +153,7 @@ test("publishes brand, privacy and change information", async () => {
 test("returns a not-found response for an unknown tool route", async () => {
   // Extension-less paths get a 308 to the trailing-slash variant first
   // (vinext normalization); end users see the 404 after following it.
-  const response = await render("/tools/not-a-real-tool");
+  const response = await render("/zh/tools/not-a-real-tool");
   assert.equal(response.status, 404);
 
   const html = await response.text();

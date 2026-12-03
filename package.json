@@ -12,11 +12,13 @@
     "test": "npm run build && node --test tests/rendered-html.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
-    "build:static": "next build"
+    "build:static": "next build",
+    "postbuild:static": "node scripts/fix-lang.cjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",
     "next": "16.2.6",
+    "next-intl": "^4.16.2",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },

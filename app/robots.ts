@@ -41,12 +41,16 @@ const CN_CRAWLERS = [
 
 const DISALLOWS = ["/api/", "/*?*utm_", "/*?*from="];
 
+// 한국 검색 엔진: Naver(Yeti) / Daum(Daumoa·scoutjet)
+const KR_CRAWLERS = ["Yeti", "Daumoa", "scoutjet"];
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       { userAgent: "*", allow: "/", disallow: DISALLOWS },
       ...AI_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/", disallow: DISALLOWS })),
       ...CN_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/", disallow: DISALLOWS })),
+      ...KR_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/", disallow: DISALLOWS })),
     ],
     sitemap: absoluteUrl("/sitemap.xml"),
     host: absoluteUrl("/"),
