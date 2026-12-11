@@ -3,11 +3,58 @@
  * whose <html lang> cannot vary by locale at build time. This script rewrites
  * the lang attribute (and matching og:locale) for the en/ko subtrees.
  * zh is the build-time default. Run via "npm run postbuild:static".
+ *
+ * Also emits out/index.html: next-intl runs with localePrefix "always", so
+ * no page exists at "/" in the static export. The generated entry page picks
+ * a locale from the browser and redirects (meta refresh fallback).
  */
 const fs = require("fs");
 const path = require("path");
 
 const OUT = path.join(__dirname, "..", "out");
+const LOCALES = ["zh", "en", "ko"];
+const FALLBACK_LOCALE = "en";
+
+function writeRootIndex() {
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixkit Images — free online image tools</title>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="/en/">
+<link rel="alternate" hreflang="zh-Hans" href="/zh/">
+<link rel="alternate" hreflang="ko" href="/ko/">
+<link rel="alternate" hreflang="x-default" href="/en/">
+<meta http-equiv="refresh" content="0;url=/${FALLBACK_LOCALE}/">
+<script>
+(function () {
+  var lang = (navigator.language || navigator.userLanguage || "").toLowerCase();
+  var locale = "${FALLBACK_LOCALE}";
+  if (lang.indexOf("zh") === 0) locale = "zh";
+  else if (lang.indexOf("ko") === 0) locale = "ko";
+  location.replace("/" + locale + "/");
+})();
+</script>
+</head>
+<body>
+<noscript>
+<p>Pixkit Images — free online image tools:</p>
+<ul>
+<li><a href="/en/">English</a></li>
+<li><a href="/zh/">简体中文</a></li>
+<li><a href="/ko/">한국어</a></li>
+</ul>
+</noscript>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(OUT, "index.html"), html);
+  console.log(`fix-lang: root index.html written (fallback /${FALLBACK_LOCALE}/)`);
+}
+
+writeRootIndex();
 
 function walk(dir, cb) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
