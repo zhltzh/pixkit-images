@@ -24,7 +24,10 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          # Keep in sync with the Node version used to generate package-lock.json,
+          # otherwise optional dependencies (e.g. @swc/helpers) resolve differently
+          # and npm ci fails with an out-of-sync lock file.
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
