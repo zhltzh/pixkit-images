@@ -55,7 +55,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         <LocaleProvider>
-          <SiteNetwork />
+          <SiteNetwork brand={{ href: "/", mark: "P", label: "Pixkit" }} />
           {children}
           <SiteUtilityLinks />
         </LocaleProvider>

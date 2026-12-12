@@ -84,7 +84,7 @@ export default function AddWatermarkToImagesPage() {
       <h2>具体操作步骤</h2>
       <ol>
         <li>
-          打开<Link href="/tools/batch-image-watermark-rename">水印命名</Link>工具，图片和水印都在浏览器本地处理。
+          打开<a href="/zh/tools/batch-image-watermark-rename">水印命名</a>工具，图片和水印都在浏览器本地处理。
         </li>
         <li>导入需要加标识的图片，支持拖拽和选择文件夹。</li>
         <li>在「右下角文字水印」里输入要显示的文字，例如「© 品牌名」。</li>
@@ -94,7 +94,7 @@ export default function AddWatermarkToImagesPage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/batch-image-watermark-rename"
+        href="/zh/tools/batch-image-watermark-rename"
         label="批量添加水印并重命名（本地处理，免费无水印）"
         description="右下角文字水印 + 右上角品牌图水印，可调大小与透明度，同时统一输出文件名。"
       />

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { absoluteUrl, SITE_URL } from "../site-config";
 import { GUIDES, GUIDE_LIST_PATH, guideUrl } from "./guide-data";
 
@@ -32,19 +31,19 @@ export default function GuidesPage() {
   return (
     <main className="guide-page">
       <header className="site-header">
-        <Link className="brand" href="/" aria-label="Pixkit 首页">
+        <a className="brand" href="/zh/" aria-label="Pixkit 首页">
           <span className="brand-mark">P</span>
           <span>Pixkit</span>
-        </Link>
+        </a>
         <nav aria-label="主要导航">
-          <Link href="/tools/image-format-converter">图片工具</Link>
+          <a href="/zh/tools/image-format-converter">图片工具</a>
           <span className="privacy-pill">● 图片不离开设备</span>
         </nav>
       </header>
 
       <section className="guide-article" aria-labelledby="guides-title">
         <nav className="breadcrumb guide-crumb" aria-label="面包屑导航">
-          <Link href="/">首页</Link>
+          <a href="/zh/">首页</a>
           <span aria-hidden="true">/</span>
           <span>教程</span>
         </nav>
@@ -59,21 +58,21 @@ export default function GuidesPage() {
 
         <div className="guide-grid-cards">
           {GUIDES.map((guide) => (
-            <Link key={guide.slug} href={guideUrl(guide.slug)} className="guide-card">
+            <a key={guide.slug} href={guideUrl(guide.slug)} className="guide-card">
               <h2>{guide.title}</h2>
               <p>{guide.summary}</p>
               <div className="guide-card-foot">
                 <span>对应工具：{guide.toolName}</span>
                 <b>阅读 →</b>
               </div>
-            </Link>
+            </a>
           ))}
         </div>
 
         <div className="guide-list-foot">
           <h2>想直接开始处理图片？</h2>
           <p>教程里提到的工具全部免费，无需注册，打开网页就能用。</p>
-          <Link href="/tools/image-format-converter">浏览所有图片工具</Link>
+          <a href="/zh/tools/image-format-converter">浏览所有图片工具</a>
         </div>
 
         <script
@@ -113,12 +112,12 @@ export default function GuidesPage() {
         </nav>
         <nav aria-label="站点信息">
           <a href="/guides">教程</a>
-          <a href="/about">关于</a>
-          <a href="/contact">联系</a>
-          <a href="/privacy">隐私</a>
-          <a href="/terms">条款</a>
-          <a href="/disclaimer">免责声明</a>
-          <a href="/changelog">更新记录</a>
+          <a href="/zh/about">关于</a>
+          <a href="/zh/contact">联系</a>
+          <a href="/zh/privacy">隐私</a>
+          <a href="/zh/terms">条款</a>
+          <a href="/zh/disclaimer">免责声明</a>
+          <a href="/zh/changelog">更新记录</a>
         </nav>
       </footer>
     </main>

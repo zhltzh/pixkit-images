@@ -33,31 +33,43 @@ const SITES: { id: SiteId; href: string; mark: string; labelKey: DictKey }[] = [
 const CURRENT: SiteId = "image";
 
 // 顶部跨站条：让访客一眼看到 Aixuno 的其他工具，当前站高亮
-export function SiteNetwork() {
-  const { t } = useI18n();
+export function SiteNetwork({ brand }: { brand?: { href: string; mark: string; label: string } }) {
+  const { locale, t } = useI18n();
+  const brandHref = brand ? (brand.href === "/" ? `/${locale}/` : brand.href) : "";
   return (
     <nav aria-label="Aixuno 产品线" className="border-b border-gray-200 bg-white">
-      <div className="mx-auto flex max-w-6xl items-center gap-1.5 overflow-x-auto px-4 py-2 sm:px-6 lg:px-8">
-        <span className="mr-1 shrink-0 text-xs font-bold uppercase tracking-widest text-gray-400">
-          Aixuno
-        </span>
+      <div className="mx-auto flex max-w-[1216px] items-center gap-1 overflow-x-auto px-4 py-1 sm:px-6 lg:px-8">
+        {brand ? (
+          <a
+            href={brandHref}
+            aria-label={brand.label}
+            className="mr-2 flex shrink-0 items-center gap-1.5 pr-3 border-r border-gray-200"
+          >
+            <span className="brand-mark">{brand.mark}</span>
+            <span className="text-[17px] font-extrabold tracking-tight text-gray-900">{brand.label}</span>
+          </a>
+        ) : (
+          <span className="mr-1 shrink-0 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+            Aixuno
+          </span>
+        )}
         {SITES.map((site) => {
           const isCurrent = site.id === CURRENT;
           const inner = (
             <>
               <span
-                className={`inline-grid h-5 min-w-[26px] shrink-0 place-items-center rounded bg-gradient-to-br px-1 text-[10px] font-bold leading-none text-white ${TONE[site.id]}`}
+                className={`inline-grid h-4 min-w-[22px] shrink-0 place-items-center rounded bg-gradient-to-br px-1 text-[9px] font-bold leading-none text-white ${TONE[site.id]}`}
               >
                 {site.mark}
               </span>
-              <span className="whitespace-nowrap text-xs font-semibold">{t(site.labelKey)}</span>
+              <span className="whitespace-nowrap text-[11px] font-semibold">{t(site.labelKey)}</span>
             </>
           );
           return isCurrent ? (
             <span
               key={site.id}
               aria-current="page"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-fuchsia-200 bg-fuchsia-50 px-2.5 py-1 text-fuchsia-700"
+              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-fuchsia-200 bg-fuchsia-50 px-2 py-0.5 text-fuchsia-700"
             >
               {inner}
             </span>
@@ -65,7 +77,7 @@ export function SiteNetwork() {
             <a
               key={site.id}
               href={site.href}
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-transparent px-2.5 py-1 text-gray-600 transition-colors hover:border-gray-200 hover:bg-gray-50 hover:text-gray-900"
+              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-transparent px-2 py-0.5 text-gray-600 transition-colors hover:border-gray-200 hover:bg-gray-50 hover:text-gray-900"
             >
               {inner}
             </a>
@@ -79,7 +91,7 @@ export function SiteNetwork() {
 
 // 页脚：分享、反馈与隐私入口
 export function SiteUtilityLinks() {
-  const { t } = useI18n();
+  const { locale, t } = useI18n();
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
       <ShareLinks />
@@ -98,7 +110,7 @@ export function SiteUtilityLinks() {
           GitHub
         </a>
         <span className="mx-1.5">·</span>
-        <a href="/privacy" className="underline-offset-2 hover:text-gray-700 hover:underline">
+        <a href={`/${locale}/privacy`} className="underline-offset-2 hover:text-gray-700 hover:underline">
           {t("privacy_link")}
         </a>
       </p>

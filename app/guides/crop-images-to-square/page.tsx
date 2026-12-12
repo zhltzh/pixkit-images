@@ -96,7 +96,7 @@ export default function CropImagesToSquarePage() {
       <h2>具体操作步骤</h2>
       <ol>
         <li>
-          打开<Link href="/tools/batch-image-crop-rotate">批量裁剪旋转</Link>工具，处理在浏览器本地完成。
+          打开<a href="/zh/tools/batch-image-crop-rotate">批量裁剪旋转</a>工具，处理在浏览器本地完成。
         </li>
         <li>导入需要统一构图的图片，可以拖拽或选择文件夹。</li>
         <li>选择裁剪比例，做正方形就选 1:1。</li>
@@ -106,7 +106,7 @@ export default function CropImagesToSquarePage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/batch-image-crop-rotate"
+        href="/zh/tools/batch-image-crop-rotate"
         label="批量裁剪与旋转（本地处理，免费无水印）"
         description="统一 1:1、4:3、16:9 等比例，九个位置指定保留区域，可同时旋转和翻转。"
       />
@@ -122,8 +122,8 @@ export default function CropImagesToSquarePage() {
 
       <h2>裁完还要做什么</h2>
       <p>
-        裁剪只是确定构图，输出尺寸还要单独设置。用<Link href="/tools/batch-image-resizer">批量调整尺寸</Link>把正方形图统一到平台要求的宽度，例如 800 或 1200 像素。
-        如果体积超标，再用<Link href="/tools/batch-image-compressor">批量压缩</Link>降低质量，三步下来一组商品图就能直接上传。
+        裁剪只是确定构图，输出尺寸还要单独设置。用<a href="/zh/tools/batch-image-resizer">批量调整尺寸</a>把正方形图统一到平台要求的宽度，例如 800 或 1200 像素。
+        如果体积超标，再用<a href="/zh/tools/batch-image-compressor">批量压缩</a>降低质量，三步下来一组商品图就能直接上传。
       </p>
 
       <h2>比例和输出像素不是一回事</h2>

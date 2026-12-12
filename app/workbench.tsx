@@ -1,7 +1,6 @@
 "use client";
 
 import { ChangeEvent, DragEvent, PointerEvent, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
 import { useLocale } from "next-intl";
 import { absoluteUrl } from "./site-config";
 import { homeContent, type ToolId } from "./tool-content";
@@ -210,6 +209,8 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
   const [downloaded, setDownloaded] = useState(false);
   const [downloadFlash, setDownloadFlash] = useState(false);
   const [panelVisible, setPanelVisible] = useState(true);
+  const [spotlight, setSpotlight] = useState(-1);
+  const spotlightRef = useRef(-1);
   const celebrateTimer = useRef<number | null>(null);
   const downloadFlashTimer = useRef<number | null>(null);
 
@@ -789,7 +790,6 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     const content = tc(tool);
     window.history.replaceState(null, "", `/tools/${content.slug}`);
     document.title = `${content.metaTitle}｜Pixkit`;
-    document.querySelector(".tool-picker")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   const tools: { id: Tool; icon: string; title: string; description: string; tag: string }[] = [
@@ -801,57 +801,55 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
   ];
   const activeContent = customContent || (showHomeContent ? getHomeContent(locale) : tc(activeTool));
 
+  // 上传前轮播高亮工具卡片，提示可用的功能；上传后停止
+  useEffect(() => {
+    if (items.length > 0 || tools.length === 0) return;
+    const timer = window.setInterval(() => {
+      spotlightRef.current = (spotlightRef.current + 1) % tools.length;
+      setSpotlight(spotlightRef.current);
+    }, 1600);
+    return () => window.clearInterval(timer);
+  }, [items.length, tools.length]);
+
   return (
     <main>
-      <header className="site-header">
-        <Link className="brand" href="/" aria-label="Pixkit 首页">
-          <span className="brand-mark">P</span>
-          <span>Pixkit</span>
-        </Link>
-        <nav aria-label={locale === "zh" ? "主要导航" : locale === "ko" ? "주요 탐색" : "Primary navigation"}>
-          <a href="#workspace">{locale === "zh" ? "批量处理" : locale === "ko" ? "일괄 처리" : "Batch tools"}</a>
-          <a href="#features">{locale === "zh" ? "功能" : locale === "ko" ? "기능" : "Features"}</a>
-          <span className="privacy-pill">● {locale === "zh" ? "图片不离开设备" : locale === "ko" ? "이미지는 기기를 벗어나지 않습니다" : "Images never leave your device"}</span>
-        </nav>
-      </header>
-
       {!showHomeContent && (
         <nav className="breadcrumb" aria-label={locale === "zh" ? "面包屑导航" : locale === "ko" ? "이동 경로" : "Breadcrumb"}>
-          <Link href="/">{locale === "zh" ? "首页" : locale === "ko" ? "홈" : "Home"}</Link><span aria-hidden="true">/</span><span>{activeContent.title}</span>
+          <a href={`/${locale}/`}>{locale === "zh" ? "首页" : locale === "ko" ? "홈" : "Home"}</a><span aria-hidden="true">/</span><span>{activeContent.title}</span>
         </nav>
       )}
 
-      <section className="home-intro">
-        <span>PIXKIT · {activeContent.eyebrow}</span>
-        <h1>{activeContent.h1}</h1>
-        <p>{activeContent.intro}</p>
-      </section>
+      <section className="first-screen" id="workspace">
+        <aside className="first-side">
+          <div className="side-hero">
+            <span className="side-eyebrow">PIXKIT · {activeContent.eyebrow}</span>
+            <h1>{activeContent.h1}</h1>
+            <p>{activeContent.intro}</p>
+          </div>
+          <nav className="tool-rail" aria-label={locale === "zh" ? "选择图片工具" : locale === "ko" ? "이미지 도구 선택" : "Choose an image tool"}>
+            {tools.map((tool, index) => (
+              <a
+                className={`tool-card ${activeTool === tool.id ? "active" : ""} ${spotlight >= 0 && spotlight !== index && activeTool !== tool.id ? "spotlight" : ""}`}
+                href={`/${locale}/tools/${tc(tool.id).slug}`}
+                key={tool.id}
+                aria-current={activeTool === tool.id ? "page" : undefined}
+                onClick={(event) => {
+                  event.preventDefault();
+                  setSpotlight(-1);
+                  spotlightRef.current = -1;
+                  selectTool(tool.id);
+                }}
+              >
+                <span className="tool-card-tag">{tool.tag}</span>
+                <b dangerouslySetInnerHTML={{ __html: tool.icon }} />
+                <strong>{tool.title}</strong>
+                <small>{tool.description}</small>
+              </a>
+            ))}
+          </nav>
+        </aside>
 
-      <section className="tool-picker" aria-label={locale === "zh" ? "选择图片工具" : locale === "ko" ? "이미지 도구 선택" : "Choose an image tool"}>
-        <div className="section-intro"><span>{locale === "zh" ? "选择工具" : locale === "ko" ? "도구 선택" : "Pick a tool"}</span><p>{locale === "zh" ? "选择一个功能，添加图片后即可开始批量处理。" : locale === "ko" ? "기능을 하나 고르고 이미지를 추가하면 일괄 처리를 시작할 수 있습니다." : "Pick one, add images, and start processing in batch."}</p></div>
-        <div className="tool-card-grid">
-          {tools.map((tool) => (
-            <a
-              className={`tool-card ${activeTool === tool.id ? "active" : ""}`}
-              href={`/tools/${tc(tool.id).slug}`}
-              key={tool.id}
-              aria-current={activeTool === tool.id ? "page" : undefined}
-              onClick={(event) => {
-                event.preventDefault();
-                selectTool(tool.id);
-              }}
-            >
-              <span className="tool-card-tag">{tool.tag}</span>
-              <b dangerouslySetInnerHTML={{ __html: tool.icon }} />
-              <strong>{tool.title}</strong>
-              <small>{tool.description}</small>
-            </a>
-          ))}
-        </div>
-      </section>
-
-      
-        <section className="workbench" id="workspace">
+        <section className="workbench">
         <input ref={inputRef} type="file" accept={acceptedInputTypes} multiple disabled={locked} onChange={onChoose} hidden />
         <input
           ref={(node) => {
@@ -1283,6 +1281,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           </>
         )}
       </section>
+      </section>
 
       <section className="tool-shot" aria-label="批量处理界面预览"><div className="tool-shot-inner"><img src="/batch-interface.webp" alt="批量处理界面：五张图片同时导入，显示各自的尺寸与体积，以及压缩后的总体积" width="2368" height="1568" loading="lazy" decoding="async" /><p>一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。</p></div></section>
 
@@ -1337,7 +1336,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           <div><span>{locale === "zh" ? "相关工具" : locale === "ko" ? "관련 도구" : "Related tools"}</span><h2>{locale === "zh" ? "继续处理这些图片" : locale === "ko" ? "이어서 이런 처리를 해보세요" : "Keep going with these"}</h2></div>
           <div>
             {activeContent.related.map((id) => (
-              <a href={`/tools/${tc(id).slug}`} key={id}>
+              <a href={`/${locale}/tools/${tc(id).slug}`} key={id}>
                 <strong>{tc(id).title}</strong><small>{tc(id).intro}</small><span aria-hidden="true">→</span>
               </a>
             ))}
@@ -1347,7 +1346,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           <div><span>{locale === "zh" ? "常用任务" : locale === "ko" ? "자주 쓰는 작업" : "Common tasks"}</span><h2>{locale === "zh" ? "直接完成具体图片任务" : locale === "ko" ? "원하는 작업을 바로 시작하세요" : "Jump straight to a task"}</h2></div>
           <div>
             {getTaskPages(locale).filter((page) => page.tool === activeTool).slice(0, 8).map((page) => (
-              <a href={`/tools/${page.slug}`} key={page.slug}>{page.content.title}<span aria-hidden="true">→</span></a>
+              <a href={`/${locale}/tools/${page.slug}`} key={page.slug}>{page.content.title}<span aria-hidden="true">→</span></a>
             ))}
           </div>
         </nav>
@@ -1363,7 +1362,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           <a href="https://restore.aixuno.com/">老照片修复</a>
           <a href="https://watermark.aixuno.com/">视频去水印</a>
         </nav>
-        <nav aria-label="站点信息"><a href="/about">关于</a><a href="/contact">联系</a><a href="/privacy">隐私</a><a href="/terms">条款</a><a href="/disclaimer">免责声明</a><a href="/changelog">更新记录</a></nav>
+        <nav aria-label="站点信息"><a href={`/${locale}/about`}>关于</a><a href={`/${locale}/contact`}>联系</a><a href={`/${locale}/privacy`}>隐私</a><a href={`/${locale}/terms`}>条款</a><a href={`/${locale}/disclaimer`}>免责声明</a><a href={`/${locale}/changelog`}>更新记录</a></nav>
         <span>隐私优先 · 浏览器本地处理</span>
       </footer>
       <script

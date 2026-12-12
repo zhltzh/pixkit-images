@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { absoluteUrl, SITE_URL } from "../site-config";
 import { getGuideBySlug, GUIDE_LIST_PATH, guideUrl } from "./guide-data";
 import type { GuideMeta } from "./guide-data";
@@ -17,7 +16,7 @@ export function GuideToolCta({
     <div className="guide-tool-cta">
       <strong>{label}</strong>
       <p>{description}</p>
-      <Link href={href}>立即免费使用 →</Link>
+      <a href={href}>立即免费使用 →</a>
     </div>
   );
 }
@@ -40,22 +39,22 @@ export function GuideArticle({
   return (
     <main className="guide-page">
       <header className="site-header">
-        <Link className="brand" href="/" aria-label="Pixkit 首页">
+        <a className="brand" href="/zh/" aria-label="Pixkit 首页">
           <span className="brand-mark">P</span>
           <span>Pixkit</span>
-        </Link>
+        </a>
         <nav aria-label="主要导航">
-          <Link href={GUIDE_LIST_PATH}>全部教程</Link>
-          <Link href={`/tools/${guide.toolSlug}`}>{guide.toolName}</Link>
+          <a href={GUIDE_LIST_PATH}>全部教程</a>
+          <a href={`/zh/tools/${guide.toolSlug}`}>{guide.toolName}</a>
           <span className="privacy-pill">● 图片不离开设备</span>
         </nav>
       </header>
 
       <article className="guide-article">
         <nav className="breadcrumb guide-crumb" aria-label="面包屑导航">
-          <Link href="/">首页</Link>
+          <a href="/zh/">首页</a>
           <span aria-hidden="true">/</span>
-          <Link href={GUIDE_LIST_PATH}>教程</Link>
+          <a href={GUIDE_LIST_PATH}>教程</a>
           <span aria-hidden="true">/</span>
           <span>{guide.title}</span>
         </nav>
@@ -86,17 +85,17 @@ export function GuideArticle({
             <h2>相关教程</h2>
             <div className="guide-related-list">
               {related.map((item) => (
-                <Link key={item.slug} href={guideUrl(item.slug)}>
+                <a key={item.slug} href={guideUrl(item.slug)}>
                   <span>
                     <strong>{item.title}</strong>
                     <small>{item.summary}</small>
                   </span>
                   <span aria-hidden="true">→</span>
-                </Link>
+                </a>
               ))}
             </div>
             <p className="guide-meta" style={{ marginTop: 14 }}>
-              <Link href={GUIDE_LIST_PATH}>查看全部图片处理教程</Link>
+              <a href={GUIDE_LIST_PATH}>查看全部图片处理教程</a>
             </p>
           </section>
         )}
@@ -115,12 +114,12 @@ export function GuideArticle({
         </nav>
         <nav aria-label="站点信息">
           <a href="/guides">教程</a>
-          <a href="/about">关于</a>
-          <a href="/contact">联系</a>
-          <a href="/privacy">隐私</a>
-          <a href="/terms">条款</a>
-          <a href="/disclaimer">免责声明</a>
-          <a href="/changelog">更新记录</a>
+          <a href="/zh/about">关于</a>
+          <a href="/zh/contact">联系</a>
+          <a href="/zh/privacy">隐私</a>
+          <a href="/zh/terms">条款</a>
+          <a href="/zh/disclaimer">免责声明</a>
+          <a href="/zh/changelog">更新记录</a>
         </nav>
       </footer>
 

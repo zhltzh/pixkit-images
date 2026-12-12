@@ -102,7 +102,7 @@ export default function BatchResizeImagesPage() {
       <h2>具体操作步骤</h2>
       <ol>
         <li>
-          打开站内的<Link href="/tools/batch-image-resizer">批量调整尺寸</Link>工具。处理在当前浏览器完成，图片不会上传。
+          打开站内的<a href="/zh/tools/batch-image-resizer">批量调整尺寸</a>工具。处理在当前浏览器完成，图片不会上传。
         </li>
         <li>把图片拖进页面，或点击「选择文件夹」一次性导入整个目录。</li>
         <li>在宽度输入框填写目标值，也可以直接点 800、1200、1600、1920 预设。</li>
@@ -112,7 +112,7 @@ export default function BatchResizeImagesPage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/batch-image-resizer"
+        href="/zh/tools/batch-image-resizer"
         label="批量调整图片尺寸（浏览器本地处理，免费无水印）"
         description="设置一个最大宽度就能批量等比例缩放，支持拖拽、选择文件夹和 ZIP 下载，原图不会被覆盖。"
       />
@@ -128,10 +128,10 @@ export default function BatchResizeImagesPage() {
       <h2>改完尺寸还是太大怎么办</h2>
       <p>
         尺寸和体积是两件事。把 4000 像素的照片缩到 1600 像素，体积通常明显下降；但如果 1200 像素的图片仍然有好几 MB，说明要处理的是压缩参数和格式。这时接着用
-        <Link href="/tools/batch-image-compressor">批量压缩</Link>降低质量，或把照片转成 WebP。
+        <a href="/zh/tools/batch-image-compressor">批量压缩</a>降低质量，或把照片转成 WebP。
       </p>
       <p>
-        如果图片本身有大面积留白，也可以先用<Link href="/tools/batch-image-crop-rotate">批量裁剪</Link>去掉多余区域再调尺寸，效果往往比单纯压缩更明显。
+        如果图片本身有大面积留白，也可以先用<a href="/zh/tools/batch-image-crop-rotate">批量裁剪</a>去掉多余区域再调尺寸，效果往往比单纯压缩更明显。
       </p>
 
       <h2>什么时候不该改尺寸</h2>

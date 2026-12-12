@@ -88,7 +88,7 @@ export default function BatchRenameImagesPage() {
       <h2>只改名、不加水印的操作步骤</h2>
       <ol>
         <li>
-          打开<Link href="/tools/batch-image-watermark-rename">水印命名</Link>工具，整个处理在浏览器本地完成。
+          打开<a href="/zh/tools/batch-image-watermark-rename">水印命名</a>工具，整个处理在浏览器本地完成。
         </li>
         <li>导入需要整理的图片，可以多选，也可以选择整个文件夹。</li>
         <li>在「文件名前缀」里填入统一名称，例如 product。</li>
@@ -98,7 +98,7 @@ export default function BatchRenameImagesPage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/batch-image-watermark-rename"
+        href="/zh/tools/batch-image-watermark-rename"
         label="批量重命名（浏览器本地处理，免费无水印）"
         description="统一前缀加顺序编号，文字和水印留空即只改名，可打包 ZIP 一次下载。"
       />
@@ -133,8 +133,8 @@ export default function BatchRenameImagesPage() {
         </li>
       </ul>
       <p>
-        命名只是整理的第一步。同一批图片还需要统一尺寸或体积时，可以接着用<Link href="/tools/batch-image-resizer">批量调整尺寸</Link>和
-        <Link href="/tools/batch-image-compressor">批量压缩</Link>处理，最后再统一命名，避免中间过程产生多套文件名。
+        命名只是整理的第一步。同一批图片还需要统一尺寸或体积时，可以接着用<a href="/zh/tools/batch-image-resizer">批量调整尺寸</a>和
+        <a href="/zh/tools/batch-image-compressor">批量压缩</a>处理，最后再统一命名，避免中间过程产生多套文件名。
       </p>
 
       <h2>为什么不建议直接在系统里全选重命名</h2>

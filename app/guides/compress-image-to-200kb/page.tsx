@@ -77,7 +77,7 @@ export default function CompressImageTo200KbPage() {
       <h2>具体操作步骤</h2>
       <ol>
         <li>
-          打开<Link href="/tools/batch-image-compressor">批量压缩</Link>工具。图片在浏览器本地处理，不会上传。
+          打开<a href="/zh/tools/batch-image-compressor">批量压缩</a>工具。图片在浏览器本地处理，不会上传。
         </li>
         <li>拖入需要压缩的图片，支持一次多选或选择整个文件夹。</li>
         <li>输出格式先选「保持原格式」或 JPG，质量填 82% 左右。</li>
@@ -87,7 +87,7 @@ export default function CompressImageTo200KbPage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/batch-image-compressor"
+        href="/zh/tools/batch-image-compressor"
         label="批量压缩图片（本地处理，可保持原格式或转 WebP）"
         description="统一设置格式与质量，一次压缩多张图片，处理完直接看体积，可单张或 ZIP 下载。"
       />
@@ -101,10 +101,10 @@ export default function CompressImageTo200KbPage() {
           <strong>质量逐级下调</strong>：82% → 70% → 60%。每次只降一档，方便判断画质还能不能接受。
         </li>
         <li>
-          <strong>降低宽度</strong>：很多上传场景只在小窗口里预览，把 3000 像素宽缩到 1200 像素，比继续压质量更有效。用<Link href="/tools/batch-image-resizer">批量调整尺寸</Link>一次处理。
+          <strong>降低宽度</strong>：很多上传场景只在小窗口里预览，把 3000 像素宽缩到 1200 像素，比继续压质量更有效。用<a href="/zh/tools/batch-image-resizer">批量调整尺寸</a>一次处理。
         </li>
         <li>
-          <strong>裁掉无关区域</strong>：截图里的大片空白、照片边缘的杂物都会占用体积，用<Link href="/tools/batch-image-crop-rotate">批量裁剪</Link>去掉后重新压缩。
+          <strong>裁掉无关区域</strong>：截图里的大片空白、照片边缘的杂物都会占用体积，用<a href="/zh/tools/batch-image-crop-rotate">批量裁剪</a>去掉后重新压缩。
         </li>
         <li>
           <strong>换 WebP 收尾</strong>：如果平台支持 WebP 上传，通常还能再省一截体积。

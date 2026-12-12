@@ -90,7 +90,7 @@ export default function JpgPngWebpConversionPage() {
       <h2>批量互转的操作步骤</h2>
       <ol>
         <li>
-          打开<Link href="/tools/image-format-converter">格式转换</Link>工具，图片在浏览器本地转换，不上传服务器。
+          打开<a href="/zh/tools/image-format-converter">格式转换</a>工具，图片在浏览器本地转换，不上传服务器。
         </li>
         <li>拖入图片或选择文件夹，可同时导入 JPG、PNG、WebP、AVIF，也支持 BMP、ICO、SVG。</li>
         <li>选择统一的输出格式：JPG、PNG、WebP 或 AVIF。</li>
@@ -100,7 +100,7 @@ export default function JpgPngWebpConversionPage() {
       </ol>
 
       <GuideToolCta
-        href="/tools/image-format-converter"
+        href="/zh/tools/image-format-converter"
         label="批量格式转换（本地处理，免费无水印）"
         description="JPG、PNG、WebP、AVIF 批量互转，可导入 BMP、ICO、SVG，支持单张或 ZIP 下载。"
       />
@@ -112,7 +112,7 @@ export default function JpgPngWebpConversionPage() {
       </p>
       <h3>2. 转换不等于压缩</h3>
       <p>
-        有些转换会顺带改变体积，但不能指望它一定变小。例如 JPG 转 PNG 往往更大。要控制体积，转换后再用<Link href="/tools/batch-image-compressor">批量压缩</Link>处理。
+        有些转换会顺带改变体积，但不能指望它一定变小。例如 JPG 转 PNG 往往更大。要控制体积，转换后再用<a href="/zh/tools/batch-image-compressor">批量压缩</a>处理。
       </p>
       <h3>3. 转换不会提升清晰度</h3>
       <p>
