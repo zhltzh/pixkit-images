@@ -474,7 +474,11 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   );
 
   // Keep <html lang> in sync with the active locale for a11y and hinting.
+  // 静态导出已按 URL 子树标记 ko 等其他语言（fix-lang.cjs）——
+  // 客户端状态只有 zh|en，不要覆写那些标记。
   useEffect(() => {
+    const current = document.documentElement.lang;
+    if (current !== "zh-CN" && current !== "en" && current !== "") return;
     document.documentElement.lang = locale === "en" ? "en" : "zh-CN";
   }, [locale]);
 
