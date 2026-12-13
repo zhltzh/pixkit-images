@@ -4,7 +4,7 @@ import { ShareLinks } from "./share-links";
 import { ContactEmail } from "./contact-email";
 import { LangSwitch, useI18n, type DictKey } from "./i18n";
 
-type SiteId = "markdown" | "image" | "compress" | "pdf" | "bg" | "scan" | "idphoto" | "restore" | "watermark";
+type SiteId = "markdown" | "image" | "compress" | "pdf" | "bg" | "scan" | "idphoto" | "restore" | "watermark" | "devtools";
 
 const TONE: Record<SiteId, string> = {
   markdown: "from-amber-400 to-orange-500",
@@ -16,6 +16,7 @@ const TONE: Record<SiteId, string> = {
   idphoto: "from-pink-500 to-rose-500",
   restore: "from-indigo-500 to-indigo-700",
   watermark: "from-cyan-500 to-blue-600",
+  devtools: "from-teal-500 to-teal-700",
 };
 
 const SITES: { id: SiteId; href: string; mark: string; labelKey: DictKey }[] = [
