@@ -1359,8 +1359,10 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           <a href="https://pdf.aixuno.com/">PDF 工具</a>
           <a href="https://bg.aixuno.com/">AI 抠图</a>
           <a href="https://scan.aixuno.com/">文档扫描</a>
+          <a href="https://idphoto.aixuno.com/">证件照制作</a>
           <a href="https://restore.aixuno.com/">老照片修复</a>
           <a href="https://watermark.aixuno.com/">视频去水印</a>
+          <a href="https://devtools.aixuno.com/">效率工具箱</a>
         </nav>
         <nav aria-label="站点信息"><a href={`/${locale}/about`}>关于</a><a href={`/${locale}/contact`}>联系</a><a href={`/${locale}/privacy`}>隐私</a><a href={`/${locale}/terms`}>条款</a><a href={`/${locale}/disclaimer`}>免责声明</a><a href={`/${locale}/changelog`}>更新记录</a></nav>
         <span>隐私优先 · 浏览器本地处理</span>
