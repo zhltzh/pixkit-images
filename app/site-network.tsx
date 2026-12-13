@@ -28,6 +28,7 @@ const SITES: { id: SiteId; href: string; mark: string; labelKey: DictKey }[] = [
   { id: "idphoto", href: "https://idphoto.aixuno.com/", mark: "ID", labelKey: "net_idphoto" },
   { id: "restore", href: "https://restore.aixuno.com/", mark: "FIX", labelKey: "net_restore" },
   { id: "watermark", href: "https://watermark.aixuno.com/", mark: "WM", labelKey: "net_watermark" },
+  { id: "devtools", href: "https://devtools.aixuno.com/", mark: "DT", labelKey: "net_devtools" },
 ];
 
 const CURRENT: SiteId = "image";

@@ -17,6 +17,7 @@ const DICT = {
     net_idphoto: "证件照制作",
     net_restore: "老照片修复",
     net_watermark: "视频去水印",
+  net_devtools: "效率工具箱",
     nav_tools: "批量处理",
     nav_features: "功能",
     nav_guides: "教程",
@@ -225,6 +226,7 @@ const DICT = {
     net_idphoto: "ID Photo",
     net_restore: "Photo Restore",
     net_watermark: "Watermark Remover",
+  net_devtools: "Devtools",
     nav_tools: "Batch tools",
     nav_features: "Features",
     nav_guides: "Guides",
@@ -473,7 +475,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
 
   // Keep <html lang> in sync with the active locale for a11y and hinting.
   useEffect(() => {
-    document.documentElement.lang = locale === "en" ? "en" : "zh-CN";
+    document.documentElement.lang = locale === "ko" ? "ko" : locale === "en" ? "en" : "zh-CN";
   }, [locale]);
 
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
