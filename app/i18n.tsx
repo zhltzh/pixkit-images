@@ -475,7 +475,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
 
   // Keep <html lang> in sync with the active locale for a11y and hinting.
   useEffect(() => {
-    document.documentElement.lang = locale === "ko" ? "ko" : locale === "en" ? "en" : "zh-CN";
+    document.documentElement.lang = locale === "en" ? "en" : "zh-CN";
   }, [locale]);
 
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
