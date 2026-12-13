@@ -20,13 +20,13 @@ const TONE: Record<SiteId, string> = {
 };
 
 const SITES: { id: SiteId; href: string; mark: string; labelKey: DictKey }[] = [
-  { id: "markdown", href: "https://aixuno.com/", mark: "MD", labelKey: "net_md" },
+  { id: "markdown", href: "https://md.aixuno.com/", mark: "MD", labelKey: "net_md" },
   { id: "image", href: "https://image.aixuno.com/", mark: "IMG", labelKey: "net_img" },
   { id: "compress", href: "https://compress.aixuno.com/", mark: "ZIP", labelKey: "net_zip" },
   { id: "pdf", href: "https://pdf.aixuno.com/", mark: "PDF", labelKey: "net_pdf" },
   { id: "bg", href: "https://bg.aixuno.com/", mark: "BG", labelKey: "net_bg" },
   { id: "scan", href: "https://scan.aixuno.com/", mark: "DOC", labelKey: "net_scan" },
-  { id: "idphoto", href: "https://idphoto.aixuno.com/", mark: "ID", labelKey: "net_idphoto" },
+  { id: "idphoto", href: "https://aixuno.com/", mark: "ID", labelKey: "net_idphoto" },
   { id: "restore", href: "https://restore.aixuno.com/", mark: "FIX", labelKey: "net_restore" },
   { id: "watermark", href: "https://watermark.aixuno.com/", mark: "WM", labelKey: "net_watermark" },
   { id: "devtools", href: "https://devtools.aixuno.com/", mark: "DT", labelKey: "net_devtools" },

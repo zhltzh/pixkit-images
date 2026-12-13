@@ -1352,14 +1352,14 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
         </nav>
       </section>
       <footer>
-        <span>Pixkit · <a href="https://aixuno.com">AIXUNO 旗下图片工具</a></span>
+        <span>Pixkit · <a href="https://md.aixuno.com">AIXUNO 旗下图片工具</a></span>
         <nav aria-label="Aixuno 站群">
-          <a href="https://aixuno.com/">Markdown 转换</a>
+          <a href="https://md.aixuno.com/">Markdown 转换</a>
           <a href="https://compress.aixuno.com/">文件压缩</a>
           <a href="https://pdf.aixuno.com/">PDF 工具</a>
           <a href="https://bg.aixuno.com/">AI 抠图</a>
           <a href="https://scan.aixuno.com/">文档扫描</a>
-          <a href="https://idphoto.aixuno.com/">证件照制作</a>
+          <a href="https://aixuno.com/">证件照制作</a>
           <a href="https://restore.aixuno.com/">老照片修复</a>
           <a href="https://watermark.aixuno.com/">视频去水印</a>
           <a href="https://devtools.aixuno.com/">效率工具箱</a>
@@ -1379,7 +1379,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
               operatingSystem: "Any",
               browserRequirements: "Requires a modern browser with Canvas support",
               offers: { "@type": "Offer", price: "0", priceCurrency: locale === "zh" ? "CNY" : "USD" },
-              publisher: { "@id": "https://aixuno.com/#organization" },
+              publisher: { "@id": "https://md.aixuno.com/#organization" },
               url: absoluteUrl(showHomeContent ? `/${locale}/` : `/${locale}/tools/${activeContent.slug}`),
               description: activeContent.description,
               featureList: locale === "zh"

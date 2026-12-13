@@ -100,9 +100,9 @@ export default function GuidesPage() {
       </section>
 
       <footer className="guide-footer">
-        <span>Pixkit · <a href="https://aixuno.com">AIXUNO 旗下图片工具</a></span>
+        <span>Pixkit · <a href="https://md.aixuno.com">AIXUNO 旗下图片工具</a></span>
         <nav aria-label="Aixuno 站群">
-          <a href="https://aixuno.com/">Markdown 转换</a>
+          <a href="https://md.aixuno.com/">Markdown 转换</a>
           <a href="https://compress.aixuno.com/">文件压缩</a>
           <a href="https://pdf.aixuno.com/">PDF 工具</a>
           <a href="https://bg.aixuno.com/">AI 抠图</a>

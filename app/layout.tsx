@@ -64,9 +64,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           "@graph": [
             {
               "@type": "Organization",
-              "@id": "https://aixuno.com/#organization",
+              "@id": "https://md.aixuno.com/#organization",
               name: "AIXUNO",
-              url: "https://aixuno.com",
+              url: "https://md.aixuno.com",
               subOrganization: { "@id": `${SITE_URL}/#organization` },
             },
             {
@@ -74,7 +74,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               "@id": `${SITE_URL}/#organization`,
               name: "Pixkit",
               url: SITE_URL,
-              parentOrganization: { "@id": "https://aixuno.com/#organization" },
+              parentOrganization: { "@id": "https://md.aixuno.com/#organization" },
             },
             {
               "@type": "WebSite",
