@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { absoluteUrl } from "./site-config";
 import { toolContent, toolIds } from "./tool-content";
 import { taskPages } from "./task-content";
+import { GUIDES, GUIDE_LIST_PATH } from "./guides/guide-data";
 
 // Static export: this metadata route is emitted as a plain file at build time.
 export const dynamic = "force-static";
@@ -62,6 +63,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: { languages: languages(`/${slug}`) },
       });
     }
+  }
+
+  // 教程页（中文内容，无语言变体，不参与 hreflang 互指）
+  entries.push({
+    url: absoluteUrl(`${GUIDE_LIST_PATH}/`),
+    lastModified,
+    changeFrequency: "weekly" as const,
+    priority: 0.8,
+  });
+  for (const guide of GUIDES) {
+    entries.push({
+      url: absoluteUrl(`${GUIDE_LIST_PATH}/${guide.slug}/`),
+      lastModified: new Date(guide.dateModified + "T00:00:00+08:00"),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    });
   }
 
   return entries;
