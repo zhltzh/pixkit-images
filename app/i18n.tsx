@@ -491,21 +491,39 @@ export function useI18n() {
 
 export function LangSwitch() {
   const { locale, setLocale } = useI18n();
+  // 服务端渲染六语子树（/zh/ /en/ /ko/ /ja/ /fr/ /de/）；zh/en 支持客户端
+  // 就地切换，其余语言跳转到对应 URL 子树（内容由服务端内容层提供）。
+  const clientLangs: Locale[] = ["zh", "en"];
+  const urlLangs = ["zh", "en", "ko", "ja", "fr", "de"] as const;
+  const labelOf = (l: string) =>
+    l === "zh" ? "中文" :
+    l === "en" ? "EN" :
+    l === "ko" ? "한국어" :
+    l === "ja" ? "日本語" :
+    l === "fr" ? "FR" : "DE";
+  const go = (l: string) => {
+    const path = window.location.pathname.replace(/^\/(zh|en|ko|ja|fr|de)(?=\/|$)/, "");
+    window.location.assign(`/${l}${path || "/"}`);
+  };
   return (
     <span className="ml-auto flex shrink-0 items-center gap-1 pr-1 text-xs font-semibold">
-      {(["zh", "en"] as Locale[]).map((l) => (
-        <button
-          key={l}
-          type="button"
-          onClick={() => setLocale(l)}
-          aria-pressed={locale === l}
-          className={`rounded-full px-2 py-0.5 transition-colors ${
-            locale === l ? "bg-gray-900 text-white" : "text-gray-500 hover:text-gray-900"
-          }`}
-        >
-          {l === "zh" ? "中文" : "EN"}
-        </button>
-      ))}
+      {urlLangs.map((l) => {
+        const isClient = (clientLangs as string[]).includes(l);
+        const active = locale === l || (!isClient && typeof document !== "undefined" && document.documentElement.lang.startsWith(l));
+        return (
+          <button
+            key={l}
+            type="button"
+            onClick={() => (isClient ? setLocale(l as Locale) : go(l))}
+            aria-pressed={active}
+            className={`rounded-full px-2 py-0.5 transition-colors ${
+              active ? "bg-gray-900 text-white" : "text-gray-500 hover:text-gray-900"
+            }`}
+          >
+            {labelOf(l)}
+          </button>
+        );
+      })}
     </span>
   );
 }

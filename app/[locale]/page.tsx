@@ -26,6 +26,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "zh-CN": absoluteUrl("/zh/"),
         en: absoluteUrl("/en/"),
         ko: absoluteUrl("/ko/"),
+        ja: absoluteUrl("/ja/"),
+        fr: absoluteUrl("/fr/"),
+        de: absoluteUrl("/de/"),
         "x-default": absoluteUrl("/zh/"),
       },
     },
@@ -34,7 +37,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: content.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

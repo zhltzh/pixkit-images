@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 
 const OUT = path.join(__dirname, "..", "out");
-const LOCALES = ["zh", "en", "ko"];
+const LOCALES = ["zh", "en", "ko", "ja", "fr", "de"];
 const FALLBACK_LOCALE = "en";
 
 function writeRootIndex() {
@@ -26,6 +26,9 @@ function writeRootIndex() {
 <link rel="alternate" hreflang="en" href="/en/">
 <link rel="alternate" hreflang="zh-Hans" href="/zh/">
 <link rel="alternate" hreflang="ko" href="/ko/">
+<link rel="alternate" hreflang="ja" href="/ja/">
+<link rel="alternate" hreflang="fr" href="/fr/">
+<link rel="alternate" hreflang="de" href="/de/">
 <link rel="alternate" hreflang="x-default" href="/en/">
 <meta http-equiv="refresh" content="0;url=/${FALLBACK_LOCALE}/">
 <script>
@@ -34,6 +37,9 @@ function writeRootIndex() {
   var locale = "${FALLBACK_LOCALE}";
   if (lang.indexOf("zh") === 0) locale = "zh";
   else if (lang.indexOf("ko") === 0) locale = "ko";
+  else if (lang.indexOf("ja") === 0) locale = "ja";
+  else if (lang.indexOf("fr") === 0) locale = "fr";
+  else if (lang.indexOf("de") === 0) locale = "de";
   location.replace("/" + locale + "/");
 })();
 </script>
@@ -45,6 +51,9 @@ function writeRootIndex() {
 <li><a href="/en/">English</a></li>
 <li><a href="/zh/">简体中文</a></li>
 <li><a href="/ko/">한국어</a></li>
+<li><a href="/ja/">日本語</a></li>
+<li><a href="/fr/">Français</a></li>
+<li><a href="/de/">Deutsch</a></li>
 </ul>
 </noscript>
 </body>
@@ -68,6 +77,9 @@ function walk(dir, cb) {
 const SUBTREES = {
   en: ['<html lang="en">', "en_US"],
   ko: ['<html lang="ko">', "ko_KR"],
+  ja: ['<html lang="ja">', "ja_JP"],
+  fr: ['<html lang="fr">', "fr_FR"],
+  de: ['<html lang="de">', "de_DE"],
 };
 
 let total = 0;

@@ -12,6 +12,9 @@ const META: Record<string, { title: string; description: string }> = {
   zh: { title: "Pixkit 更新记录｜批量图片工具版本变化", description: "查看 Pixkit 批量图片工具的更新记录：格式转换、图片压缩、裁剪、水印、批量重命名、SEO 优化与浏览器本地处理能力的每次功能新增与修复内容。" },
   en: {"title":"Pixkit Changelog | Batch image tool updates","description":"Track updates to format conversion, compression, cropping, watermarks, SEO and local browser processing."},
   ko: {"title":"Pixkit 업데이트 내역｜이미지 도구 버전 변화","description":"형식 변환, 이미지 압축, 자르기, 워터마크, SEO와 브라우저 로컬 처리 능력의 업데이트 내역을 확인하세요. 배포마다 개선된 기능을 소개합니다."},
+  ja: {"title":"Pixkit 更新履歴｜バッチ画像ツールの変更","description":"形式変換・圧縮・クロップ・ウォーターマーク・SEO・ブラウザ内ローカル処理の更新履歴をまとめて確認できます。各リリースで追加された機能と修正内容をすべて掲載しています。"},
+  fr: {"title":"Pixkit Journal des modifications | mises à jour des outils image","description":"Suivez les mises à jour : conversion de format, compression, recadrage, filigranes, SEO et traitement local dans le navigateur."},
+  de: {"title":"Pixkit Änderungsprotokoll | Updates der Bildwerkzeuge","description":"Verfolgen Sie Updates zu Formatkonvertierung, Komprimierung, Zuschnitt, Wasserzeichen, SEO und lokaler Browser-Verarbeitung."},
 };
 
 export function generateStaticParams() {
@@ -32,6 +35,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         "zh-CN": absoluteUrl("/zh/changelog/"),
         en: absoluteUrl("/en/changelog/"),
         ko: absoluteUrl("/ko/changelog/"),
+        ja: absoluteUrl("/ja/changelog/"),
+        fr: absoluteUrl("/fr/changelog/"),
+        de: absoluteUrl("/de/changelog/"),
         "x-default": absoluteUrl("/zh/changelog/"),
       },
     },
@@ -40,7 +46,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: meta.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

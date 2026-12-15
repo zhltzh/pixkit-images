@@ -13,6 +13,9 @@ const META: Record<string, { title: string; description: string }> = {
   zh: { title: "联系我们｜Pixkit 图片工具反馈", description: "向 Pixkit 团队反馈使用问题、建议新功能或提出合作意向，支持通过页面渠道或 GitHub 仓库提交，我们通常会在几天内回复，欢迎交流。" },
   en: {"title":"Contact | Pixkit image tool feedback","description":"Send issues, feature ideas or partnership proposals to the Pixkit team — we usually reply within a few days."},
   ko: {"title":"문의하기｜Pixkit 이미지 도구 피드백","description":"문제, 기능 제안, 협업 제안을 Pixkit 팀에 보내 주세요. 보통 며칠 이내에 답변드리며, 새로운 이미지 도구 아이디어도 환영합니다."},
+  ja: {"title":"お問い合わせ｜Pixkit 画像ツールへのフィードバック","description":"問題点・機能のご提案・連携のご相談を Pixkit チームへお寄せください。通常数日以内にご返信します。新しい画像ツールのアイデアも歓迎します。"},
+  fr: {"title":"Contact | retours sur les outils image Pixkit","description":"Envoyez problèmes, idées de fonctions ou propositions de partenariat à l’équipe Pixkit — réponse généralement sous quelques jours."},
+  de: {"title":"Kontakt | Feedback zu den Pixkit Bildwerkzeugen","description":"Melden Sie Probleme, Feature-Ideen oder Kooperationen an das Pixkit-Team — Antwort meist innerhalb weniger Tage."},
 };
 
 export function generateStaticParams() {
@@ -33,6 +36,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         "zh-CN": absoluteUrl("/zh/contact/"),
         en: absoluteUrl("/en/contact/"),
         ko: absoluteUrl("/ko/contact/"),
+        ja: absoluteUrl("/ja/contact/"),
+        fr: absoluteUrl("/fr/contact/"),
+        de: absoluteUrl("/de/contact/"),
         "x-default": absoluteUrl("/zh/contact/"),
       },
     },
@@ -41,7 +47,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: meta.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

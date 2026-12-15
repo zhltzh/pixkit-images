@@ -12,6 +12,9 @@ const META: Record<string, { title: string; description: string }> = {
   zh: { title: "Pixkit 使用条款｜免费图片工具服务条款", description: "Pixkit 使用条款：服务的提供方式、用户内容的权利归属、可接受的使用范围与责任限制说明，使用本站任何工具处理图片即视为已阅读并同意本条款。" },
   en: {"title":"Pixkit Terms | Free image tool terms of service","description":"Pixkit terms of service: how the service is provided, your content rights, acceptable use and liability limits."},
   ko: {"title":"Pixkit 서비스 이용약관｜무료 이미지 도구","description":"Pixkit 이용약관: 서비스 제공 방식, 사용자 콘텐츠 권리, 허용 이용 범위와 책임 제한. 도구를 사용하면 약관에 동의한 것으로 간주됩니다."},
+  ja: {"title":"Pixkit 利用規約｜無料画像ツールのサービス規約","description":"Pixkit 利用規約：サービスの提供方式、ユーザーコンテンツの権利、許容される利用範囲と責任制限。ツールを利用すると本規約に同意したものとみなされます。"},
+  fr: {"title":"Pixkit Conditions | conditions d’utilisation des outils gratuits","description":"Conditions d’utilisation de Pixkit : fourniture du service, droits sur vos contenus, usage acceptable et limites de responsabilité."},
+  de: {"title":"Pixkit Nutzungsbedingungen | kostenlose Bildwerkzeuge","description":"Pixkit-Nutzungsbedingungen: Bereitstellung des Dienstes, Rechte an Ihren Inhalten, zulässige Nutzung und Haftungsbeschränkungen."},
 };
 
 export function generateStaticParams() {
@@ -32,6 +35,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         "zh-CN": absoluteUrl("/zh/terms/"),
         en: absoluteUrl("/en/terms/"),
         ko: absoluteUrl("/ko/terms/"),
+        ja: absoluteUrl("/ja/terms/"),
+        fr: absoluteUrl("/fr/terms/"),
+        de: absoluteUrl("/de/terms/"),
         "x-default": absoluteUrl("/zh/terms/"),
       },
     },
@@ -40,7 +46,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: meta.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

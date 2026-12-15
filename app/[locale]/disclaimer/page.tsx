@@ -12,6 +12,9 @@ const META: Record<string, { title: string; description: string }> = {
   zh: { title: "Pixkit 免责声明｜图片处理结果与使用建议", description: "Pixkit 免责声明：说明处理结果质量、批量操作建议、第三方链接与商标归属等事项；使用工具处理重要图片前请自行做好备份，避免出现不可挽回的损失。" },
   en: {"title":"Pixkit Disclaimer | Results & usage notes","description":"Pixkit disclaimer: output quality, batch-operation advice, third-party links and trademark ownership."},
   ko: {"title":"Pixkit 면책조항｜처리 결과와 사용 권고","description":"Pixkit 면책조항: 처리 결과 품질, 일괄 작업 권고, 제3자 링크와 상표 권리 안내. 중요한 이미지를 처리하기 전에 미리 백업하세요."},
+  ja: {"title":"Pixkit 免責事項｜処理結果と利用上の注意","description":"Pixkit 免責事項：出力品質、バッチ処理の注意、サードパーティリンクと商標権について。大切な画像は処理前に必ずバックアップしてください。"},
+  fr: {"title":"Avertissement Pixkit | résultats et notes d’usage","description":"Avertissement Pixkit : qualité des résultats, conseils pour les traitements par lot, liens tiers et droits de marque."},
+  de: {"title":"Pixkit Haftungsausschluss | Ergebnisse & Nutzungshinweise","description":"Pixkit-Hinweis: Ausgabequalität, Empfehlungen zur Stapelverarbeitung, Drittanbieter-Links und Markenrechte."},
 };
 
 export function generateStaticParams() {
@@ -32,6 +35,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         "zh-CN": absoluteUrl("/zh/disclaimer/"),
         en: absoluteUrl("/en/disclaimer/"),
         ko: absoluteUrl("/ko/disclaimer/"),
+        ja: absoluteUrl("/ja/disclaimer/"),
+        fr: absoluteUrl("/fr/disclaimer/"),
+        de: absoluteUrl("/de/disclaimer/"),
         "x-default": absoluteUrl("/zh/disclaimer/"),
       },
     },
@@ -40,7 +46,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: meta.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

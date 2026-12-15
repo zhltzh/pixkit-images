@@ -43,6 +43,9 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
         "zh-CN": absoluteUrl(`/zh/tools/${content.slug}`),
         en: absoluteUrl(`/en/tools/${content.slug}`),
         ko: absoluteUrl(`/ko/tools/${content.slug}`),
+        ja: absoluteUrl(`/ja/tools/${content.slug}`),
+        fr: absoluteUrl(`/fr/tools/${content.slug}`),
+        de: absoluteUrl(`/de/tools/${content.slug}`),
         "x-default": absoluteUrl(`/zh/tools/${content.slug}`),
       },
     },
@@ -51,7 +54,12 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
       description: content.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

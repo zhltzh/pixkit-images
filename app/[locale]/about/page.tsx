@@ -12,6 +12,9 @@ const META: Record<string, { title: string; description: string }> = {
   zh: { title: "关于 Pixkit｜AIXUNO 旗下本地图片工具", description: "了解 Pixkit 的产品定位、浏览器本地处理方式、支持的图片任务和隐私原则，以及它与 AIXUNO 工具家族 PDF、压缩、Markdown 站点的关系与互链。" },
   en: {"title":"About Pixkit | AIXUNO local image tools","description":"Learn about Pixkit’s positioning, in-browser local processing, supported image tasks and privacy principles."},
   ko: {"title":"Pixkit 소개｜AIXUNO 로컬 이미지 도구","description":"Pixkit의 제품 포지셔닝, 브라우저 로컬 처리 방식, 지원 이미지 작업과 프라이버시 원칙, AIXUNO 도구 패밀리와의 관계를 소개합니다."},
+  ja: {"title":"Pixkit について｜AIXUNO のローカル画像ツール","description":"Pixkit のポジショニング、ブラウザ内のローカル処理方式、対応する画像タスクとプライバシー原則、AIXUNO ツールファミリーとの関係をご紹介します。"},
+  fr: {"title":"À propos de Pixkit | outils d’image locaux AIXUNO","description":"Découvrez le positionnement de Pixkit, le traitement local dans le navigateur, les tâches d’image prises en charge et les principes de confidentialité."},
+  de: {"title":"Über Pixkit | AIXUNO lokale Bildwerkzeuge","description":"Erfahren Sie mehr über Pixkits Positionierung, die lokale Verarbeitung im Browser, unterstützte Bildaufgaben und Datenschutzgrundsätze."},
 };
 
 export function generateStaticParams() {
@@ -32,6 +35,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         "zh-CN": absoluteUrl("/zh/about/"),
         en: absoluteUrl("/en/about/"),
         ko: absoluteUrl("/ko/about/"),
+        ja: absoluteUrl("/ja/about/"),
+        fr: absoluteUrl("/fr/about/"),
+        de: absoluteUrl("/de/about/"),
         "x-default": absoluteUrl("/zh/about/"),
       },
     },
@@ -40,7 +46,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: meta.description,
       type: "website",
       siteName: "Pixkit",
-      locale: locale === "zh" ? "zh_CN" : locale === "ko" ? "ko_KR" : "en_US",
+      locale:
+        locale === "zh" ? "zh_CN" :
+        locale === "ko" ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       url: canonical,
       images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 630 }],
     },

@@ -6,7 +6,7 @@ import { taskPages } from "./task-content";
 // Static export: this metadata route is emitted as a plain file at build time.
 export const dynamic = "force-static";
 
-const LOCALES = ["zh", "en", "ko"] as const;
+const LOCALES = ["zh", "en", "ko", "ja", "fr", "de"] as const;
 
 /** hreflang 互指（全部语言都存在的路径） */
 function languages(path: string): Record<string, string> {
