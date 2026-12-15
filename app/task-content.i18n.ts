@@ -13,7 +13,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/png",
     content: {
       slug: "jpg-to-png", title: "JPG → PNG", metaTitle: "JPG→PNG 무료 일괄 변환｜선명도 유지",
-      description: "JPG, JPEG를 PNG로 무료로 일괄 변환하세요. 이미지는 브라우저 로컬에서 처리되어 업로드 없이 원본이 보존됩니다.",
+      description: "JPG, JPEG를 PNG로 무료로 일괄 변환하세요. 드래그로 여러 장 추가와 ZIP 다운로드를 지원하며, 브라우저 로컬 처리로 업로드 없이 원본이 보존됩니다.",
       eyebrow: "로컬 JPG→PNG 변환", h1: "JPG를 PNG로 일괄 변환", intro: "JPG, JPEG 여러 장을 추가해 PNG로 바로 생성하고, 한 장씩 또는 ZIP으로 내려받으세요.",
       aboutTitle: "JPG를 PNG로 일괄 변환하는 방법",
       aboutText: "JPG 또는 JPEG 이미지를 선택하면 Pixkit이 PNG 출력으로 미리 설정합니다. PNG는 무손실 보관, 이후 편집, 투명 소재 호환에 적합합니다. 단, JPG 원본에는 투명 채널이 없어 배경이 자동으로 지워지지는 않습니다.",
@@ -29,7 +29,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/jpeg",
     content: {
       slug: "png-to-jpg", title: "PNG → JPG", metaTitle: "PNG→JPG 무료 일괄 변환｜파일 용량 감소",
-      description: "브라우저 로컬에서 PNG를 JPG로 일괄 변환하세요. 사진과 투명 배경이 필요 없는 웹 이미지에 적합합니다.",
+      description: "브라우저 로컬에서 PNG를 JPG로 일괄 변환하세요. 사진과 투명 배경이 필요 없는 웹 이미지에 적합하며, 품질 조절로 용량도 자유롭게 조정합니다.",
       eyebrow: "로컬 PNG→JPG 변환", h1: "PNG를 JPG로 일괄 변환", intro: "투명 배경이 필요 없는 PNG를 호환성 좋은 JPG로 바꾸세요. 처리 과정에 업로드가 없습니다.",
       aboutTitle: "PNG→JPG 변환 전 확인할 것",
       aboutText: "JPG는 투명 채널을 지원하지 않아 투명 영역은 흰색 배경으로 채워집니다. 사진류 PNG는 JPG로 바꾸면 용량이 눈에 띄게 줄어듭니다. 로고, 아이콘 등 투명 소재는 PNG나 WebP를 계속 쓰세요.",
@@ -45,7 +45,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/webp",
     content: {
       slug: "jpg-to-webp", title: "JPG → WebP", metaTitle: "JPG→WebP 무료 일괄 변환｜웹 이미지 최적화",
-      description: "JPG를 WebP로 일괄 변환해 웹 이미지 용량을 최적화하세요. 브라우저 로컬 처리, 업로드 없음.",
+      description: "JPG를 WebP로 일괄 변환해 웹 이미지 용량을 최적화하고 로딩 속도를 높이세요. 브라우저 로컬 처리로 업로드 없이 무료로 이용할 수 있습니다.",
       eyebrow: "웹 이미지 형식 최적화", h1: "JPG를 WebP로 일괄 변환", intro: "웹, 블로그, 상품 이미지에 용량에 유리한 WebP를 생성하세요.",
       aboutTitle: "JPG를 WebP로 바꾸는 이유",
       aboutText: "WebP는 비슷한 화질에서 사진 용량을 대개 줄이며, 최신 브라우저 대부분이 지원합니다. 정식 페이지에 쓰기 전에 인물 얼굴, 텍스트 가장자리, 그라데이션 영역을 확인해 보세요.",
@@ -61,7 +61,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/webp",
     content: {
       slug: "png-to-webp", title: "PNG → WebP", metaTitle: "PNG→WebP 일괄 변환｜투명 배경 유지",
-      description: "PNG를 WebP로 무료 일괄 변환하세요. 투명 이미지, 로고, 웹 소재의 용량을 줄이는 데 적합합니다.",
+      description: "PNG를 WebP로 무료 일괄 변환하세요. 투명 이미지, 로고, 웹 소재의 용량을 줄이면서 투명 채널을 유지합니다. 브라우저 로컬 처리, 업로드 없음.",
       eyebrow: "투명 웹 이미지 변환", h1: "PNG를 WebP로 일괄 변환", intro: "투명 배경을 유지하면서 웹 소재를 더 가벼운 WebP로 만드세요.",
       aboutTitle: "PNG→WebP에서 투명 배경이 유지되나요?",
       aboutText: "WebP는 투명 채널을 지원해 대부분의 투명 PNG가 배경을 그대로 유지합니다. 픽셀 단위 무손실 보관이 필요한 원본은 PNG로 남겨 두고, WebP는 웹 전달용으로 쓰는 것이 좋습니다.",
@@ -77,7 +77,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/jpeg",
     content: {
       slug: "webp-to-jpg", title: "WebP → JPG", metaTitle: "WebP→JPG 무료 일괄 변환｜호환성 확보",
-      description: "WebP를 JPG로 일괄 변환하세요. WebP를 지원하지 않는 소프트웨어, 시스템, 업로드 플랫폼에 적합합니다.",
+      description: "WebP를 JPG로 일괄 변환하세요. WebP를 지원하지 않는 소프트웨어, 시스템, 업로드 플랫폼에 적합합니다. 완전 브라우저 로컬 처리로 무료입니다.",
       eyebrow: "WebP 호환 형식 변환", h1: "WebP를 JPG로 일괄 변환", intro: "구형 소프트웨어, 문서, 업로드 플랫폼용으로 호환성 좋은 JPG를 생성하세요.",
       aboutTitle: "WebP를 JPG로 바꿔야 할 때",
       aboutText: "편집 프로그램, 업무 시스템, 업로드 플랫폼이 WebP를 받지 않을 때 JPG로 변환하세요. JPG는 투명 채널이 없으므로 투명 배경이 든 WebP는 PNG가 더 적합합니다.",
@@ -93,7 +93,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/png",
     content: {
       slug: "webp-to-png", title: "WebP → PNG", metaTitle: "WebP→PNG 일괄 변환｜투명 배경 보존",
-      description: "브라우저 로컬에서 WebP를 PNG로 일괄 변환하세요. 이후 편집과 투명 배경 보존에 적합합니다.",
+      description: "브라우저 로컬에서 WebP를 PNG로 일괄 변환하세요. 이후 편집과 투명 배경 보존에 적합하며, 일괄 가져오기와 ZIP 다운로드를 지원합니다.",
       eyebrow: "WebP → 편집 가능한 PNG", h1: "WebP를 PNG로 일괄 변환", intro: "WebP를 범용 PNG로 만들어 디자인 프로그램 편집과 투명 소재 보관에 쓰세요.",
       aboutTitle: "WebP→PNG에서 투명 배경이 유지되나요?",
       aboutText: "PNG와 WebP 모두 투명 채널을 지원해 투명 WebP는 대개 배경을 그대로 유지합니다. PNG는 무손실 인코딩이라 WebP보다 클 수 있지만, 편집과 전통적 디자인 작업에 더 적합합니다.",
@@ -109,7 +109,7 @@ export const taskPagesKo: TaskPage[] = [
     initialFormat: "image/jpeg",
     content: {
       slug: "compress-jpg", title: "JPG 압축", metaTitle: "JPG 일괄 압축｜사진 용량 무료 감소",
-      description: "JPG, JPEG를 브라우저 로컬에서 일괄 압축하세요. 품질을 조절하고 예상 용량을 확인합니다. 이미지 업로드 없음.",
+      description: "JPG, JPEG를 브라우저 로컬에서 일괄 압축하세요. 품질을 자유롭게 조절하고 예상 용량을 실시간 확인합니다. 업로드 없이 프라이버시가 안전합니다.",
       eyebrow: "로컬 JPG 일괄 압축", h1: "JPG 이미지 일괄 압축", intro: "JPG 품질을 통일 조절해 선명도와 파일 크기의 균형을 찾으세요.",
       aboutTitle: "JPG 압축 품질은 얼마로 설정해야 하나요?",
       aboutText: "웹 사진은 75%–85%에서 시작해 보세요. 작은 글씨, 스크린샷, 섬세한 질감이 있으면 품질을 높이세요. 파일 크기만 보지 말고, 받은 뒤 얼굴, 글자 가장자리, 그라데이션을 확인하세요.",
@@ -124,7 +124,7 @@ export const taskPagesKo: TaskPage[] = [
     tool: "crop",
     content: {
       slug: "crop-image-square", title: "이미지 1:1 자르기", metaTitle: "이미지 1:1 자르기｜정사각형 일괄 제작",
-      description: "이미지를 1:1 정사각형으로 무료 일괄 자르세요. 아홉 개 유지 위치와 회전·반전을 지원합니다.",
+      description: "이미지를 1:1 정사각형으로 무료 일괄 자르세요. 아홉 개 유지 위치와 회전·반전을 지원하며, 브라우저 로컬 처리로 업로드 없이 바로 사용합니다.",
       eyebrow: "정사각형 일괄 자르기", h1: "이미지를 1:1 정사각형으로 일괄 자르기", intro: "프로필, 상품 대표 이미지, SNS 정사각형 이미지를 만들고 유지 위치를 고르세요.",
       aboutTitle: "1:1 자르기에서 피사체가 잘리지 않게 하는 방법",
       aboutText: "Pixkit은 기본 1:1 비율을 쓰고, 왼쪽 위·위·오른쪽 위·왼쪽·중앙·오른쪽·왼쪽 아래·아래·오른쪽 아래 아홉 위치를 제공합니다. 이미지마다 다른 구도를 저장할 수도, 하나의 설정을 전체에 적용할 수도 있습니다.",

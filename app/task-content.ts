@@ -14,7 +14,7 @@ export const taskPages: TaskPage[] = [
     initialFormat: "image/png",
     content: {
       slug: "jpg-to-png", title: "JPG 转 PNG", metaTitle: "JPG 转 PNG｜免费批量转换并保留清晰度",
-      description: "免费批量将 JPG、JPEG 转换为 PNG，图片在浏览器本地处理，无需上传，不覆盖原图。",
+      description: "免费批量将 JPG、JPEG 转换为 PNG，支持拖拽多张与 ZIP 打包下载，图片在浏览器本地处理，无需上传、不覆盖原图，隐私安全。",
       eyebrow: "浏览器本地 JPG 转 PNG", h1: "批量将 JPG 转换为 PNG", intro: "添加多张 JPG 或 JPEG，直接生成 PNG 并单张下载或打包 ZIP。",
       en: { title: "JPG to PNG", eyebrow: "In-browser JPG to PNG", h1: "Convert JPG to PNG in batches", intro: "Add multiple JPG or JPEG images and generate PNG files, one by one or as a ZIP." },
       aboutTitle: "如何批量把 JPG 转换成 PNG？",
@@ -29,7 +29,7 @@ export const taskPages: TaskPage[] = [
     slug: "png-to-jpg", tool: "format", initialFormat: "image/jpeg",
     content: {
       slug: "png-to-jpg", title: "PNG 转 JPG", metaTitle: "PNG 转 JPG｜免费批量转换并减小图片体积",
-      description: "在浏览器本地批量把 PNG 转换为 JPG，适合照片和不需要透明背景的网页图片。",
+      description: "在浏览器本地批量把 PNG 转换为 JPG，适合照片和不需要透明背景的网页图片，可调质量控制体积，处理完支持 ZIP 一次下载。",
       eyebrow: "浏览器本地 PNG 转 JPG", h1: "批量将 PNG 转换为 JPG", intro: "把不需要透明背景的 PNG 转成兼容性良好的 JPG，处理过程无需上传。",
       en: { title: "PNG to JPG", eyebrow: "In-browser PNG to JPG", h1: "Convert PNG to JPG in batches", intro: "Turn PNGs that do not need transparency into widely compatible JPGs — nothing is uploaded." },
       aboutTitle: "PNG 转 JPG 前需要注意什么？", aboutText: "JPG 不支持透明通道，透明区域在导出时会使用白色背景。照片类 PNG 转成 JPG 往往能显著减小体积；Logo、图标和需要透明背景的素材应继续使用 PNG 或改用 WebP。",
@@ -43,7 +43,7 @@ export const taskPages: TaskPage[] = [
     slug: "jpg-to-webp", tool: "format", initialFormat: "image/webp",
     content: {
       slug: "jpg-to-webp", title: "JPG 转 WebP", metaTitle: "JPG 转 WebP｜免费批量转换网页图片",
-      description: "批量将 JPG 转换为 WebP，适合优化网页图片体积；浏览器本地处理，无需上传。",
+      description: "批量将 JPG 转换为 WebP，适合优化网页图片体积、提升加载速度；浏览器本地处理，无需上传，免费不限次数即开即用。",
       eyebrow: "网页图片格式优化", h1: "批量将 JPG 转换为 WebP", intro: "为网页、博客和商品图片生成体积更友好的 WebP。",
       en: { title: "JPG to WebP", eyebrow: "Web image format optimization", h1: "Convert JPG to WebP in batches", intro: "Generate lighter WebP files for web pages, blogs and product images." },
       aboutTitle: "为什么把 JPG 转换为 WebP？", aboutText: "WebP 通常能在相近视觉质量下减小照片体积，并获得现代浏览器的广泛支持。建议转换后抽查人物面部、文字边缘和渐变区域，再决定是否用于正式页面。",
@@ -57,7 +57,7 @@ export const taskPages: TaskPage[] = [
     slug: "png-to-webp", tool: "format", initialFormat: "image/webp",
     content: {
       slug: "png-to-webp", title: "PNG 转 WebP", metaTitle: "PNG 转 WebP｜批量转换并保留透明背景",
-      description: "免费批量把 PNG 转为 WebP，适合减小透明图片、Logo 和网页素材体积。",
+      description: "免费批量把 PNG 转为 WebP，适合减小透明图片、Logo 和网页素材体积，保留透明通道，浏览器本地处理不上传，免注册。",
       eyebrow: "透明网页图片转换", h1: "批量将 PNG 转换为 WebP", intro: "保留透明背景的同时，为网页素材生成更轻量的 WebP。",
       en: { title: "PNG to WebP", eyebrow: "Transparent web image conversion", h1: "Convert PNG to WebP in batches", intro: "Keep transparency while producing lighter WebP files for the web." },
       aboutTitle: "PNG 转 WebP 能保留透明背景吗？", aboutText: "WebP 支持透明通道，因此多数透明 PNG 可以继续保留透明背景。对于需要像素级无损归档的原始素材，应保留 PNG 原文件；WebP 更适合作为网页交付版本。",
@@ -71,7 +71,7 @@ export const taskPages: TaskPage[] = [
     slug: "webp-to-jpg", tool: "format", initialFormat: "image/jpeg",
     content: {
       slug: "webp-to-jpg", title: "WebP 转 JPG", metaTitle: "WebP 转 JPG｜免费批量转换兼容图片",
-      description: "批量将 WebP 转换为 JPG，适合不支持 WebP 的软件、系统和上传平台。",
+      description: "批量将 WebP 转换为 JPG，适合不支持 WebP 的软件、系统和上传平台，转换全程在浏览器本地完成，不上传图片，免费使用。",
       eyebrow: "WebP 兼容格式转换", h1: "批量将 WebP 转换为 JPG", intro: "为旧软件、文档和上传平台生成兼容性更好的 JPG。",
       en: { title: "WebP to JPG", eyebrow: "WebP compatibility conversion", h1: "Convert WebP to JPG in batches", intro: "Produce compatible JPGs for older software, documents and upload portals." },
       aboutTitle: "什么时候需要把 WebP 转换为 JPG？", aboutText: "当编辑软件、办公系统或上传平台不接受 WebP 时，可以转换为 JPG。JPG 不支持透明通道；含透明背景的 WebP 应优先转换为 PNG。",
@@ -85,7 +85,7 @@ export const taskPages: TaskPage[] = [
     slug: "webp-to-png", tool: "format", initialFormat: "image/png",
     content: {
       slug: "webp-to-png", title: "WebP 转 PNG", metaTitle: "WebP 转 PNG｜批量转换并保留透明背景",
-      description: "在浏览器本地批量将 WebP 转换为 PNG，适合继续编辑和保留透明背景。",
+      description: "在浏览器本地批量将 WebP 转换为 PNG，适合继续编辑和保留透明背景，支持批量导入与 ZIP 下载，无需上传服务器，免费无注册。",
       eyebrow: "WebP 转可编辑 PNG", h1: "批量将 WebP 转换为 PNG", intro: "将 WebP 生成通用 PNG，便于设计软件编辑和透明素材归档。",
       en: { title: "WebP to PNG", eyebrow: "WebP to editable PNG", h1: "Convert WebP to PNG in batches", intro: "Turn WebP into universal PNG for editing in design tools and archiving." },
       aboutTitle: "WebP 转 PNG 会保留透明背景吗？", aboutText: "PNG 和 WebP 都支持透明通道，因此透明 WebP 通常可以继续保留透明背景。PNG 使用无损编码，文件可能比 WebP 大，但更适合继续编辑和传统设计工作流。",
@@ -99,7 +99,7 @@ export const taskPages: TaskPage[] = [
     slug: "compress-jpg", tool: "compress", initialFormat: "image/jpeg",
     content: {
       slug: "compress-jpg", title: "压缩 JPG", metaTitle: "批量压缩 JPG｜免费减小照片文件体积",
-      description: "浏览器本地批量压缩 JPG 和 JPEG，调整质量并查看预计体积，无需上传图片。",
+      description: "浏览器本地批量压缩 JPG 和 JPEG，自由调整质量并实时查看预计体积，批量处理互不影响，图片不上传，隐私安全免注册。",
       eyebrow: "本地批量 JPG 压缩", h1: "批量压缩 JPG 图片", intro: "统一调整 JPG 质量，在清晰度和文件大小之间取得平衡。",
       en: { title: "Compress JPG", eyebrow: "Local batch JPG compression", h1: "Compress JPG images in batches", intro: "Tune JPG quality across a batch and balance clarity against file size." },
       aboutTitle: "JPG 压缩质量设置多少合适？", aboutText: "网页照片可从 75%–85% 开始测试；包含小字、截图或细密纹理时应提高质量。不要只看文件大小，下载后还应检查人脸、文字边缘和渐变区域。",
@@ -113,7 +113,7 @@ export const taskPages: TaskPage[] = [
     slug: "crop-image-square", tool: "crop",
     content: {
       slug: "crop-image-square", title: "图片裁剪为 1:1", metaTitle: "图片裁剪为 1:1｜批量制作方形图片",
-      description: "免费批量把图片裁剪为 1:1 方形，可选择九个保留位置并旋转、翻转图片。",
+      description: "免费批量把图片裁剪为 1:1 方形，可选择九个保留位置并旋转、翻转图片，全部在浏览器本地完成，不上传原图，免注册即用。",
       eyebrow: "批量方形图片裁剪", h1: "批量将图片裁剪为 1:1 方形", intro: "制作头像、商品主图和社交媒体方图，并选择主体保留位置。",
       en: { title: "Crop images to 1:1", eyebrow: "Batch square image cropping", h1: "Crop images to 1:1 squares in batches", intro: "Make avatars, product shots and social squares, choosing where the subject stays." },
       aboutTitle: "如何避免 1:1 裁剪切掉图片主体？", aboutText: "Pixkit 默认使用 1:1 比例，并提供左上、上方、右上、左侧、居中、右侧、左下、下方和右下九个保留位置。可逐张保存不同构图，也可将同一设置应用到全部图片。",

@@ -9,9 +9,9 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 // 页面元数据三语表（zh 为正文案）
 const META: Record<string, { title: string; description: string }> = {
-  zh: { title: "Pixkit 使用条款｜免费图片工具服务条款", description: "Pixkit 使用条款：服务的提供方式、用户内容的权利归属、可接受的使用范围与责任限制。" },
+  zh: { title: "Pixkit 使用条款｜免费图片工具服务条款", description: "Pixkit 使用条款：服务的提供方式、用户内容的权利归属、可接受的使用范围与责任限制，使用本站工具即视为同意。" },
   en: {"title":"Pixkit Terms | Free image tool terms of service","description":"Pixkit terms of service: how the service is provided, your content rights, acceptable use and liability limits."},
-  ko: {"title":"Pixkit 서비스 이용약관｜무료 이미지 도구","description":"Pixkit 이용약관: 서비스 제공 방식, 사용자 콘텐츠 권리, 허용 이용 범위와 책임 제한."},
+  ko: {"title":"Pixkit 서비스 이용약관｜무료 이미지 도구","description":"Pixkit 이용약관: 서비스 제공 방식, 사용자 콘텐츠 권리, 허용 이용 범위와 책임 제한. 도구를 사용하면 약관에 동의한 것으로 간주됩니다."},
 };
 
 export function generateStaticParams() {

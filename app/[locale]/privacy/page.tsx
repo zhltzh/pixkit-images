@@ -9,9 +9,9 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 // 页面元数据三语表（zh 为正文案）
 const META: Record<string, { title: string; description: string }> = {
-  zh: { title: "Pixkit 隐私说明｜图片在浏览器本地处理", description: "了解 Pixkit 如何在浏览器本地处理图片、哪些数据不会上传，以及用户使用工具时需要注意的事项。" },
+  zh: { title: "Pixkit 隐私说明｜图片在浏览器本地处理", description: "了解 Pixkit 如何在浏览器本地处理图片、哪些数据不会上传，以及用户使用工具时需要注意的事项，关闭页面即销毁数据。" },
   en: {"title":"Pixkit Privacy | Images processed in your browser","description":"How Pixkit processes images locally in your browser, what data never uploads, and what to keep in mind."},
-  ko: {"title":"Pixkit 개인정보 안내｜이미지 브라우저 로컬 처리","description":"Pixkit이 브라우저에서 이미지를 로컬 처리하는 방식과 업로드되지 않는 데이터, 이용 시 주의사항을 안내합니다."},
+  ko: {"title":"Pixkit 개인정보 안내｜이미지 브라우저 로컬 처리","description":"Pixkit이 브라우저에서 이미지를 로컬 처리하는 방식과 업로드되지 않는 데이터, 이용 시 주의사항을 안내합니다. 페이지를 닫으면 데이터는 즉시 삭제됩니다."},
 };
 
 export function generateStaticParams() {

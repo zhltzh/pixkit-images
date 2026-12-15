@@ -9,9 +9,9 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 // 页面元数据三语表（zh 为正文案）
 const META: Record<string, { title: string; description: string }> = {
-  zh: { title: "关于 Pixkit｜AIXUNO 旗下本地图片工具", description: "了解 Pixkit 的产品定位、浏览器本地处理方式、支持的图片任务和隐私原则。" },
+  zh: { title: "关于 Pixkit｜AIXUNO 旗下本地图片工具", description: "了解 Pixkit 的产品定位、浏览器本地处理方式、支持的图片任务和隐私原则，以及它与 AIXUNO 工具家族其他站点的关系。" },
   en: {"title":"About Pixkit | AIXUNO local image tools","description":"Learn about Pixkit’s positioning, in-browser local processing, supported image tasks and privacy principles."},
-  ko: {"title":"Pixkit 소개｜AIXUNO 로컬 이미지 도구","description":"Pixkit의 제품 포지셔닝, 브라우저 로컬 처리 방식, 지원 이미지 작업과 프라이버시 원칙을 소개합니다."},
+  ko: {"title":"Pixkit 소개｜AIXUNO 로컬 이미지 도구","description":"Pixkit의 제품 포지셔닝, 브라우저 로컬 처리 방식, 지원 이미지 작업과 프라이버시 원칙, AIXUNO 도구 패밀리와의 관계를 소개합니다."},
 };
 
 export function generateStaticParams() {
