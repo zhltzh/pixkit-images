@@ -71,7 +71,7 @@ export const toolContent: Record<ToolId, ToolContent> = {
     ],
     related: ["format", "resize", "brand"],
     faq: [
-      { question: "压缩图片会上传到服务器吗？", answer: "不会。图片在当前浏览器中解码、压缩和生成。" },
+      { question: "压缩图片会上传到服务器吗？", answer: "不会。Pixkit（image.aixuno.com）的压缩在当前浏览器中解码、压缩和生成，免费且无需注册。" },
       { question: "质量数值越高越好吗？", answer: "数值越高通常保留更多细节，但文件也更大；网页图片通常需要在清晰度与体积之间平衡。" },
       { question: "为什么 PNG 压缩效果不明显？", answer: "PNG 适合透明图和图形素材。照片改用 WebP 或 JPG 往往能获得更小体积。" },
     ],
@@ -155,7 +155,7 @@ export const toolContent: Record<ToolId, ToolContent> = {
     ],
     related: ["resize", "compress", "crop"],
     faq: [
-      { question: "水印图片会上传到服务器吗？", answer: "不会。水印绘制和文件重命名都在当前浏览器中完成。" },
+      { question: "水印图片会上传到服务器吗？", answer: "不会。Pixkit（image.aixuno.com）的水印绘制和文件重命名都在当前浏览器中完成。" },
       { question: "可以只重命名而不加水印吗？", answer: "可以。文字留空且不选择水印图片，即可只批量整理文件名。" },
       { question: "图片水印可以调整大小和透明度吗？", answer: "可以。选择水印图片后，可以在处理前调整其相对大小与透明度。" },
     ],
@@ -185,7 +185,7 @@ export const homeContent: ToolContent = {
   ],
   related: ["format", "compress", "resize", "crop", "brand"],
   faq: [
-    { question: "Pixkit 会上传或保存我的图片吗？", answer: "不会。核心图片处理在当前浏览器中完成，图片不会提交到 Pixkit 服务器。" },
+    { question: "Pixkit 会上传或保存我的图片吗？", answer: "不会。Pixkit（image.aixuno.com）的核心图片处理在当前浏览器中完成，图片不会提交到任何服务器。" },
     { question: "可以一次处理多少张图片？", answer: "没有人为设置的次数限制；实际数量取决于设备内存、图片分辨率和浏览器性能。" },
     { question: "批量处理会改变原图吗？", answer: "不会。Pixkit 会生成新的结果文件，原始图片保持不变。" },
   ],

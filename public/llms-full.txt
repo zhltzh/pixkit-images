@@ -1,1089 +1,2594 @@
 # Pixkit — complete content reference
 
-> Browser-based image tools: convert, compress, resize, crop.
+> Free browser-based batch image tools: format conversion, compression, resizing, cropping and watermarking. Images are processed locally and never uploaded to a server. No account, no sign-up.
 > Full text of every public page on https://image.aixuno.com, generated for language models.
 > The condensed index is at https://image.aixuno.com/llms.txt.
-> Generated 2026-11-03. 17 pages.
+> Generated 2026-12-15. 60 pages (English, Chinese zh/ and Korean ko/ editions).
 
 ## Contents
 
-- [Pixkit — 批量图片转换、压缩与尺寸调整](https://image.aixuno.com/)
-- [关于 Pixkit｜AIXUNO 旗下本地图片工具](https://image.aixuno.com/about/)
-- [Pixkit 更新记录｜批量图片工具版本变化](https://image.aixuno.com/changelog/)
-- [Pixkit 隐私说明｜图片在浏览器本地处理](https://image.aixuno.com/privacy/)
-- [免费批量压缩图片｜本地压缩 JPG、PNG、WebP｜Pixkit](https://image.aixuno.com/tools/batch-image-compressor/)
-- [批量裁剪与旋转图片｜统一图片比例｜Pixkit](https://image.aixuno.com/tools/batch-image-crop-rotate/)
-- [批量调整图片尺寸｜等比例缩放 JPG、PNG、WebP｜Pixkit](https://image.aixuno.com/tools/batch-image-resizer/)
-- [批量添加图片水印与重命名｜浏览器本地处理｜Pixkit](https://image.aixuno.com/tools/batch-image-watermark-rename/)
-- [批量压缩 JPG｜免费减小照片文件体积｜Pixkit](https://image.aixuno.com/tools/compress-jpg/)
-- [图片裁剪为 1:1｜批量制作方形图片｜Pixkit](https://image.aixuno.com/tools/crop-image-square/)
-- [免费批量图片格式转换｜JPG、PNG、WebP、AVIF｜Pixkit](https://image.aixuno.com/tools/image-format-converter/)
-- [JPG 转 PNG｜免费批量转换并保留清晰度｜Pixkit](https://image.aixuno.com/tools/jpg-to-png/)
-- [JPG 转 WebP｜免费批量转换网页图片｜Pixkit](https://image.aixuno.com/tools/jpg-to-webp/)
-- [PNG 转 JPG｜免费批量转换并减小图片体积｜Pixkit](https://image.aixuno.com/tools/png-to-jpg/)
-- [PNG 转 WebP｜批量转换并保留透明背景｜Pixkit](https://image.aixuno.com/tools/png-to-webp/)
-- [WebP 转 JPG｜免费批量转换兼容图片｜Pixkit](https://image.aixuno.com/tools/webp-to-jpg/)
-- [WebP 转 PNG｜批量转换并保留透明背景｜Pixkit](https://image.aixuno.com/tools/webp-to-png/)
+- [Pixkit Batch Image Tools](https://image.aixuno.com/en/)
+- [About Pixkit | AIXUNO local image tools](https://image.aixuno.com/en/about/)
+- [Pixkit Changelog | Batch image tool updates](https://image.aixuno.com/en/changelog/)
+- [Contact | Pixkit image tool feedback](https://image.aixuno.com/en/contact/)
+- [Pixkit Disclaimer | Results & usage notes](https://image.aixuno.com/en/disclaimer/)
+- [Pixkit Privacy | Images processed in your browser](https://image.aixuno.com/en/privacy/)
+- [Pixkit Terms | Free image tool terms of service](https://image.aixuno.com/en/terms/)
+- [Free Batch Image Compressor | Local JPG, PNG, WebP · Pixkit](https://image.aixuno.com/en/tools/batch-image-compressor/)
+- [Batch Crop and Rotate Images | Unify aspect ratios · Pixkit](https://image.aixuno.com/en/tools/batch-image-crop-rotate/)
+- [Batch Image Resizer | Proportional JPG, PNG, WebP · Pixkit](https://image.aixuno.com/en/tools/batch-image-resizer/)
+- [Batch Image Watermark and Rename | Local browser processing · Pixkit](https://image.aixuno.com/en/tools/batch-image-watermark-rename/)
+- [Batch JPG compressor | Shrink photos for free · Pixkit](https://image.aixuno.com/en/tools/compress-jpg/)
+- [Crop images to 1:1 | Batch square photos · Pixkit](https://image.aixuno.com/en/tools/crop-image-square/)
+- [Free Batch Image Format Converter | JPG, PNG, WebP, AVIF · Pixkit](https://image.aixuno.com/en/tools/image-format-converter/)
+- [JPG to PNG | Free batch conversion, sharpness kept · Pixkit](https://image.aixuno.com/en/tools/jpg-to-png/)
+- [JPG to WebP | Free batch conversion for the web · Pixkit](https://image.aixuno.com/en/tools/jpg-to-webp/)
+- [PNG to JPG | Free batch conversion, smaller files · Pixkit](https://image.aixuno.com/en/tools/png-to-jpg/)
+- [PNG to WebP | Batch conversion, transparency kept · Pixkit](https://image.aixuno.com/en/tools/png-to-webp/)
+- [WebP to JPG | Free batch conversion for compatibility · Pixkit](https://image.aixuno.com/en/tools/webp-to-jpg/)
+- [WebP to PNG | Batch conversion, transparency kept · Pixkit](https://image.aixuno.com/en/tools/webp-to-png/)
+- [Pixkit 批量图片处理工具](https://image.aixuno.com/zh/)
+- [关于 Pixkit｜AIXUNO 旗下本地图片工具](https://image.aixuno.com/zh/about/)
+- [Pixkit 更新记录｜批量图片工具版本变化](https://image.aixuno.com/zh/changelog/)
+- [联系我们｜Pixkit 图片工具反馈](https://image.aixuno.com/zh/contact/)
+- [Pixkit 免责声明｜图片处理结果与使用建议](https://image.aixuno.com/zh/disclaimer/)
+- [Pixkit 隐私说明｜图片在浏览器本地处理](https://image.aixuno.com/zh/privacy/)
+- [Pixkit 使用条款｜免费图片工具服务条款](https://image.aixuno.com/zh/terms/)
+- [免费批量压缩图片｜本地压缩 JPG、PNG、WebP · Pixkit](https://image.aixuno.com/zh/tools/batch-image-compressor/)
+- [批量裁剪与旋转图片｜统一图片比例 · Pixkit](https://image.aixuno.com/zh/tools/batch-image-crop-rotate/)
+- [批量调整图片尺寸｜等比例缩放 JPG、PNG、WebP · Pixkit](https://image.aixuno.com/zh/tools/batch-image-resizer/)
+- [批量添加图片水印与重命名｜浏览器本地处理 · Pixkit](https://image.aixuno.com/zh/tools/batch-image-watermark-rename/)
+- [批量压缩 JPG｜免费减小照片文件体积 · Pixkit](https://image.aixuno.com/zh/tools/compress-jpg/)
+- [图片裁剪为 1:1｜批量制作方形图片 · Pixkit](https://image.aixuno.com/zh/tools/crop-image-square/)
+- [免费批量图片格式转换｜JPG、PNG、WebP、AVIF · Pixkit](https://image.aixuno.com/zh/tools/image-format-converter/)
+- [JPG 转 PNG｜免费批量转换并保留清晰度 · Pixkit](https://image.aixuno.com/zh/tools/jpg-to-png/)
+- [JPG 转 WebP｜免费批量转换网页图片 · Pixkit](https://image.aixuno.com/zh/tools/jpg-to-webp/)
+- [PNG 转 JPG｜免费批量转换并减小图片体积 · Pixkit](https://image.aixuno.com/zh/tools/png-to-jpg/)
+- [PNG 转 WebP｜批量转换并保留透明背景 · Pixkit](https://image.aixuno.com/zh/tools/png-to-webp/)
+- [WebP 转 JPG｜免费批量转换兼容图片 · Pixkit](https://image.aixuno.com/zh/tools/webp-to-jpg/)
+- [WebP 转 PNG｜批量转换并保留透明背景 · Pixkit](https://image.aixuno.com/zh/tools/webp-to-png/)
+- [Pixkit 이미지 일괄 처리 도구](https://image.aixuno.com/ko/)
+- [Pixkit 소개｜AIXUNO 로컬 이미지 도구](https://image.aixuno.com/ko/about/)
+- [Pixkit 업데이트 내역｜이미지 도구 버전 변화](https://image.aixuno.com/ko/changelog/)
+- [문의하기｜Pixkit 이미지 도구 피드백](https://image.aixuno.com/ko/contact/)
+- [Pixkit 면책조항｜처리 결과와 사용 권고](https://image.aixuno.com/ko/disclaimer/)
+- [Pixkit 개인정보 안내｜이미지 브라우저 로컬 처리](https://image.aixuno.com/ko/privacy/)
+- [Pixkit 서비스 이용약관｜무료 이미지 도구](https://image.aixuno.com/ko/terms/)
+- [무료 이미지 일괄 압축｜JPG·PNG·WebP 로컬 압축 · Pixkit](https://image.aixuno.com/ko/tools/batch-image-compressor/)
+- [이미지 일괄 자르기·회전｜비율 통일 · Pixkit](https://image.aixuno.com/ko/tools/batch-image-crop-rotate/)
+- [이미지 크기 일괄 조정｜JPG·PNG·WebP 등비 축소 · Pixkit](https://image.aixuno.com/ko/tools/batch-image-resizer/)
+- [이미지 워터마크·일괄 이름 변경｜브라우저 로컬 처리 · Pixkit](https://image.aixuno.com/ko/tools/batch-image-watermark-rename/)
+- [JPG 일괄 압축｜사진 용량 무료 감소 · Pixkit](https://image.aixuno.com/ko/tools/compress-jpg/)
+- [이미지 1:1 자르기｜정사각형 일괄 제작 · Pixkit](https://image.aixuno.com/ko/tools/crop-image-square/)
+- [무료 이미지 형식 일괄 변환｜JPG·PNG·WebP·AVIF · Pixkit](https://image.aixuno.com/ko/tools/image-format-converter/)
+- [JPG→PNG 무료 일괄 변환｜선명도 유지 · Pixkit](https://image.aixuno.com/ko/tools/jpg-to-png/)
+- [JPG→WebP 무료 일괄 변환｜웹 이미지 최적화 · Pixkit](https://image.aixuno.com/ko/tools/jpg-to-webp/)
+- [PNG→JPG 무료 일괄 변환｜파일 용량 감소 · Pixkit](https://image.aixuno.com/ko/tools/png-to-jpg/)
+- [PNG→WebP 일괄 변환｜투명 배경 유지 · Pixkit](https://image.aixuno.com/ko/tools/png-to-webp/)
+- [WebP→JPG 무료 일괄 변환｜호환성 확보 · Pixkit](https://image.aixuno.com/ko/tools/webp-to-jpg/)
+- [WebP→PNG 일괄 변환｜투명 배경 보존 · Pixkit](https://image.aixuno.com/ko/tools/webp-to-png/)
+
+---
+## Pixkit Batch Image Tools
+
+URL: https://image.aixuno.com/en/
+Summary: Convert, compress, resize, crop and watermark images in batch, locally in your browser. JPG, PNG, WebP, AVIF; import BMP, ICO, SVG.
+
+Many images, made simple.
+Convert formats, compress, resize and crop — no upload, no sign-up.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renamePixkit
+Convert formats, compress, resize and crop — no upload, no sign-up.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Pick a tool
+Choose format conversion, compression, resizing, crop & rotate or watermark & rename.
+02Add many images
+Drop files, pick a folder, or paste images from the clipboard.
+03Configure and download
+Tune the settings, process in batch, download one by one or as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Pixkit指南Free batch processing for JPG, PNG, WebP, AVIF and more
+Pixkit is a browser-local image workbench. Import JPG, JPEG, PNG, WebP, AVIF, BMP, ICO, SVG to convert formats, compress, limit dimensions, crop, rotate, add text or image watermarks and rename in batch. Nothing is ever uploaded.
+Why local processing?
+Images decode and render on your device: no upload waiting, and private assets never leave.
+Supported formats
+Main inputs and outputs are JPG, PNG, WebP and AVIF; BMP, ICO and SVG import for conversion.
+Originals protected
+Every batch creates new result files; originals are never modified.
+FAQ
+Does Pixkit upload or store my images?
+No. Pixkit (image.aixuno.com) runs core processing in your current browser — images never reach any server, and the tool is free with no sign-up.
+How many images can I process at once?
+There is no artificial cap; the practical limit is your device's memory, resolution and browser performance.
+Does batch processing modify my originals?
+No. Pixkit generates new result files and keeps originals intact.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
 
 ---
 
-## Pixkit — 批量图片转换、压缩与尺寸调整
+## About Pixkit | AIXUNO local image tools
 
-URL: https://image.aixuno.com/
-Summary: 免费的浏览器本地批量图片工具，支持 JPG、PNG、WebP、AVIF 转换，并可导入 BMP、ICO、SVG 进行压缩、裁剪、尺寸调整和水印处理。
+URL: https://image.aixuno.com/en/about/
+Summary: Learn about Pixkit’s positioning, in-browser local processing, supported image tasks and privacy principles.
 
-PIXKIT · 浏览器本地批量图片工具 批量图片，简单处理。
- 格式转换、压缩、调整尺寸和裁剪；无需上传，无需登录。
+关于 Pixkit
+Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。
+我们解决什么问题？
+Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。
+为什么采用本地处理？
+图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。
+支持哪些图片格式？
+主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。
+产品与品牌
+Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。
 
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
+---
 
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
+## Pixkit Changelog | Batch image tool updates
 
- ↻ Pixkit
- 格式转换、压缩、调整尺寸和裁剪；无需上传，无需登录。
+URL: https://image.aixuno.com/en/changelog/
+Summary: Track updates to format conversion, compression, cropping, watermarks, SEO and local browser processing.
 
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
+Pixkit 更新记录
+记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。
+2026-08-09 · 搜索与内容体系
+增加 JPG、PNG、WebP 常见格式转换任务页。
+增加批量压缩 JPG 和 1:1 方形裁剪任务页。
+增加关于、隐私和更新记录页面。
+强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。
+明确允许 OAI-SearchBot 抓取公开内容。
+2026-08-05 · 首次公开版本
+上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。
+支持单张下载和 ZIP 下载。
+加入独立工具 URL、FAQ、操作步骤和结构化数据。
 
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
+---
 
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+## Contact | Pixkit image tool feedback
+
+URL: https://image.aixuno.com/en/contact/
+Summary: Send issues, feature ideas or partnership proposals to the Pixkit team — we usually reply within a few days.
+
+联系我们
+每一条消息我们都会阅读，通常几天内回复。
+邮件反馈
+bushiyayaya@qq.com
+问题反馈
+发现缺陷或有功能建议？请说明使用的浏览器与设备，并尽可能附上示例图片（请勿发送涉及隐私的照片）。
+其他站点的反馈
+AIXUNO 站群其他工具的问题，请通过对应站点页脚的联系方式反馈，这样能更快找到负责的维护者。
+
+---
+
+## Pixkit Disclaimer | Results & usage notes
+
+URL: https://image.aixuno.com/en/disclaimer/
+Summary: Pixkit disclaimer: output quality, batch-operation advice, third-party links and trademark ownership.
+
+免责声明
+使用 Pixkit 前请了解以下事项。最后更新：2026 年 11 月 20 日。
+处理结果
+格式转换、压缩、裁剪与水印均为尽力而为的算法处理。结果质量取决于原图与浏览器能力，请在分发或商用前自行检查输出效果。
+批量操作
+批量处理大量图片时，建议先用少量样本确认参数效果，再处理全部图片，避免参数不当造成批量返工。
+浏览器兼容性
+AVIF 等新格式的导出能力取决于浏览器实现。不同浏览器的结果可能存在差异，请以你实际使用的浏览器输出为准。
+商标与归属
+JPG、PNG、WebP、AVIF 等均为各自所有者的商标或产物，与 AIXUNO 无从属关系。页面提及的第三方项目仅用于说明兼容性。
+外部链接
+页面链接到 AIXUNO 站群或其他资源仅为方便起见，我们对外部站点的内容与做法不承担责任。
+
+---
+
+## Pixkit Privacy | Images processed in your browser
+
+URL: https://image.aixuno.com/en/privacy/
+Summary: How Pixkit processes images locally in your browser, what data never uploads, and what to keep in mind.
+
+Pixkit 隐私说明
+Pixkit 的核心图片处理在当前浏览器中完成，图片无需提交到 Pixkit 服务器。最后更新：2026 年 8 月 9 日。
+图片与文件
+用户选择、拖入、粘贴的图片以及用于水印的图片保存在当前页面会话中，并通过浏览器能力进行处理。Pixkit 不要求创建账户，也不会主动把这些图片上传到服务器。
+处理结果
+转换、压缩、裁剪、旋转、水印和 ZIP 文件均由当前设备生成。关闭或刷新页面后，尚未下载的临时结果可能丢失。
+访问与统计
+托管服务可能记录维持网站安全和稳定所需的常规访问日志。未来如接入访问统计或错误监测，我们会在此说明使用目的和范围，不会把用户图片作为统计内容。
+第三方链接
+页面可能链接到 AIXUNO 或其他相关资源。离开 Pixkit 后，目标网站适用其自身的隐私政策。
+
+---
+
+## Pixkit Terms | Free image tool terms of service
+
+URL: https://image.aixuno.com/en/terms/
+Summary: Pixkit terms of service: how the service is provided, your content rights, acceptable use and liability limits.
+
+使用条款
+使用 Pixkit 即表示同意以下条款。最后更新：2026 年 11 月 20 日。
+1. 服务说明
+Pixkit 是免费的浏览器本地图片处理工具，按"现状"提供。我们可能随时调整、暂停或终止部分功能，恕不另行通知。
+2. 你的内容
+你添加到页面的图片与生成的结果都在你的设备上处理，不会传输给我们。你保留对自己内容的全部权利，我们不对你处理的内容主张任何权利。
+3. 可接受的使用
+你承诺不利用 Pixkit 处理无权使用的图片，不违反任何适用法律，不对网站进行自动化滥用或破坏其可用性的尝试。
+4. 责任限制
+在法律允许的最大范围内，AIXUNO 对因使用或无法使用本服务造成的任何损失不承担责任。重要素材请自行保留备份。
+5. 条款变更
+我们可能更新本条款。变更生效后继续使用本服务即视为接受修订后的条款。
+
+---
+
+## Free Batch Image Compressor | Local JPG, PNG, WebP · Pixkit
+
+URL: https://image.aixuno.com/en/tools/batch-image-compressor/
+Summary: Compress JPG, PNG, WebP and AVIF in batch without uploading. Keep the original format or convert to smaller WebP or AVIF.
+
+Batch-compress images, shrink file sizes
+Set one output format and quality level for everything, and balance sharpness against file size.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameBatch Compress
+Set one output format and quality level for everything, and balance sharpness against file size.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Import images
+Select multiple JPG, PNG, WebP or AVIF images at once.
+02Choose format and quality
+Keep the original or pick WebP, AVIF, JPG or PNG, then start adjusting quality around 82%.
+03Compress and download
+Generate the batch, then download individually or as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Batch Compress指南How to batch-compress images and keep them sharp
+After adding images, keep the original format or pick WebP, AVIF, JPG or PNG, then adjust quality. Photos usually do best as WebP or JPG; transparent assets suit PNG or WebP. Start around 75%–85% quality.
+Quality vs size
+Lower quality usually means smaller files, but too low introduces blur or banding.
+Photo formats
+Photos shrink most visibly as WebP or JPG.
+PNG compression
+Keeping PNG limits what the quality slider can do; choose WebP for a bigger reduction with transparency kept.
+FAQ
+Are my images uploaded for compression?
+No. Pixkit (image.aixuno.com) decodes, compresses and generates files entirely in your current browser — free, no upload.
+Is a higher quality number always better?
+Higher values keep more detail but produce bigger files. Web images need a balance.
+Why is PNG compression underwhelming?
+PNG suits transparent and graphic assets. Photos get much smaller as WebP or JPG.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+Compress JPG→
 
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
+---
 
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
+## Batch Crop and Rotate Images | Unify aspect ratios · Pixkit
 
- ∞ 不限次数 无需注册，打开网页就能使用。
+URL: https://image.aixuno.com/en/tools/batch-image-crop-rotate/
+Summary: Batch-crop images to a ratio, choose the keep region, rotate or flip — all in your browser with common square, landscape and portrait ratios.
 
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
+Batch-crop images and unify orientation
+Unify aspect ratios, pick which region to keep, and batch-rotate or flip.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameCrop & Rotate
+Unify aspect ratios, pick which region to keep, and batch-rotate or flip.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add images
+Choose several images that need the same framing or direction.
+02Set framing and direction
+Pick the crop ratio and keep region, then set rotation or flipping.
+03Preview and process
+Confirm the framing, generate new images in batch; originals stay untouched.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Crop & Rotate指南How to batch-crop images to one ratio
+Pick 1:1, 4:3, 3:4, 16:9 or 9:16, choose one of nine keep positions, then rotate everything 90, 180 or 270 degrees or flip horizontally or vertically.
+Nine-point positioning
+Choose top-left, top, top-right, left, center, right, bottom-left, bottom or bottom-right as the keep region.
+Common ratios
+1:1 suits avatars and product shots, 16:9 suits landscape, 9:16 suits vertical content.
+One pass
+Crop, rotate and flip in a single batch to avoid repeated export losses.
+FAQ
+Can I choose which region to keep when cropping?
+Yes. Nine positions are available for subjects anywhere in the frame.
+Does cropping overwrite the originals?
+No. Pixkit (image.aixuno.com) downloads cropped and rotated results as new files — originals stay untouched.
+Can I crop, rotate and flip at once?
+Yes. All three run in one batch and produce a new file.
+Related toolsKeep going with these
+Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+Crop to 1:1→
 
- 01 选择处理工具
- 根据目标选择格式转换、压缩、尺寸、裁剪旋转或水印命名。
+---
 
- 02 添加多张图片
- 拖入图片、选择文件夹，或直接粘贴剪贴板中的图片。
+## Batch Image Resizer | Proportional JPG, PNG, WebP · Pixkit
 
- 03 设置并下载
- 调整参数后批量处理，单张下载或打包为 ZIP。
+URL: https://image.aixuno.com/en/tools/batch-image-resizer/
+Summary: Resize image width in batch, locally in your browser. Proportional scaling; originals untouched.
 
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
+Batch-resize image dimensions and width
+Set one maximum width for every image and the original ratio is preserved automatically.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameBatch Resize
+Set one maximum width for every image and the original ratio is preserved automatically.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add many images
+Drop images or pick a folder of them.
+02Set maximum width
+Type a target width or choose the 800, 1200, 1600 or 1920 pixel preset.
+03Scale and download
+Shrink proportionally in batch, then download everything at once.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Batch Resize指南How to batch-resize images without distortion
+Set a unified maximum width and Pixkit computes output sizes from the original aspect ratio. By default only larger images are shrunk, so small pictures never get blown up and degraded.
+Ratio preserved
+Height is computed from the original aspect ratio, so nothing gets stretched.
+No upscaling
+Small images are not enlarged by default, avoiding blur, jaggies and pointless file growth.
+Web usage
+Content images commonly use 1200–1600 pixels; match the actual display width of your page.
+FAQ
+Will resizing distort my images?
+No. With proportional scaling on, height follows the original aspect ratio.
+Can I enlarge small images?
+Upscaling is off by default because it produces visible blur and jaggies.
+What width should web images use?
+Typical content images land at 1200 or 1600 pixels. Match your page container and high-DPI needs.
+Related toolsKeep going with these
+Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→
+Common tasksJump straight to a task
 
- Pixkit 指南 免费批量处理 JPG、PNG、WebP、AVIF 等图片
- Pixkit 是一款浏览器本地图片处理工具。可以导入 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO、SVG，统一转换格式、压缩体积、限制尺寸、裁剪、旋转、添加文字或图片水印并批量重命名。处理过程不需要上传图片。
+---
 
- 为什么选择本地处理？
- 图片直接在设备中解码和生成，减少上传等待，也避免私人素材离开设备。
+## Batch Image Watermark and Rename | Local browser processing · Pixkit
 
- 支持哪些图片格式？
- 主要输入输出为 JPG、PNG、WebP、AVIF，并可导入 BMP、ICO、SVG 转换为常用格式。
+URL: https://image.aixuno.com/en/tools/batch-image-watermark-rename/
+Summary: Batch-add text or brand-image watermarks without uploading, adjust size and opacity, and unify output filenames.
 
- 批量处理会修改原图吗？
- 不会。Pixkit 生成新的结果文件，原始图片保持不变。
+Batch-add watermarks and unify filenames
+Add a bottom-right text or top-right brand-image watermark while tidying output filenames.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameWatermark & Rename
+Add a bottom-right text or top-right brand-image watermark while tidying output filenames.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Import images
+Select images that need consistent branding or filenames.
+02Set watermark and prefix
+Enter text or choose a brand image, adjust opacity and size, then set the filename prefix.
+03Generate and tidy up
+Draw watermarks in batch, name files sequentially and download as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Watermark & Rename指南How to add text/image watermarks and rename in batch
+Type a text watermark or pick a brand image, then adjust the image watermark's size and opacity. Pixkit applies it to every image and outputs files with one prefix and sequential numbering. Originals are never overwritten.
+Two watermarks
+A bottom-right text watermark and a top-right image watermark are supported, even together.
+Batch naming
+Outputs use one prefix plus sequence numbers, easy to archive and upload.
+Local preview
+Watermark images stay on your device; check size and opacity on thumbnails before processing.
+FAQ
+Are watermark images uploaded?
+No. Pixkit (image.aixuno.com) draws watermarks and renames files entirely in your current browser.
+Can I rename without adding a watermark?
+Yes. Leave the text empty and skip the watermark image to just tidy filenames.
+Can the image watermark be resized and made translucent?
+Yes. After choosing the image, adjust its relative size and opacity before processing.
+Related toolsKeep going with these
+Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→
+Common tasksJump straight to a task
 
- 常见问题
- Pixkit 会上传或保存我的图片吗？
- 不会。核心图片处理在当前浏览器中完成，图片不会提交到 Pixkit 服务器。
+---
 
- 可以一次处理多少张图片？
- 没有人为设置的次数限制；实际数量取决于设备内存、图片分辨率和浏览器性能。
+## Batch JPG compressor | Shrink photos for free · Pixkit
 
- 批量处理会改变原图吗？
- 不会。Pixkit 会生成新的结果文件，原始图片保持不变。
+URL: https://image.aixuno.com/en/tools/compress-jpg/
+Summary: Batch-compress JPG and JPEG locally in your browser. Adjust quality and preview estimated sizes — no uploads.
+
+Batch-compress JPG images
+Unify JPG quality and balance sharpness against file size.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameCompress JPG
+Unify JPG quality and balance sharpness against file size.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add JPGs
+Select multiple JPG/JPEG files at once.
+02Adjust quality
+Start at 82% and tune for your use case.
+03Check results
+Compare sharpness and size, then download.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Compress JPG指南What quality should JPG compression use?
+Start testing web photos at 75%–85%; raise the quality for small text, screenshots or fine textures. Don't judge by file size alone — after downloading, check faces, text edges and gradients.
+Web photos
+Most web photos work well at 75%–85% quality.
+Avoid re-compression
+Repeated JPG compression compounds quality loss — always re-export from the original.
+Originals kept
+Pixkit creates new files; source JPGs are never modified.
+FAQ
+Will JPG compression blur my photos?
+Lossy compression can lose detail — more at lower quality. Start around 82%.
+Why do same-quality files differ in size?
+Dimensions, textures, noise and color complexity all affect the final size.
+Can I compress many photos at once?
+Yes — apply one setting, batch-process and download as a ZIP.
+Related toolsKeep going with these
+Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→
+Common tasksJump straight to a task
+Compress JPG→
+
+---
+
+## Crop images to 1:1 | Batch square photos · Pixkit
+
+URL: https://image.aixuno.com/en/tools/crop-image-square/
+Summary: Batch-crop images to 1:1 squares for free — nine keep positions plus rotation and flipping.
+
+Batch-crop images into 1:1 squares
+Make avatars, product shots and social squares, choosing which region to keep.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameCrop to 1:1
+Make avatars, product shots and social squares, choosing which region to keep.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add images
+Select the images to square up.
+02Choose keep region
+Point at the subject area in the preview or nine-point picker.
+03Batch crop
+Confirm the framing and generate new 1:1 images.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Crop to 1:1指南How to avoid cutting off subjects in 1:1 crops
+Pixkit defaults to 1:1 and offers nine keep positions: top-left, top, top-right, left, center, right, bottom-left, bottom and bottom-right. Save different framings per image or apply one setting to all.
+Use cases
+1:1 suits avatars, product shots, covers and social squares.
+Nine points
+Off-center subjects get their own position, avoiding mis-crops.
+Per-image settings
+Each image can keep its own crop position and rotation.
+FAQ
+Can I choose the keep position?
+Yes — nine positions, or click the preview to pick the region directly.
+Must all images use one position?
+No — save settings per image or apply one to all with a click.
+Does cropping overwrite originals?
+No — results download as new files.
+Related toolsKeep going with these
+Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+Crop to 1:1→
+
+---
+
+## Free Batch Image Format Converter | JPG, PNG, WebP, AVIF · Pixkit
+
+URL: https://image.aixuno.com/en/tools/image-format-converter/
+Summary: Convert JPG, JPEG, PNG, WebP and AVIF in batch, locally in your browser. Import BMP, ICO and SVG into everyday formats.
+
+Batch-convert JPG, PNG, WebP and AVIF
+Add many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameFormat Converter
+Add many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add images
+Drop JPG, JPEG, PNG, WebP, AVIF, BMP, ICO or SVG files — multi-select and folders supported.
+02Pick an output format
+Choose JPG, PNG, WebP or AVIF based on compatibility, transparency and file size.
+03Convert and download
+Run the batch, then download files one by one or as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Format Converter指南How to batch-convert JPG, PNG, WebP and AVIF images
+Add JPG, JPEG, PNG, WebP, AVIF, BMP, ICO or SVG files, pick one output format and start the batch. BMP, ICO and SVG are import formats and convert to JPG, PNG, WebP or AVIF. Choose PNG or WebP when you need transparency.
+Transparency
+PNG, WebP and AVIF keep transparent backgrounds; JPG has no alpha channel.
+Browser support
+WebP is widely supported; AVIF export depends on your current browser.
+Originals stay safe
+Conversion creates new files — originals are never modified.
+Import vs output
+BMP, ICO and SVG are import-only; the main outputs are JPG, PNG, WebP and AVIF.
+FAQ
+Does conversion change my original images?
+No. Pixkit (image.aixuno.com) creates new result files and leaves the originals untouched.
+Which formats keep transparency?
+PNG, WebP and AVIF support transparency; converting to JPG fills transparent areas with a background color.
+Why can't my browser export AVIF?
+AVIF encoding is provided by the browser. If unavailable, use WebP, PNG or JPG instead.
+Can BMP, ICO and SVG keep their format on output?
+They are import formats today. After processing, choose JPG, PNG, WebP or AVIF as the output.
+Related toolsKeep going with these
+Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## JPG to PNG | Free batch conversion, sharpness kept · Pixkit
+
+URL: https://image.aixuno.com/en/tools/jpg-to-png/
+Summary: Convert JPG and JPEG to PNG in batch, locally in your browser — no upload, originals untouched.
+
+Batch-convert JPG to PNG
+Add multiple JPG/JPEG files, generate PNGs, download one by one or as a ZIP.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameJPG to PNG
+Add multiple JPG/JPEG files, generate PNGs, download one by one or as a ZIP.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add JPGs
+Drop, paste or select multiple JPG/JPEG images.
+02Confirm PNG output
+The output format is pre-set to PNG — start right away.
+03Download PNGs
+Download results individually or bundle everything as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG to PNG指南How to batch-convert JPG to PNG
+Pick JPG or JPEG files and Pixkit pre-sets PNG output. PNG suits lossless archiving, further editing and transparent-asset workflows; note that JPG originals have no alpha channel, so conversion never removes the background.
+Quality
+PNG is lossless; the conversion applies no further JPG-style lossy compression.
+Transparency
+JPG has no alpha channel, so the background stays exactly as in the original.
+File size
+Photos usually grow as PNG; graphics, screenshots and text assets suit PNG best.
+FAQ
+Does JPG to PNG make images sharper?
+It can't restore details JPG already lost, but PNG output stops further lossy compression.
+Will the background become transparent?
+No. Format conversion is not background removal; the original background remains.
+Can I convert many JPGs at once?
+Yes — multi-select, folders, drag-and-drop and ZIP download are all supported.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## JPG to WebP | Free batch conversion for the web · Pixkit
+
+URL: https://image.aixuno.com/en/tools/jpg-to-webp/
+Summary: Convert JPG to WebP in batch to optimize web image size; processed locally in your browser, nothing uploaded.
+
+Batch-convert JPG to WebP
+Produce size-friendly WebP files for websites, blogs and product images.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameJPG to WebP
+Produce size-friendly WebP files for websites, blogs and product images.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Import JPGs
+Add the JPG/JPEG files destined for the web.
+02Output WebP
+WebP is pre-selected — process right away.
+03Check and download
+Verify sharpness, then download or ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG to WebP指南Why convert JPG to WebP?
+WebP usually shrinks photos at similar visual quality and is widely supported by modern browsers. After converting, spot-check faces, text edges and gradients before publishing.
+Web usage
+WebP suits content images, product shots, covers and thumbnails.
+Compatibility
+All major modern browsers support WebP.
+SEO value
+Smaller images cut transfer volume, but rankings depend on overall page experience and content quality.
+FAQ
+Is WebP always smaller than JPG?
+Most photos are smaller at similar quality, but results depend on content and encoding quality.
+Does JPG to WebP affect sharpness?
+Lossy output may introduce slight changes — spot-check key details afterwards.
+Can I batch-convert and download together?
+Yes — single downloads or a full ZIP after processing.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## PNG to JPG | Free batch conversion, smaller files · Pixkit
+
+URL: https://image.aixuno.com/en/tools/png-to-jpg/
+Summary: Batch-convert PNG to JPG locally in your browser — ideal for photos and web images without transparency.
+
+Batch-convert PNG to JPG
+Turn PNGs that don't need transparency into widely compatible JPGs — nothing uploaded.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renamePNG to JPG
+Turn PNGs that don't need transparency into widely compatible JPGs — nothing uploaded.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add PNGs
+Select one or more PNG images.
+02Check the background
+Make sure white is acceptable for transparent regions.
+03Convert and download
+Generate JPGs in batch, download individually or as a ZIP.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG to JPG指南What to know before PNG to JPG
+JPG has no alpha channel, so transparent areas export with a white background. Photo-type PNGs shrink dramatically as JPG; logos, icons and transparent assets should stay PNG or move to WebP.
+Transparent areas
+JPG has no transparency; transparent pixels are filled with white.
+Great for photos
+Photos and gradient-heavy images suit JPG.
+Poor for icons
+Text, line art, logos and transparent assets are better kept as PNG.
+FAQ
+Why does the background turn white?
+JPG has no alpha channel, so transparent pixels must become an opaque color.
+Is PNG to JPG always smaller?
+Photos usually shrink a lot; flat graphics or tiny PNGs may not.
+Are original PNGs overwritten?
+No. Pixkit only creates new JPG files.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## PNG to WebP | Batch conversion, transparency kept · Pixkit
+
+URL: https://image.aixuno.com/en/tools/png-to-webp/
+Summary: Batch-convert PNG to WebP for free — ideal for shrinking transparent images, logos and web assets.
+
+Batch-convert PNG to WebP
+Keep transparency while producing lighter WebP files for the web.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renamePNG to WebP
+Keep transparency while producing lighter WebP files for the web.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add PNGs
+Select transparent or opaque PNG images.
+02Convert to WebP
+The output format is pre-set to WebP.
+03Check transparency
+Confirm edges and transparency, then download.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG to WebP指南Does PNG to WebP keep transparency?
+WebP supports an alpha channel, so most transparent PNGs stay transparent. Keep the PNG for pixel-perfect archival masters; WebP works best as the web deliverable.
+Transparency
+WebP supports alpha, suiting logos, product shots and UI assets.
+Originals kept
+Conversion creates new files; your archival PNGs are untouched.
+Size difference
+Complex transparent assets shrink well; simple small images may barely change.
+FAQ
+Is transparency preserved after PNG to WebP?
+Usually yes. Check edges once on dark and once on light backgrounds after downloading.
+Can WebP be used for logos?
+For web display, yes — but keep the original PNG or vector file alongside.
+Are images uploaded?
+No — decoding and conversion run in your current browser.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## WebP to JPG | Free batch conversion for compatibility · Pixkit
+
+URL: https://image.aixuno.com/en/tools/webp-to-jpg/
+Summary: Batch-convert WebP to JPG for software, systems and upload platforms that don't accept WebP.
+
+Batch-convert WebP to JPG
+Produce more compatible JPGs for legacy software, documents and upload platforms.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameWebP to JPG
+Produce more compatible JPGs for legacy software, documents and upload platforms.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add WebP files
+Drop or select multiple WebP images.
+02Confirm JPG output
+JPG is pre-selected.
+03Convert and download
+Generate compatible JPGs in batch.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP to JPG指南When should you convert WebP to JPG?
+Convert when editors, office systems or upload platforms reject WebP. JPG has no alpha channel; WebP files with transparency are better converted to PNG.
+Software support
+JPG works with older image software, office documents and most upload platforms.
+Transparency limits
+Transparent WebP areas become white in JPG.
+Originals safe
+Source WebP files are never overwritten or deleted.
+FAQ
+Transparent WebP: JPG or PNG?
+Choose PNG to keep transparency; choose JPG when compatibility matters most.
+Why might the file grow?
+Different formats and encoding settings yield different sizes — compatibility conversion doesn't guarantee savings.
+Can I convert multiple files?
+Yes — batch processing and ZIP download are supported.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Batch ResizeSet one maximum width for every image and the original ratio is preserved automatically.→Batch CompressSet one output format and quality level for everything, and balance sharpness against file size.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## WebP to PNG | Batch conversion, transparency kept · Pixkit
+
+URL: https://image.aixuno.com/en/tools/webp-to-png/
+Summary: Batch-convert WebP to PNG locally in your browser — perfect for further editing and transparency.
+
+Batch-convert WebP to PNG
+Turn WebP into universal PNGs for design tools and transparent-asset archiving.
+DefaultFormat ConverterJPG, PNG, WebP, AVIFPopularBatch CompressSmaller files, same sharpnessBatchBatch ResizeUnify width proportionallyEditCrop & RotateUnify ratio and directionMoreWatermark & RenameWatermark and renameWebP to PNG
+Turn WebP into universal PNGs for design tools and transparent-asset archiving.
+↓Drop images hereBatch selection supported — nothing is uploadedChoose images▤Choose folder⎘Paste images (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01Add WebP files
+Select the WebP images to edit or archive.
+02Output PNG
+PNG output is pre-set.
+03Check and download
+Verify transparent edges, then download the PNGs.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP to PNG指南Does WebP to PNG keep transparency?
+Both formats support alpha, so transparent WebP usually stays transparent. PNG is lossless and may be larger than WebP, but it suits ongoing editing and traditional design workflows.
+Further editing
+PNG is more widely accepted by traditional design and office software.
+Transparency
+The alpha channel is usually preserved.
+Size
+PNGs can be notably larger than the source WebP — a format trait.
+FAQ
+Does WebP to PNG lose quality?
+PNG output is lossless, but details lost during the original WebP encoding can't be restored.
+Why is the PNG bigger?
+PNG uses lossless encoding; photos typically take more space than WebP.
+Do I need to be online?
+No — images convert locally in the browser.
+Related toolsKeep going with these
+Format ConverterAdd many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.→Watermark & RenameAdd a bottom-right text or top-right brand-image watermark while tidying output filenames.→Crop & RotateUnify aspect ratios, pick which region to keep, and batch-rotate or flip.→
+Common tasksJump straight to a task
+JPG to PNG→PNG to JPG→JPG to WebP→PNG to WebP→WebP to JPG→WebP to PNG→
+
+---
+
+## Pixkit 批量图片处理工具
+
+URL: https://image.aixuno.com/zh/
+Summary: 免费在线批量图片工具：格式转换、压缩、调整尺寸、裁剪和添加水印全部在浏览器本地完成，图片不上传服务器，保护隐私。支持 JPG、PNG、WebP、AVIF 互转，可导入 BMP、ICO、SVG，处理完成可打包 ZIP 下载。
+
+批量图片，简单处理。
+格式转换、压缩、调整尺寸和裁剪；无需上传，无需登录。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名Pixkit
+格式转换、压缩、调整尺寸和裁剪；无需上传，无需登录。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01选择处理工具
+根据目标选择格式转换、压缩、尺寸、裁剪旋转或水印命名。
+02添加多张图片
+拖入图片、选择文件夹，或直接粘贴剪贴板中的图片。
+03设置并下载
+调整参数后批量处理，单张下载或打包为 ZIP。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Pixkit指南免费批量处理 JPG、PNG、WebP、AVIF 等图片
+Pixkit 是一款浏览器本地图片处理工具。可以导入 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO、SVG，统一转换格式、压缩体积、限制尺寸、裁剪、旋转、添加文字或图片水印并批量重命名。处理过程不需要上传图片。
+为什么选择本地处理？
+图片直接在设备中解码和生成，减少上传等待，也避免私人素材离开设备。
+支持哪些图片格式？
+主要输入输出为 JPG、PNG、WebP、AVIF，并可导入 BMP、ICO、SVG 转换为常用格式。
+批量处理会修改原图吗？
+不会。Pixkit 生成新的结果文件，原始图片保持不变。
+常见问题
+Pixkit 会上传或保存我的图片吗？
+不会。Pixkit（image.aixuno.com）的核心图片处理在当前浏览器中完成，图片不会提交到任何服务器。
+可以一次处理多少张图片？
+没有人为设置的次数限制；实际数量取决于设备内存、图片分辨率和浏览器性能。
+批量处理会改变原图吗？
+不会。Pixkit 会生成新的结果文件，原始图片保持不变。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
 ## 关于 Pixkit｜AIXUNO 旗下本地图片工具
 
-URL: https://image.aixuno.com/about/
-Summary: 了解 Pixkit 的产品定位、浏览器本地处理方式、支持的图片任务和隐私原则。
+URL: https://image.aixuno.com/zh/about/
+Summary: 了解 Pixkit 的产品定位、浏览器本地处理方式、支持的图片任务和隐私原则，以及它与 AIXUNO 工具家族 PDF、压缩、Markdown 站点的关系与互链。
 
-ABOUT PIXKIT 关于 Pixkit
- Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。
- 我们解决什么问题？
- Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。
-
- 为什么采用本地处理？
- 图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。
-
- 支持哪些图片格式？
- 主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。
-
- 产品与品牌
- Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。
+关于 Pixkit
+Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。
+我们解决什么问题？
+Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。
+为什么采用本地处理？
+图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。
+支持哪些图片格式？
+主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。
+产品与品牌
+Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。
 
 ---
 
 ## Pixkit 更新记录｜批量图片工具版本变化
 
-URL: https://image.aixuno.com/changelog/
-Summary: 查看 Pixkit 格式转换、图片压缩、裁剪、水印、SEO 和浏览器本地处理能力的更新记录。
+URL: https://image.aixuno.com/zh/changelog/
+Summary: 查看 Pixkit 批量图片工具的更新记录：格式转换、图片压缩、裁剪、水印、批量重命名、SEO 优化与浏览器本地处理能力的每次功能新增与修复内容。
 
-CHANGELOG Pixkit 更新记录
- 记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。
- 2026-08-09 · 搜索与内容体系
- 增加 JPG、PNG、WebP 常见格式转换任务页。
- 增加批量压缩 JPG 和 1:1 方形裁剪任务页。
- 增加关于、隐私和更新记录页面。
- 强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。
- 明确允许 OAI-SearchBot 抓取公开内容。
+Pixkit 更新记录
+记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。
+2026-08-09 · 搜索与内容体系
+增加 JPG、PNG、WebP 常见格式转换任务页。
+增加批量压缩 JPG 和 1:1 方形裁剪任务页。
+增加关于、隐私和更新记录页面。
+强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。
+明确允许 OAI-SearchBot 抓取公开内容。
+2026-08-05 · 首次公开版本
+上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。
+支持单张下载和 ZIP 下载。
+加入独立工具 URL、FAQ、操作步骤和结构化数据。
 
- 2026-08-05 · 首次公开版本
- 上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。
- 支持单张下载和 ZIP 下载。
- 加入独立工具 URL、FAQ、操作步骤和结构化数据。
+---
+
+## 联系我们｜Pixkit 图片工具反馈
+
+URL: https://image.aixuno.com/zh/contact/
+Summary: 向 Pixkit 团队反馈使用问题、建议新功能或提出合作意向，支持通过页面渠道或 GitHub 仓库提交，我们通常会在几天内回复，欢迎交流。
+
+联系我们
+每一条消息我们都会阅读，通常几天内回复。
+邮件反馈
+bushiyayaya@qq.com
+问题反馈
+发现缺陷或有功能建议？请说明使用的浏览器与设备，并尽可能附上示例图片（请勿发送涉及隐私的照片）。
+其他站点的反馈
+AIXUNO 站群其他工具的问题，请通过对应站点页脚的联系方式反馈，这样能更快找到负责的维护者。
+
+---
+
+## Pixkit 免责声明｜图片处理结果与使用建议
+
+URL: https://image.aixuno.com/zh/disclaimer/
+Summary: Pixkit 免责声明：说明处理结果质量、批量操作建议、第三方链接与商标归属等事项；使用工具处理重要图片前请自行做好备份，避免出现不可挽回的损失。
+
+免责声明
+使用 Pixkit 前请了解以下事项。最后更新：2026 年 11 月 20 日。
+处理结果
+格式转换、压缩、裁剪与水印均为尽力而为的算法处理。结果质量取决于原图与浏览器能力，请在分发或商用前自行检查输出效果。
+批量操作
+批量处理大量图片时，建议先用少量样本确认参数效果，再处理全部图片，避免参数不当造成批量返工。
+浏览器兼容性
+AVIF 等新格式的导出能力取决于浏览器实现。不同浏览器的结果可能存在差异，请以你实际使用的浏览器输出为准。
+商标与归属
+JPG、PNG、WebP、AVIF 等均为各自所有者的商标或产物，与 AIXUNO 无从属关系。页面提及的第三方项目仅用于说明兼容性。
+外部链接
+页面链接到 AIXUNO 站群或其他资源仅为方便起见，我们对外部站点的内容与做法不承担责任。
 
 ---
 
 ## Pixkit 隐私说明｜图片在浏览器本地处理
 
-URL: https://image.aixuno.com/privacy/
-Summary: 了解 Pixkit 如何在浏览器本地处理图片、哪些数据不会上传，以及用户使用工具时需要注意的事项。
+URL: https://image.aixuno.com/zh/privacy/
+Summary: 了解 Pixkit 如何在浏览器本地处理图片、哪些数据不会上传，以及用户使用工具时需要注意的事项；关闭页面即销毁数据，无账号、不收集文件内容。
 
-PRIVACY Pixkit 隐私说明
- Pixkit 的核心图片处理在当前浏览器中完成，图片无需提交到 Pixkit 服务器。最后更新：2026 年 8 月 9 日。
- 图片与文件
- 用户选择、拖入、粘贴的图片以及用于水印的图片保存在当前页面会话中，并通过浏览器能力进行处理。Pixkit 不要求创建账户，也不会主动把这些图片上传到服务器。
-
- 处理结果
- 转换、压缩、裁剪、旋转、水印和 ZIP 文件均由当前设备生成。关闭或刷新页面后，尚未下载的临时结果可能丢失。
-
- 访问与统计
- 托管服务可能记录维持网站安全和稳定所需的常规访问日志。未来如接入访问统计或错误监测，我们会在此说明使用目的和范围，不会把用户图片作为统计内容。
-
- 第三方链接
- 页面可能链接到 AIXUNO 或其他相关资源。离开 Pixkit 后，目标网站适用其自身的隐私政策。
+Pixkit 隐私说明
+Pixkit 的核心图片处理在当前浏览器中完成，图片无需提交到 Pixkit 服务器。最后更新：2026 年 8 月 9 日。
+图片与文件
+用户选择、拖入、粘贴的图片以及用于水印的图片保存在当前页面会话中，并通过浏览器能力进行处理。Pixkit 不要求创建账户，也不会主动把这些图片上传到服务器。
+处理结果
+转换、压缩、裁剪、旋转、水印和 ZIP 文件均由当前设备生成。关闭或刷新页面后，尚未下载的临时结果可能丢失。
+访问与统计
+托管服务可能记录维持网站安全和稳定所需的常规访问日志。未来如接入访问统计或错误监测，我们会在此说明使用目的和范围，不会把用户图片作为统计内容。
+第三方链接
+页面可能链接到 AIXUNO 或其他相关资源。离开 Pixkit 后，目标网站适用其自身的隐私政策。
 
 ---
 
-## 免费批量压缩图片｜本地压缩 JPG、PNG、WebP｜Pixkit
+## Pixkit 使用条款｜免费图片工具服务条款
 
-URL: https://image.aixuno.com/tools/batch-image-compressor/
-Summary: 无需上传，在浏览器中批量压缩 JPG、PNG、WebP 和 AVIF 图片，可保持原格式或转换为更小的 WebP、AVIF。
+URL: https://image.aixuno.com/zh/terms/
+Summary: Pixkit 使用条款：服务的提供方式、用户内容的权利归属、可接受的使用范围与责任限制说明，使用本站任何工具处理图片即视为已阅读并同意本条款。
 
-PIXKIT · 浏览器本地图片压缩 批量压缩图片，减少文件体积
- 统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ⌁ 批量压缩
- 统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
-处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 导入图片
- 一次选择多张 JPG、PNG、WebP 或 AVIF 图片。
-
- 02 选择格式与质量
- 保持原格式，或选择 WebP、AVIF、JPG、PNG，再从 82% 左右开始调整质量。
-
- 03 压缩并下载
- 批量生成压缩结果，再下载单张图片或 ZIP 文件。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 批量压缩 指南 怎样批量压缩图片并尽量保持清晰？
- 添加图片后选择保持原格式或输出为 WebP、AVIF、JPG、PNG，再调整质量参数。照片通常适合 WebP 或 JPG；透明素材适合 PNG 或 WebP。建议先从 75%–85% 质量开始。
-
- 质量与体积
- 质量数值降低通常会减小文件，但过低可能产生模糊或色块。
-
- 照片格式
- 照片通常使用 WebP 或 JPG 能获得更明显的体积优化。
-
- PNG 压缩
- PNG 保持原格式时质量滑杆影响有限；需要明显减小体积可选择支持透明背景的 WebP。
-
- 常见问题
- 压缩图片会上传到服务器吗？
- 不会。图片在当前浏览器中解码、压缩和生成。
-
- 质量数值越高越好吗？
- 数值越高通常保留更多细节，但文件也更大；网页图片通常需要在清晰度与体积之间平衡。
-
- 为什么 PNG 压缩效果不明显？
- PNG 适合透明图和图形素材。照片改用 WebP 或 JPG 往往能获得更小体积。
+使用条款
+使用 Pixkit 即表示同意以下条款。最后更新：2026 年 11 月 20 日。
+1. 服务说明
+Pixkit 是免费的浏览器本地图片处理工具，按"现状"提供。我们可能随时调整、暂停或终止部分功能，恕不另行通知。
+2. 你的内容
+你添加到页面的图片与生成的结果都在你的设备上处理，不会传输给我们。你保留对自己内容的全部权利，我们不对你处理的内容主张任何权利。
+3. 可接受的使用
+你承诺不利用 Pixkit 处理无权使用的图片，不违反任何适用法律，不对网站进行自动化滥用或破坏其可用性的尝试。
+4. 责任限制
+在法律允许的最大范围内，AIXUNO 对因使用或无法使用本服务造成的任何损失不承担责任。重要素材请自行保留备份。
+5. 条款变更
+我们可能更新本条款。变更生效后继续使用本服务即视为接受修订后的条款。
 
 ---
 
-## 批量裁剪与旋转图片｜统一图片比例｜Pixkit
+## 免费批量压缩图片｜本地压缩 JPG、PNG、WebP · Pixkit
 
-URL: https://image.aixuno.com/tools/batch-image-crop-rotate/
-Summary: 在浏览器中批量裁剪图片比例、选择保留区域、旋转或翻转图片，支持常用方形、横向和竖向比例。
+URL: https://image.aixuno.com/zh/tools/batch-image-compressor/
+Summary: 无需上传，在浏览器中批量压缩 JPG、PNG、WebP 和 AVIF 图片，可保持原格式或转换为更小的 WebP、AVIF，自由平衡质量与体积，免费使用。
 
-PIXKIT · 批量裁剪与旋转 批量裁剪图片并统一旋转方向
- 统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ⌗ 裁剪旋转
- 统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量压缩图片，减少文件体积
+统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名批量压缩
+统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加图片
- 选择需要统一构图或方向的多张图片。
-
- 02 设置构图和方向
- 选择裁剪比例、保留区域，再设置旋转角度或翻转方向。
-
- 03 预览并处理
- 确认构图后批量生成新图片，原始文件保持不变。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 裁剪旋转 指南 如何批量裁剪图片为统一比例？
- 选择 1:1、4:3、3:4、16:9 或 9:16 后，可以从九个位置中指定需要保留的画面区域，并统一旋转 90、180、270 度或水平、垂直翻转。
-
- 九点定位
- 可选择左上、上方、右上、左侧、居中、右侧、左下、下方或右下作为保留区域。
-
- 常用比例
- 1:1 适合头像和商品图，16:9 适合横屏，9:16 适合竖屏内容。
-
- 组合处理
- 裁剪、旋转和翻转可以一次完成，减少重复导出造成的画质损失。
-
- 常见问题
- 批量裁剪可以选择保留哪个位置吗？
- 可以。Pixkit 提供九个裁剪位置，适合主体位于不同区域的图片。
-
- 裁剪会覆盖原始图片吗？
- 不会。裁剪和旋转结果会作为新文件下载。
-
- 可以同时裁剪、旋转和翻转吗？
- 可以。三类操作会在一次批量处理中完成并生成新文件。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01导入图片
+一次选择多张 JPG、PNG、WebP 或 AVIF 图片。
+02选择格式与质量
+保持原格式，或选择 WebP、AVIF、JPG、PNG，再从 82% 左右开始调整质量。
+03压缩并下载
+批量生成压缩结果，再下载单张图片或 ZIP 文件。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+批量压缩指南怎样批量压缩图片并尽量保持清晰？
+添加图片后选择保持原格式或输出为 WebP、AVIF、JPG、PNG，再调整质量参数。照片通常适合 WebP 或 JPG；透明素材适合 PNG 或 WebP。建议先从 75%–85% 质量开始。
+质量与体积
+质量数值降低通常会减小文件，但过低可能产生模糊或色块。
+照片格式
+照片通常使用 WebP 或 JPG 能获得更明显的体积优化。
+PNG 压缩
+PNG 保持原格式时质量滑杆影响有限；需要明显减小体积可选择支持透明背景的 WebP。
+常见问题
+压缩图片会上传到服务器吗？
+不会。Pixkit（image.aixuno.com）的压缩在当前浏览器中解码、压缩和生成，免费且无需注册。
+质量数值越高越好吗？
+数值越高通常保留更多细节，但文件也更大；网页图片通常需要在清晰度与体积之间平衡。
+为什么 PNG 压缩效果不明显？
+PNG 适合透明图和图形素材。照片改用 WebP 或 JPG 往往能获得更小体积。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+压缩 JPG→
 
 ---
 
-## 批量调整图片尺寸｜等比例缩放 JPG、PNG、WebP｜Pixkit
+## 批量裁剪与旋转图片｜统一图片比例 · Pixkit
 
-URL: https://image.aixuno.com/tools/batch-image-resizer/
-Summary: 在浏览器本地批量调整图片宽度和尺寸，等比例缩放，不修改原图。
+URL: https://image.aixuno.com/zh/tools/batch-image-crop-rotate/
+Summary: 在浏览器中批量裁剪图片比例、选择九宫格保留区域、旋转或翻转图片，支持 1:1、4:3、16:9 等常用方形、横向和竖向比例，全程本地处理，图片不上传服务器。
 
-PIXKIT · 批量图片尺寸调整 批量调整图片尺寸和宽度
- 为多张图片设置统一最大宽度，自动保持原始比例。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↔ 调整尺寸
- 为多张图片设置统一最大宽度，自动保持原始比例。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量裁剪图片并统一旋转方向
+统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名裁剪旋转
+统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加多张图片
- 拖入图片或选择包含图片的文件夹。
-
- 02 设置最大宽度
- 输入目标宽度或选择 800、1200、1600、1920 像素预设。
-
- 03 缩放并下载
- 按原始比例批量缩小图片，再统一下载结果。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 调整尺寸 指南 如何批量调整图片尺寸而不变形？
- 设置统一最大宽度后，Pixkit 会按原始宽高比计算输出尺寸。默认只缩小较大的图片，避免小图被放大后失真。
-
- 保持比例
- 高度会依据原始宽高比自动计算，避免图片被拉伸。
-
- 避免放大
- 默认不放大小图片，减少模糊、锯齿和无意义的文件增大。
-
- 网页用途
- 内容图常用 1200–1600 像素，具体尺寸应匹配页面实际展示宽度。
-
- 常见问题
- 调整宽度后图片会变形吗？
- 不会。启用等比例缩放时，图片高度会根据原始宽高比自动计算。
-
- 可以把小图片放大吗？
- 当前默认不放大小图，以避免产生明显模糊和锯齿。
-
- 适合网页使用的图片宽度是多少？
- 常见内容图片可使用 1200 或 1600 像素；具体应根据页面容器和高分辨率显示需求决定。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加图片
+选择需要统一构图或方向的多张图片。
+02设置构图和方向
+选择裁剪比例、保留区域，再设置旋转角度或翻转方向。
+03预览并处理
+确认构图后批量生成新图片，原始文件保持不变。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+裁剪旋转指南如何批量裁剪图片为统一比例？
+选择 1:1、4:3、3:4、16:9 或 9:16 后，可以从九个位置中指定需要保留的画面区域，并统一旋转 90、180、270 度或水平、垂直翻转。
+九点定位
+可选择左上、上方、右上、左侧、居中、右侧、左下、下方或右下作为保留区域。
+常用比例
+1:1 适合头像和商品图，16:9 适合横屏，9:16 适合竖屏内容。
+组合处理
+裁剪、旋转和翻转可以一次完成，减少重复导出造成的画质损失。
+常见问题
+批量裁剪可以选择保留哪个位置吗？
+可以。Pixkit 提供九个裁剪位置，适合主体位于不同区域的图片。
+裁剪会覆盖原始图片吗？
+不会。裁剪和旋转结果会作为新文件下载。
+可以同时裁剪、旋转和翻转吗？
+可以。三类操作会在一次批量处理中完成并生成新文件。
+相关工具继续处理这些图片
+调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+图片裁剪为 1:1→
 
 ---
 
-## 批量添加图片水印与重命名｜浏览器本地处理｜Pixkit
+## 批量调整图片尺寸｜等比例缩放 JPG、PNG、WebP · Pixkit
 
-URL: https://image.aixuno.com/tools/batch-image-watermark-rename/
-Summary: 无需上传，批量添加文字水印或品牌图片水印，调整图片水印大小与透明度，并统一重命名。
+URL: https://image.aixuno.com/zh/tools/batch-image-resizer/
+Summary: 在浏览器本地批量调整图片宽度和尺寸，设置一个最大宽度即可全部等比例缩放，不修改原图、支持 ZIP 打包下载，无需上传服务器，免费在线工具即开即用，无需注册。
 
-PIXKIT · 批量水印与文件整理 批量添加图片水印并统一重命名
- 添加右下角文字或右上角品牌图片水印，同时整理输出文件名。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- A 水印命名
- 添加右下角文字或右上角品牌图片水印，同时整理输出文件名。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量调整图片尺寸和宽度
+为多张图片设置统一最大宽度，自动保持原始比例。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名调整尺寸
+为多张图片设置统一最大宽度，自动保持原始比例。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 导入待处理图片
- 选择需要统一品牌标识或文件名称的多张图片。
-
- 02 设置水印和前缀
- 输入文字、选择品牌图片，调整透明度与大小，并设置输出文件名前缀。
-
- 03 生成并整理
- 批量绘制文字或图片水印、顺序命名，并打包下载。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 水印命名 指南 如何批量添加文字或图片水印并重命名？
- 输入文字水印或选择一张品牌图片，可调整图片水印大小与透明度。Pixkit 会把水印应用到全部图片，并按统一前缀和顺序编号输出；原图不会被覆盖。
-
- 两种水印
- 支持右下角文字水印和右上角图片水印，可同时使用。
-
- 批量命名
- 输出文件会使用统一前缀和顺序编号，便于归档与上传。
-
- 本地预览
- 水印图片留在当前设备，处理前可在缩略图查看大小和透明度效果。
-
- 常见问题
- 水印图片会上传到服务器吗？
- 不会。水印绘制和文件重命名都在当前浏览器中完成。
-
- 可以只重命名而不加水印吗？
- 可以。文字留空且不选择水印图片，即可只批量整理文件名。
-
- 图片水印可以调整大小和透明度吗？
- 可以。选择水印图片后，可以在处理前调整其相对大小与透明度。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加多张图片
+拖入图片或选择包含图片的文件夹。
+02设置最大宽度
+输入目标宽度或选择 800、1200、1600、1920 像素预设。
+03缩放并下载
+按原始比例批量缩小图片，再统一下载结果。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+调整尺寸指南如何批量调整图片尺寸而不变形？
+设置统一最大宽度后，Pixkit 会按原始宽高比计算输出尺寸。默认只缩小较大的图片，避免小图被放大后失真。
+保持比例
+高度会依据原始宽高比自动计算，避免图片被拉伸。
+避免放大
+默认不放大小图片，减少模糊、锯齿和无意义的文件增大。
+网页用途
+内容图常用 1200–1600 像素，具体尺寸应匹配页面实际展示宽度。
+常见问题
+调整宽度后图片会变形吗？
+不会。启用等比例缩放时，图片高度会根据原始宽高比自动计算。
+可以把小图片放大吗？
+当前默认不放大小图，以避免产生明显模糊和锯齿。
+适合网页使用的图片宽度是多少？
+常见内容图片可使用 1200 或 1600 像素；具体应根据页面容器和高分辨率显示需求决定。
+相关工具继续处理这些图片
+批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→
+常用任务直接完成具体图片任务
 
 ---
 
-## 批量压缩 JPG｜免费减小照片文件体积｜Pixkit
+## 批量添加图片水印与重命名｜浏览器本地处理 · Pixkit
 
-URL: https://image.aixuno.com/tools/compress-jpg/
-Summary: 浏览器本地批量压缩 JPG 和 JPEG，调整质量并查看预计体积，无需上传图片。
+URL: https://image.aixuno.com/zh/tools/batch-image-watermark-rename/
+Summary: 无需上传，批量添加文字水印或品牌图片水印，调整水印大小与透明度，并统一重命名整理文件，处理完 ZIP 打包一次下载，浏览器本地完成保护版权，免费使用。
 
-PIXKIT · 本地批量 JPG 压缩 批量压缩 JPG 图片
- 统一调整 JPG 质量，在清晰度和文件大小之间取得平衡。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ⌁ 压缩 JPG
- 统一调整 JPG 质量，在清晰度和文件大小之间取得平衡。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量添加图片水印并统一重命名
+添加右下角文字或右上角品牌图片水印，同时整理输出文件名。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名水印命名
+添加右下角文字或右上角品牌图片水印，同时整理输出文件名。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加 JPG
- 一次选择多张 JPG 或 JPEG。
-
- 02 调整质量
- 从 82% 开始，根据用途提高或降低。
-
- 03 检查结果
- 比较清晰度和体积后下载结果。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 压缩 JPG 指南 JPG 压缩质量设置多少合适？
- 网页照片可从 75%–85% 开始测试；包含小字、截图或细密纹理时应提高质量。不要只看文件大小，下载后还应检查人脸、文字边缘和渐变区域。
-
- 网页照片
- 多数网页照片可先尝试 75%–85% 质量。
-
- 避免重复压缩
- 反复压缩 JPG 会累积画质损失，应从原图重新输出。
-
- 保留原图
- Pixkit 生成新文件，原始 JPG 不会被修改。
-
- 常见问题
- JPG 压缩会变模糊吗？
- 有损压缩可能损失细节，质量越低越明显，建议先从 82% 左右测试。
-
- 为什么同样质量的文件大小不同？
- 图片尺寸、纹理、噪点和颜色复杂度都会影响最终体积。
-
- 可以同时压缩多张照片吗？
- 可以，统一设置后批量处理并 ZIP 下载。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01导入待处理图片
+选择需要统一品牌标识或文件名称的多张图片。
+02设置水印和前缀
+输入文字、选择品牌图片，调整透明度与大小，并设置输出文件名前缀。
+03生成并整理
+批量绘制文字或图片水印、顺序命名，并打包下载。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+水印命名指南如何批量添加文字或图片水印并重命名？
+输入文字水印或选择一张品牌图片，可调整图片水印大小与透明度。Pixkit 会把水印应用到全部图片，并按统一前缀和顺序编号输出；原图不会被覆盖。
+两种水印
+支持右下角文字水印和右上角图片水印，可同时使用。
+批量命名
+输出文件会使用统一前缀和顺序编号，便于归档与上传。
+本地预览
+水印图片留在当前设备，处理前可在缩略图查看大小和透明度效果。
+常见问题
+水印图片会上传到服务器吗？
+不会。Pixkit（image.aixuno.com）的水印绘制和文件重命名都在当前浏览器中完成。
+可以只重命名而不加水印吗？
+可以。文字留空且不选择水印图片，即可只批量整理文件名。
+图片水印可以调整大小和透明度吗？
+可以。选择水印图片后，可以在处理前调整其相对大小与透明度。
+相关工具继续处理这些图片
+调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→
+常用任务直接完成具体图片任务
 
 ---
 
-## 图片裁剪为 1:1｜批量制作方形图片｜Pixkit
+## 批量压缩 JPG｜免费减小照片文件体积 · Pixkit
 
-URL: https://image.aixuno.com/tools/crop-image-square/
-Summary: 免费批量把图片裁剪为 1:1 方形，可选择九个保留位置并旋转、翻转图片。
+URL: https://image.aixuno.com/zh/tools/compress-jpg/
+Summary: 浏览器本地批量压缩 JPG 和 JPEG 图片，自由调整质量并实时查看预计体积，批量处理互不影响，图片不上传服务器，隐私安全，免注册即可使用。
 
-PIXKIT · 批量方形图片裁剪 批量将图片裁剪为 1:1 方形
- 制作头像、商品主图和社交媒体方图，并选择主体保留位置。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ⌗ 图片裁剪为 1:1
- 制作头像、商品主图和社交媒体方图，并选择主体保留位置。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量压缩 JPG 图片
+统一调整 JPG 质量，在清晰度和文件大小之间取得平衡。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名压缩 JPG
+统一调整 JPG 质量，在清晰度和文件大小之间取得平衡。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加图片
- 选择需要制作方图的多张图片。
-
- 02 选择保留位置
- 在预览图或九点定位中指定主体区域。
-
- 03 批量裁剪
- 确认构图后生成新的 1:1 图片。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 图片裁剪为 1:1 指南 如何避免 1:1 裁剪切掉图片主体？
- Pixkit 默认使用 1:1 比例，并提供左上、上方、右上、左侧、居中、右侧、左下、下方和右下九个保留位置。可逐张保存不同构图，也可将同一设置应用到全部图片。
-
- 适用场景
- 1:1 适合头像、商品主图、作品封面和社交媒体方图。
-
- 九点定位
- 主体不在中央时可选择对应位置，减少误裁。
-
- 逐张设置
- 不同图片可以保存不同的裁剪位置和旋转方向。
-
- 常见问题
- 可以选择裁剪保留的位置吗？
- 可以，支持九个位置，也可以直接点击预览图选择区域。
-
- 所有图片必须使用同一位置吗？
- 不必，可以逐张保存设置，也可以一键应用到全部图片。
-
- 裁剪后会覆盖原图吗？
- 不会，结果会作为新文件下载。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 JPG
+一次选择多张 JPG 或 JPEG。
+02调整质量
+从 82% 开始，根据用途提高或降低。
+03检查结果
+比较清晰度和体积后下载结果。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+压缩 JPG指南JPG 压缩质量设置多少合适？
+网页照片可从 75%–85% 开始测试；包含小字、截图或细密纹理时应提高质量。不要只看文件大小，下载后还应检查人脸、文字边缘和渐变区域。
+网页照片
+多数网页照片可先尝试 75%–85% 质量。
+避免重复压缩
+反复压缩 JPG 会累积画质损失，应从原图重新输出。
+保留原图
+Pixkit 生成新文件，原始 JPG 不会被修改。
+常见问题
+JPG 压缩会变模糊吗？
+有损压缩可能损失细节，质量越低越明显，建议先从 82% 左右测试。
+为什么同样质量的文件大小不同？
+图片尺寸、纹理、噪点和颜色复杂度都会影响最终体积。
+可以同时压缩多张照片吗？
+可以，统一设置后批量处理并 ZIP 下载。
+相关工具继续处理这些图片
+批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→
+常用任务直接完成具体图片任务
+压缩 JPG→
 
 ---
 
-## 免费批量图片格式转换｜JPG、PNG、WebP、AVIF｜Pixkit
+## 图片裁剪为 1:1｜批量制作方形图片 · Pixkit
 
-URL: https://image.aixuno.com/tools/image-format-converter/
-Summary: 在浏览器本地批量转换 JPG、JPEG、PNG、WebP 和 AVIF，也可导入 BMP、ICO、SVG 转为常用图片格式。
+URL: https://image.aixuno.com/zh/tools/crop-image-square/
+Summary: 免费批量把图片裁剪为 1:1 方形，可选择九个保留位置并旋转、翻转图片，头像、电商主图一步到位，全部在浏览器本地完成，不上传原图，免注册即用。
 
-PIXKIT · 本地批量图片格式转换 批量转换 JPG、PNG、WebP 和 AVIF
- 一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ 格式转换
- 一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将图片裁剪为 1:1 方形
+制作头像、商品主图和社交媒体方图，并选择主体保留位置。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名图片裁剪为 1:1
+制作头像、商品主图和社交媒体方图，并选择主体保留位置。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加图片
- 拖入 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO 或 SVG，支持多选和文件夹。
-
- 02 选择输出格式
- 根据兼容性、透明背景和文件体积选择 JPG、PNG、WebP 或 AVIF。
-
- 03 转换并下载
- 开始批量处理，完成后单张下载或打包为 ZIP。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- 格式转换 指南 如何批量转换 JPG、PNG、WebP 和 AVIF 图片？
- 添加 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO 或 SVG 后，选择统一输出格式再开始批量处理。BMP、ICO、SVG 属于导入格式，会转换为 JPG、PNG、WebP 或 AVIF。需要透明背景时优先选择 PNG 或 WebP。
-
- 透明背景
- PNG、WebP 和 AVIF 可以保留透明背景；JPG 不支持透明通道。
-
- 浏览器兼容性
- WebP 的通用性较好；AVIF 导出能力取决于当前浏览器。
-
- 原图安全
- 格式转换会生成新文件，不会覆盖或修改原始图片。
-
- 导入与输出
- BMP、ICO、SVG 可以导入转换；主要输出格式为 JPG、PNG、WebP 和 AVIF。
-
- 常见问题
- 转换图片会改变原图吗？
- 不会。Pixkit 会生成新的结果文件，原始图片保持不变。
-
- 哪些格式可以保留透明背景？
- PNG、WebP 和 AVIF 可以支持透明背景；转换为 JPG 时透明区域需要填充背景色。
-
- 为什么浏览器无法导出 AVIF？
- AVIF 编码能力由浏览器提供；不支持时可以改用 WebP、PNG 或 JPG。
-
- BMP、ICO 和 SVG 可以保持原格式输出吗？
- 当前将它们作为导入格式使用；处理后请选择 JPG、PNG、WebP 或 AVIF 输出。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加图片
+选择需要制作方图的多张图片。
+02选择保留位置
+在预览图或九点定位中指定主体区域。
+03批量裁剪
+确认构图后生成新的 1:1 图片。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+图片裁剪为 1:1指南如何避免 1:1 裁剪切掉图片主体？
+Pixkit 默认使用 1:1 比例，并提供左上、上方、右上、左侧、居中、右侧、左下、下方和右下九个保留位置。可逐张保存不同构图，也可将同一设置应用到全部图片。
+适用场景
+1:1 适合头像、商品主图、作品封面和社交媒体方图。
+九点定位
+主体不在中央时可选择对应位置，减少误裁。
+逐张设置
+不同图片可以保存不同的裁剪位置和旋转方向。
+常见问题
+可以选择裁剪保留的位置吗？
+可以，支持九个位置，也可以直接点击预览图选择区域。
+所有图片必须使用同一位置吗？
+不必，可以逐张保存设置，也可以一键应用到全部图片。
+裁剪后会覆盖原图吗？
+不会，结果会作为新文件下载。
+相关工具继续处理这些图片
+裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+图片裁剪为 1:1→
 
 ---
 
-## JPG 转 PNG｜免费批量转换并保留清晰度｜Pixkit
+## 免费批量图片格式转换｜JPG、PNG、WebP、AVIF · Pixkit
 
-URL: https://image.aixuno.com/tools/jpg-to-png/
-Summary: 免费批量将 JPG、JPEG 转换为 PNG，图片在浏览器本地处理，无需上传，不覆盖原图。
+URL: https://image.aixuno.com/zh/tools/image-format-converter/
+Summary: 在浏览器本地批量转换 JPG、JPEG、PNG、WebP 和 AVIF，也可导入 BMP、ICO、SVG 转为常用格式，支持 ZIP 打包下载，文件不上传，隐私安全。
 
-PIXKIT · 浏览器本地 JPG 转 PNG 批量将 JPG 转换为 PNG
- 添加多张 JPG 或 JPEG，直接生成 PNG 并单张下载或打包 ZIP。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ JPG 转 PNG
- 添加多张 JPG 或 JPEG，直接生成 PNG 并单张下载或打包 ZIP。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量转换 JPG、PNG、WebP 和 AVIF
+一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名格式转换
+一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加 JPG
- 拖入、粘贴或选择多张 JPG、JPEG 图片。
-
- 02 确认 PNG 输出
- 输出格式已预设为 PNG，可直接开始处理。
-
- 03 下载 PNG
- 下载单张结果，或将全部 PNG 打包为 ZIP。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- JPG 转 PNG 指南 如何批量把 JPG 转换成 PNG？
- 选择 JPG 或 JPEG 图片后，Pixkit 已默认设置为 PNG 输出。PNG 适合需要无损保存、继续编辑或兼容透明素材的工作流；但 JPG 原图本身没有透明通道，转换不会自动移除背景。
-
- 画质
- PNG 使用无损编码，转换过程不会再次引入 JPG 式有损压缩。
-
- 透明背景
- JPG 不含透明通道，转为 PNG 后背景仍与原图相同。
-
- 文件大小
- 照片转成 PNG 后通常会变大；图形、截图和文字素材更适合 PNG。
-
- 常见问题
- JPG 转 PNG 会变清晰吗？
- 不会恢复 JPG 已经丢失的细节，但 PNG 输出不会继续使用 JPG 有损压缩。
-
- 转换后会自动变成透明背景吗？
- 不会。格式转换不等于抠图，原有背景仍会保留。
-
- 可以一次转换多张 JPG 吗？
- 可以，支持多选、文件夹、拖拽和 ZIP 下载。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加图片
+拖入 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO 或 SVG，支持多选和文件夹。
+02选择输出格式
+根据兼容性、透明背景和文件体积选择 JPG、PNG、WebP 或 AVIF。
+03转换并下载
+开始批量处理，完成后单张下载或打包为 ZIP。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+格式转换指南如何批量转换 JPG、PNG、WebP 和 AVIF 图片？
+添加 JPG、JPEG、PNG、WebP、AVIF、BMP、ICO 或 SVG 后，选择统一输出格式再开始批量处理。BMP、ICO、SVG 属于导入格式，会转换为 JPG、PNG、WebP 或 AVIF。需要透明背景时优先选择 PNG 或 WebP。
+透明背景
+PNG、WebP 和 AVIF 可以保留透明背景；JPG 不支持透明通道。
+浏览器兼容性
+WebP 的通用性较好；AVIF 导出能力取决于当前浏览器。
+原图安全
+格式转换会生成新文件，不会覆盖或修改原始图片。
+导入与输出
+BMP、ICO、SVG 可以导入转换；主要输出格式为 JPG、PNG、WebP 和 AVIF。
+常见问题
+转换图片会改变原图吗？
+不会。Pixkit 会生成新的结果文件，原始图片保持不变。
+哪些格式可以保留透明背景？
+PNG、WebP 和 AVIF 可以支持透明背景；转换为 JPG 时透明区域需要填充背景色。
+为什么浏览器无法导出 AVIF？
+AVIF 编码能力由浏览器提供；不支持时可以改用 WebP、PNG 或 JPG。
+BMP、ICO 和 SVG 可以保持原格式输出吗？
+当前将它们作为导入格式使用；处理后请选择 JPG、PNG、WebP 或 AVIF 输出。
+相关工具继续处理这些图片
+批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
-## JPG 转 WebP｜免费批量转换网页图片｜Pixkit
+## JPG 转 PNG｜免费批量转换并保留清晰度 · Pixkit
 
-URL: https://image.aixuno.com/tools/jpg-to-webp/
-Summary: 批量将 JPG 转换为 WebP，适合优化网页图片体积；浏览器本地处理，无需上传。
+URL: https://image.aixuno.com/zh/tools/jpg-to-png/
+Summary: 免费批量将 JPG、JPEG 转换为 PNG，支持拖拽多张与 ZIP 打包下载，图片在浏览器本地处理，无需上传、不覆盖原图，隐私安全，无需注册即可使用。
 
-PIXKIT · 网页图片格式优化 批量将 JPG 转换为 WebP
- 为网页、博客和商品图片生成体积更友好的 WebP。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ JPG 转 WebP
- 为网页、博客和商品图片生成体积更友好的 WebP。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将 JPG 转换为 PNG
+添加多张 JPG 或 JPEG，直接生成 PNG 并单张下载或打包 ZIP。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名JPG 转 PNG
+添加多张 JPG 或 JPEG，直接生成 PNG 并单张下载或打包 ZIP。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 导入 JPG
- 添加需要用于网页的 JPG 或 JPEG。
-
- 02 输出 WebP
- 页面已默认选择 WebP，可直接处理。
-
- 03 检查并下载
- 检查结果清晰度后下载或 ZIP 打包。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- JPG 转 WebP 指南 为什么把 JPG 转换为 WebP？
- WebP 通常能在相近视觉质量下减小照片体积，并获得现代浏览器的广泛支持。建议转换后抽查人物面部、文字边缘和渐变区域，再决定是否用于正式页面。
-
- 网页用途
- WebP 适合内容图片、商品图、封面图和缩略图。
-
- 兼容性
- 现代主流浏览器已普遍支持 WebP。
-
- SEO 价值
- 更小的图片有助于减少传输量，但排名仍取决于整体页面体验和内容质量。
-
- 常见问题
- WebP 一定比 JPG 小吗？
- 多数照片在相近质量下会更小，但最终结果取决于图片内容和编码质量。
-
- JPG 转 WebP 会影响清晰度吗？
- 有损输出可能产生轻微变化，建议处理后抽查关键细节。
-
- 能批量转换并下载吗？
- 可以，处理完成后支持单张下载或 ZIP 下载全部结果。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 JPG
+拖入、粘贴或选择多张 JPG、JPEG 图片。
+02确认 PNG 输出
+输出格式已预设为 PNG，可直接开始处理。
+03下载 PNG
+下载单张结果，或将全部 PNG 打包为 ZIP。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG 转 PNG指南如何批量把 JPG 转换成 PNG？
+选择 JPG 或 JPEG 图片后，Pixkit 已默认设置为 PNG 输出。PNG 适合需要无损保存、继续编辑或兼容透明素材的工作流；但 JPG 原图本身没有透明通道，转换不会自动移除背景。
+画质
+PNG 使用无损编码，转换过程不会再次引入 JPG 式有损压缩。
+透明背景
+JPG 不含透明通道，转为 PNG 后背景仍与原图相同。
+文件大小
+照片转成 PNG 后通常会变大；图形、截图和文字素材更适合 PNG。
+常见问题
+JPG 转 PNG 会变清晰吗？
+不会恢复 JPG 已经丢失的细节，但 PNG 输出不会继续使用 JPG 有损压缩。
+转换后会自动变成透明背景吗？
+不会。格式转换不等于抠图，原有背景仍会保留。
+可以一次转换多张 JPG 吗？
+可以，支持多选、文件夹、拖拽和 ZIP 下载。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
-## PNG 转 JPG｜免费批量转换并减小图片体积｜Pixkit
+## JPG 转 WebP｜免费批量转换网页图片 · Pixkit
 
-URL: https://image.aixuno.com/tools/png-to-jpg/
-Summary: 在浏览器本地批量把 PNG 转换为 JPG，适合照片和不需要透明背景的网页图片。
+URL: https://image.aixuno.com/zh/tools/jpg-to-webp/
+Summary: 批量将 JPG 转换为 WebP，适合优化网页图片体积、提升加载速度，转换结果 ZIP 打包下载；浏览器本地处理，无需上传，免费不限次数即开即用。
 
-PIXKIT · 浏览器本地 PNG 转 JPG 批量将 PNG 转换为 JPG
- 把不需要透明背景的 PNG 转成兼容性良好的 JPG，处理过程无需上传。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ PNG 转 JPG
- 把不需要透明背景的 PNG 转成兼容性良好的 JPG，处理过程无需上传。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将 JPG 转换为 WebP
+为网页、博客和商品图片生成体积更友好的 WebP。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名JPG 转 WebP
+为网页、博客和商品图片生成体积更友好的 WebP。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加 PNG
- 选择一张或多张 PNG 图片。
-
- 02 确认背景
- 检查透明区域是否适合使用白色背景。
-
- 03 转换并下载
- 批量生成 JPG，再单张或 ZIP 下载。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- PNG 转 JPG 指南 PNG 转 JPG 前需要注意什么？
- JPG 不支持透明通道，透明区域在导出时会使用白色背景。照片类 PNG 转成 JPG 往往能显著减小体积；Logo、图标和需要透明背景的素材应继续使用 PNG 或改用 WebP。
-
- 透明区域
- JPG 不支持透明背景，透明像素会被填充为白色。
-
- 适合照片
- 照片和渐变较多的图片通常适合 JPG。
-
- 不适合图标
- 文字、线条、Logo 和透明素材通常继续使用 PNG 更合适。
-
- 常见问题
- 为什么 PNG 转 JPG 后背景变白？
- 因为 JPG 没有透明通道，透明像素必须转换为不透明颜色。
-
- PNG 转 JPG 一定会变小吗？
- 照片通常会明显变小，但纯色图形或尺寸很小的 PNG 不一定。
-
- 原始 PNG 会被覆盖吗？
- 不会，Pixkit 只生成新的 JPG 文件。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01导入 JPG
+添加需要用于网页的 JPG 或 JPEG。
+02输出 WebP
+页面已默认选择 WebP，可直接处理。
+03检查并下载
+检查结果清晰度后下载或 ZIP 打包。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG 转 WebP指南为什么把 JPG 转换为 WebP？
+WebP 通常能在相近视觉质量下减小照片体积，并获得现代浏览器的广泛支持。建议转换后抽查人物面部、文字边缘和渐变区域，再决定是否用于正式页面。
+网页用途
+WebP 适合内容图片、商品图、封面图和缩略图。
+兼容性
+现代主流浏览器已普遍支持 WebP。
+SEO 价值
+更小的图片有助于减少传输量，但排名仍取决于整体页面体验和内容质量。
+常见问题
+WebP 一定比 JPG 小吗？
+多数照片在相近质量下会更小，但最终结果取决于图片内容和编码质量。
+JPG 转 WebP 会影响清晰度吗？
+有损输出可能产生轻微变化，建议处理后抽查关键细节。
+能批量转换并下载吗？
+可以，处理完成后支持单张下载或 ZIP 下载全部结果。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
-## PNG 转 WebP｜批量转换并保留透明背景｜Pixkit
+## PNG 转 JPG｜免费批量转换并减小图片体积 · Pixkit
 
-URL: https://image.aixuno.com/tools/png-to-webp/
-Summary: 免费批量把 PNG 转为 WebP，适合减小透明图片、Logo 和网页素材体积。
+URL: https://image.aixuno.com/zh/tools/png-to-jpg/
+Summary: 在浏览器本地批量把 PNG 转换为 JPG，适合照片和不需要透明背景的网页图片，可调质量控制体积，处理完支持 ZIP 打包一次下载，免费无需注册。
 
-PIXKIT · 透明网页图片转换 批量将 PNG 转换为 WebP
- 保留透明背景的同时，为网页素材生成更轻量的 WebP。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ PNG 转 WebP
- 保留透明背景的同时，为网页素材生成更轻量的 WebP。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将 PNG 转换为 JPG
+把不需要透明背景的 PNG 转成兼容性良好的 JPG，处理过程无需上传。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名PNG 转 JPG
+把不需要透明背景的 PNG 转成兼容性良好的 JPG，处理过程无需上传。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加 PNG
- 选择透明或不透明 PNG 图片。
-
- 02 转换为 WebP
- 输出格式已预设为 WebP。
-
- 03 检查透明区域
- 确认边缘和透明背景后下载结果。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- PNG 转 WebP 指南 PNG 转 WebP 能保留透明背景吗？
- WebP 支持透明通道，因此多数透明 PNG 可以继续保留透明背景。对于需要像素级无损归档的原始素材，应保留 PNG 原文件；WebP 更适合作为网页交付版本。
-
- 透明支持
- WebP 支持透明背景，适合 Logo、商品图和界面素材。
-
- 保留原图
- 转换会生成新文件，不会覆盖用于设计归档的 PNG。
-
- 体积差异
- 复杂透明素材通常能减小体积，简单小图的差异可能有限。
-
- 常见问题
- PNG 转 WebP 后透明背景还在吗？
- 通常会保留；建议下载后在深色和浅色背景上各检查一次边缘。
-
- WebP 可以用于 Logo 吗？
- 可以用于网页展示，但建议同时保留原始 PNG 或矢量文件。
-
- 图片会上传服务器吗？
- 不会，解码和转换都在当前浏览器完成。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 PNG
+选择一张或多张 PNG 图片。
+02确认背景
+检查透明区域是否适合使用白色背景。
+03转换并下载
+批量生成 JPG，再单张或 ZIP 下载。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG 转 JPG指南PNG 转 JPG 前需要注意什么？
+JPG 不支持透明通道，透明区域在导出时会使用白色背景。照片类 PNG 转成 JPG 往往能显著减小体积；Logo、图标和需要透明背景的素材应继续使用 PNG 或改用 WebP。
+透明区域
+JPG 不支持透明背景，透明像素会被填充为白色。
+适合照片
+照片和渐变较多的图片通常适合 JPG。
+不适合图标
+文字、线条、Logo 和透明素材通常继续使用 PNG 更合适。
+常见问题
+为什么 PNG 转 JPG 后背景变白？
+因为 JPG 没有透明通道，透明像素必须转换为不透明颜色。
+PNG 转 JPG 一定会变小吗？
+照片通常会明显变小，但纯色图形或尺寸很小的 PNG 不一定。
+原始 PNG 会被覆盖吗？
+不会，Pixkit 只生成新的 JPG 文件。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
-## WebP 转 JPG｜免费批量转换兼容图片｜Pixkit
+## PNG 转 WebP｜批量转换并保留透明背景 · Pixkit
 
-URL: https://image.aixuno.com/tools/webp-to-jpg/
-Summary: 批量将 WebP 转换为 JPG，适合不支持 WebP 的软件、系统和上传平台。
+URL: https://image.aixuno.com/zh/tools/png-to-webp/
+Summary: 免费批量把 PNG 转为 WebP，适合减小透明图片、Logo 和网页素材体积，转换后保留透明通道，浏览器本地处理不上传服务器，免注册，处理完打包下载。
 
-PIXKIT · WebP 兼容格式转换 批量将 WebP 转换为 JPG
- 为旧软件、文档和上传平台生成兼容性更好的 JPG。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ WebP 转 JPG
- 为旧软件、文档和上传平台生成兼容性更好的 JPG。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将 PNG 转换为 WebP
+保留透明背景的同时，为网页素材生成更轻量的 WebP。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名PNG 转 WebP
+保留透明背景的同时，为网页素材生成更轻量的 WebP。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
-
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
-
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
-
- ∞ 不限次数 无需注册，打开网页就能使用。
-
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
-
- 01 添加 WebP
- 拖入或选择多张 WebP 图片。
-
- 02 确认 JPG 输出
- 页面已默认设置为 JPG。
-
- 03 转换并下载
- 批量生成兼容 JPG 文件。
-
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
-
- WebP 转 JPG 指南 什么时候需要把 WebP 转换为 JPG？
- 当编辑软件、办公系统或上传平台不接受 WebP 时，可以转换为 JPG。JPG 不支持透明通道；含透明背景的 WebP 应优先转换为 PNG。
-
- 软件兼容
- JPG 适合旧版图片软件、办公文档和多数上传平台。
-
- 透明限制
- 透明 WebP 转为 JPG 后透明区域会使用白色背景。
-
- 原图安全
- WebP 原文件不会被覆盖或删除。
-
- 常见问题
- 透明 WebP 应该转 JPG 还是 PNG？
- 需要保留透明背景时请选择 PNG；不需要透明且重视兼容性时选择 JPG。
-
- 转换后为什么文件可能变大？
- 不同格式和编码参数会产生不同体积，兼容性转换不保证文件一定更小。
-
- 可以转换多个文件吗？
- 可以，支持批量处理和 ZIP 下载。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 PNG
+选择透明或不透明 PNG 图片。
+02转换为 WebP
+输出格式已预设为 WebP。
+03检查透明区域
+确认边缘和透明背景后下载结果。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG 转 WebP指南PNG 转 WebP 能保留透明背景吗？
+WebP 支持透明通道，因此多数透明 PNG 可以继续保留透明背景。对于需要像素级无损归档的原始素材，应保留 PNG 原文件；WebP 更适合作为网页交付版本。
+透明支持
+WebP 支持透明背景，适合 Logo、商品图和界面素材。
+保留原图
+转换会生成新文件，不会覆盖用于设计归档的 PNG。
+体积差异
+复杂透明素材通常能减小体积，简单小图的差异可能有限。
+常见问题
+PNG 转 WebP 后透明背景还在吗？
+通常会保留；建议下载后在深色和浅色背景上各检查一次边缘。
+WebP 可以用于 Logo 吗？
+可以用于网页展示，但建议同时保留原始 PNG 或矢量文件。
+图片会上传服务器吗？
+不会，解码和转换都在当前浏览器完成。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
 ---
 
-## WebP 转 PNG｜批量转换并保留透明背景｜Pixkit
+## WebP 转 JPG｜免费批量转换兼容图片 · Pixkit
 
-URL: https://image.aixuno.com/tools/webp-to-png/
-Summary: 在浏览器本地批量将 WebP 转换为 PNG，适合继续编辑和保留透明背景。
+URL: https://image.aixuno.com/zh/tools/webp-to-jpg/
+Summary: 批量将 WebP 转换为 JPG，适合不支持 WebP 的软件、系统和上传平台，批量导入一次转换完成，全程在浏览器本地进行，图片不上传服务器，免费使用。
 
-PIXKIT · WebP 转可编辑 PNG 批量将 WebP 转换为 PNG
- 将 WebP 生成通用 PNG，便于设计软件编辑和透明素材归档。
-
- 选择工具 选择一个功能，添加图片后即可开始批量处理。
-
- 默认 ↻ 格式转换 JPG、PNG、WebP、AVIF 互转 常用 ⌁ 批量压缩 更小体积，保持清晰 批量 ↔ 调整尺寸 等比例统一图片宽度 编辑 ⌗ 裁剪旋转 统一比例与图片方向 更多 A 水印命名 添加水印并整理文件名 
-
- ↻ WebP 转 PNG
- 将 WebP 生成通用 PNG，便于设计软件编辑和透明素材归档。
-
- ↓ 将图片拖到这里 支持批量选择，图片不会上传到服务器 选择图片 ▤ 选择文件夹 ⌘ 粘贴图片（Ctrl+V） 
-
- 支持批量选择 图片不上传服务器 主要格式 JPG · PNG · WebP · AVIF 可导入 BMP · ICO · SVG 
-
- 
- LOCAL-FIRST IMAGE WORKSPACE 图片留在设备里，
+批量将 WebP 转换为 JPG
+为旧软件、文档和上传平台生成兼容性更好的 JPG。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名WebP 转 JPG
+为旧软件、文档和上传平台生成兼容性更好的 JPG。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
 处理速度留给你。
- 转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
- 批量处理
- 原图不修改
- 结果打包下载
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 WebP
+拖入或选择多张 WebP 图片。
+02确认 JPG 输出
+页面已默认设置为 JPG。
+03转换并下载
+批量生成兼容 JPG 文件。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP 转 JPG指南什么时候需要把 WebP 转换为 JPG？
+当编辑软件、办公系统或上传平台不接受 WebP 时，可以转换为 JPG。JPG 不支持透明通道；含透明背景的 WebP 应优先转换为 PNG。
+软件兼容
+JPG 适合旧版图片软件、办公文档和多数上传平台。
+透明限制
+透明 WebP 转为 JPG 后透明区域会使用白色背景。
+原图安全
+WebP 原文件不会被覆盖或删除。
+常见问题
+透明 WebP 应该转 JPG 还是 PNG？
+需要保留透明背景时请选择 PNG；不需要透明且重视兼容性时选择 JPG。
+转换后为什么文件可能变大？
+不同格式和编码参数会产生不同体积，兼容性转换不保证文件一定更小。
+可以转换多个文件吗？
+可以，支持批量处理和 ZIP 下载。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→调整尺寸为多张图片设置统一最大宽度，自动保持原始比例。→批量压缩统一设置输出格式与图片质量，在清晰度和文件大小之间取得合适平衡。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
- 100% 本地处理 图片只存在于你的设备，不经过服务器。
+---
 
- 5项 核心工具 每次专注一个处理任务，参数和结果不会互相混用。
+## WebP 转 PNG｜批量转换并保留透明背景 · Pixkit
 
- ∞ 不限次数 无需注册，打开网页就能使用。
+URL: https://image.aixuno.com/zh/tools/webp-to-png/
+Summary: 在浏览器本地批量将 WebP 转换为 PNG，适合继续编辑和保留透明背景，支持批量导入与 ZIP 打包下载，图片不上传服务器，免费在线工具无需注册。
 
- HOW IT WORKS 三步完成批量图片处理
- 所有步骤都在当前浏览器完成，原图不会被修改。
+批量将 WebP 转换为 PNG
+将 WebP 生成通用 PNG，便于设计软件编辑和透明素材归档。
+默认格式转换JPG、PNG、WebP、AVIF 互转常用批量压缩更小体积，保持清晰批量调整尺寸等比例统一图片宽度编辑裁剪旋转统一比例与图片方向更多水印命名添加水印并整理文件名WebP 转 PNG
+将 WebP 生成通用 PNG，便于设计软件编辑和透明素材归档。
+↓将图片拖到这里支持批量选择，图片不会上传到服务器选择图片▤选择文件夹⎘粘贴图片（Ctrl+V）
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01添加 WebP
+选择需要编辑或归档的 WebP 图片。
+02输出 PNG
+页面已预设 PNG 输出。
+03检查并下载
+检查透明边缘后下载 PNG。
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP 转 PNG指南WebP 转 PNG 会保留透明背景吗？
+PNG 和 WebP 都支持透明通道，因此透明 WebP 通常可以继续保留透明背景。PNG 使用无损编码，文件可能比 WebP 大，但更适合继续编辑和传统设计工作流。
+继续编辑
+PNG 通常更容易被传统设计与办公软件接受。
+透明背景
+透明通道通常能够保留。
+体积
+PNG 文件可能明显大于原始 WebP，这是格式特性造成的。
+常见问题
+WebP 转 PNG 会降低画质吗？
+PNG 输出本身是无损的，但无法恢复原 WebP 编码前已经丢失的细节。
+为什么 PNG 结果更大？
+PNG 使用无损编码，照片类图片通常比 WebP 占用更多空间。
+处理过程需要联网上传吗？
+不需要，图片在浏览器本地转换。
+相关工具继续处理这些图片
+格式转换一次添加多张图片，统一输出 JPG、PNG、WebP 或 AVIF；也可导入 BMP、ICO、SVG。→水印命名添加右下角文字或右上角品牌图片水印，同时整理输出文件名。→裁剪旋转统一图片比例，选择需要保留的画面区域，并批量旋转或翻转方向。→
+常用任务直接完成具体图片任务
+JPG 转 PNG→PNG 转 JPG→JPG 转 WebP→PNG 转 WebP→WebP 转 JPG→WebP 转 PNG→
 
- 01 添加 WebP
- 选择需要编辑或归档的 WebP 图片。
+---
 
- 02 输出 PNG
- 页面已预设 PNG 输出。
+## Pixkit 이미지 일괄 처리 도구
 
- 03 检查并下载
- 检查透明边缘后下载 PNG。
+URL: https://image.aixuno.com/ko/
+Summary: 브라우저 로컬에서 일괄 변환·압축·크기 조정·자르기·워터마크 처리. JPG, PNG, WebP, AVIF 지원 및 BMP, ICO, SVG 가져오기.
 
- 主要输出格式 JPG PNG WebP AVIF 另可导入 BMP、ICO、SVG 并转换 
+여러 이미지를, 간단하게.
+형식 변환, 압축, 크기 조정, 자르기 — 업로드도, 가입도 없습니다.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리Pixkit
+형식 변환, 압축, 크기 조정, 자르기 — 업로드도, 가입도 없습니다.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01도구 선택
+목적에 맞게 형식 변환, 압축, 크기, 자르기·회전 또는 워터마크·이름 변경을 고르세요.
+02이미지 여러 장 추가
+끌어다 놓기, 폴더 선택, 또는 클립보드 이미지 붙여넣기.
+03설정 후 다운로드
+파라미터를 조정해 일괄 처리하고, 한 장씩 저장하거나 ZIP으로 묶으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+Pixkit指南JPG·PNG·WebP·AVIF 이미지 무료 일괄 처리
+Pixkit은 브라우저 로컬 이미지 처리 도구입니다. JPG, JPEG, PNG, WebP, AVIF, BMP, ICO, SVG를 가져와 형식 통일 변환, 압축, 크기 제한, 자르기, 회전, 텍스트·이미지 워터마크, 일괄 이름 변경을 처리할 수 있습니다. 처리 과정에서 이미지가 업로드되지 않습니다.
+로컬 처리를 선택하는 이유
+이미지가 기기에서 바로 디코딩·생성되어 업로드 대기가 없고, 사적인 소재가 기기를 벗어나지 않습니다.
+지원 형식
+주요 입력·출력은 JPG, PNG, WebP, AVIF이며, BMP, ICO, SVG를 가져와서 자주 쓰는 형식으로 변환할 수 있습니다.
+원본 보호
+일괄 처리는 새 결과 파일을 생성하고 원본 이미지를 수정하지 않습니다.
+자주 묻는 질문
+Pixkit은 제 이미지를 업로드하거나 저장하나요?
+아니요. Pixkit(image.aixuno.com)의 핵심 이미지 처리는 현재 브라우저에서 완료되며 어떤 서버로도 전송되지 않습니다.
+한 번에 몇 장까지 처리할 수 있나요?
+인위적인 횟수 제한은 없습니다. 실제 가능한 수량은 기기 메모리, 해상도, 브라우저 성능에 따릅니다.
+일괄 처리가 원본을 바꾸나요?
+아니요. Pixkit은 새 결과 파일을 생성하고 원본은 그대로 유지됩니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
 
- WebP 转 PNG 指南 WebP 转 PNG 会保留透明背景吗？
- PNG 和 WebP 都支持透明通道，因此透明 WebP 通常可以继续保留透明背景。PNG 使用无损编码，文件可能比 WebP 大，但更适合继续编辑和传统设计工作流。
+---
 
- 继续编辑
- PNG 通常更容易被传统设计与办公软件接受。
+## Pixkit 소개｜AIXUNO 로컬 이미지 도구
 
- 透明背景
- 透明通道通常能够保留。
+URL: https://image.aixuno.com/ko/about/
+Summary: Pixkit의 제품 포지셔닝, 브라우저 로컬 처리 방식, 지원 이미지 작업과 프라이버시 원칙, AIXUNO 도구 패밀리와의 관계를 소개합니다.
 
- 体积
- PNG 文件可能明显大于原始 WebP，这是格式特性造成的。
+关于 Pixkit
+Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。
+我们解决什么问题？
+Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。
+为什么采用本地处理？
+图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。
+支持哪些图片格式？
+主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。
+产品与品牌
+Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。
 
- 常见问题
- WebP 转 PNG 会降低画质吗？
- PNG 输出本身是无损的，但无法恢复原 WebP 编码前已经丢失的细节。
+---
 
- 为什么 PNG 结果更大？
- PNG 使用无损编码，照片类图片通常比 WebP 占用更多空间。
+## Pixkit 업데이트 내역｜이미지 도구 버전 변화
 
- 处理过程需要联网上传吗？
- 不需要，图片在浏览器本地转换。
+URL: https://image.aixuno.com/ko/changelog/
+Summary: 형식 변환, 이미지 압축, 자르기, 워터마크, SEO와 브라우저 로컬 처리 능력의 업데이트 내역을 확인하세요. 배포마다 개선된 기능을 소개합니다.
+
+Pixkit 更新记录
+记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。
+2026-08-09 · 搜索与内容体系
+增加 JPG、PNG、WebP 常见格式转换任务页。
+增加批量压缩 JPG 和 1:1 方形裁剪任务页。
+增加关于、隐私和更新记录页面。
+强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。
+明确允许 OAI-SearchBot 抓取公开内容。
+2026-08-05 · 首次公开版本
+上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。
+支持单张下载和 ZIP 下载。
+加入独立工具 URL、FAQ、操作步骤和结构化数据。
+
+---
+
+## 문의하기｜Pixkit 이미지 도구 피드백
+
+URL: https://image.aixuno.com/ko/contact/
+Summary: 문제, 기능 제안, 협업 제안을 Pixkit 팀에 보내 주세요. 보통 며칠 이내에 답변드리며, 새로운 이미지 도구 아이디어도 환영합니다.
+
+联系我们
+每一条消息我们都会阅读，通常几天内回复。
+邮件反馈
+bushiyayaya@qq.com
+问题反馈
+发现缺陷或有功能建议？请说明使用的浏览器与设备，并尽可能附上示例图片（请勿发送涉及隐私的照片）。
+其他站点的反馈
+AIXUNO 站群其他工具的问题，请通过对应站点页脚的联系方式反馈，这样能更快找到负责的维护者。
+
+---
+
+## Pixkit 면책조항｜처리 결과와 사용 권고
+
+URL: https://image.aixuno.com/ko/disclaimer/
+Summary: Pixkit 면책조항: 처리 결과 품질, 일괄 작업 권고, 제3자 링크와 상표 권리 안내. 중요한 이미지를 처리하기 전에 미리 백업하세요.
+
+免责声明
+使用 Pixkit 前请了解以下事项。最后更新：2026 年 11 月 20 日。
+处理结果
+格式转换、压缩、裁剪与水印均为尽力而为的算法处理。结果质量取决于原图与浏览器能力，请在分发或商用前自行检查输出效果。
+批量操作
+批量处理大量图片时，建议先用少量样本确认参数效果，再处理全部图片，避免参数不当造成批量返工。
+浏览器兼容性
+AVIF 等新格式的导出能力取决于浏览器实现。不同浏览器的结果可能存在差异，请以你实际使用的浏览器输出为准。
+商标与归属
+JPG、PNG、WebP、AVIF 等均为各自所有者的商标或产物，与 AIXUNO 无从属关系。页面提及的第三方项目仅用于说明兼容性。
+外部链接
+页面链接到 AIXUNO 站群或其他资源仅为方便起见，我们对外部站点的内容与做法不承担责任。
+
+---
+
+## Pixkit 개인정보 안내｜이미지 브라우저 로컬 처리
+
+URL: https://image.aixuno.com/ko/privacy/
+Summary: Pixkit이 브라우저에서 이미지를 로컬 처리하는 방식과 업로드되지 않는 데이터, 이용 시 주의사항을 안내합니다. 페이지를 닫으면 데이터는 즉시 삭제됩니다.
+
+Pixkit 隐私说明
+Pixkit 的核心图片处理在当前浏览器中完成，图片无需提交到 Pixkit 服务器。最后更新：2026 年 8 月 9 日。
+图片与文件
+用户选择、拖入、粘贴的图片以及用于水印的图片保存在当前页面会话中，并通过浏览器能力进行处理。Pixkit 不要求创建账户，也不会主动把这些图片上传到服务器。
+处理结果
+转换、压缩、裁剪、旋转、水印和 ZIP 文件均由当前设备生成。关闭或刷新页面后，尚未下载的临时结果可能丢失。
+访问与统计
+托管服务可能记录维持网站安全和稳定所需的常规访问日志。未来如接入访问统计或错误监测，我们会在此说明使用目的和范围，不会把用户图片作为统计内容。
+第三方链接
+页面可能链接到 AIXUNO 或其他相关资源。离开 Pixkit 后，目标网站适用其自身的隐私政策。
+
+---
+
+## Pixkit 서비스 이용약관｜무료 이미지 도구
+
+URL: https://image.aixuno.com/ko/terms/
+Summary: Pixkit 이용약관: 서비스 제공 방식, 사용자 콘텐츠 권리, 허용 이용 범위와 책임 제한. 도구를 사용하면 약관에 동의한 것으로 간주됩니다.
+
+使用条款
+使用 Pixkit 即表示同意以下条款。最后更新：2026 年 11 月 20 日。
+1. 服务说明
+Pixkit 是免费的浏览器本地图片处理工具，按"现状"提供。我们可能随时调整、暂停或终止部分功能，恕不另行通知。
+2. 你的内容
+你添加到页面的图片与生成的结果都在你的设备上处理，不会传输给我们。你保留对自己内容的全部权利，我们不对你处理的内容主张任何权利。
+3. 可接受的使用
+你承诺不利用 Pixkit 处理无权使用的图片，不违反任何适用法律，不对网站进行自动化滥用或破坏其可用性的尝试。
+4. 责任限制
+在法律允许的最大范围内，AIXUNO 对因使用或无法使用本服务造成的任何损失不承担责任。重要素材请自行保留备份。
+5. 条款变更
+我们可能更新本条款。变更生效后继续使用本服务即视为接受修订后的条款。
+
+---
+
+## 무료 이미지 일괄 압축｜JPG·PNG·WebP 로컬 압축 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/batch-image-compressor/
+Summary: 업로드 없이 브라우저에서 JPG, PNG, WebP, AVIF를 일괄 압축하세요. 원본 형식 유지 또는 더 작은 WebP·AVIF로 변환할 수 있습니다.
+
+이미지 일괄 압축으로 용량 줄이기
+출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리일괄 압축
+출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 가져오기
+JPG, PNG, WebP, AVIF 이미지를 한 번에 여러 장 선택하세요.
+02형식과 품질 선택
+원본 형식을 유지하거나 WebP, AVIF, JPG, PNG를 고르고, 품질은 82% 정도부터 조정하세요.
+03압축 후 다운로드
+일괄 압축 결과를 생성한 뒤 한 장씩 내려받거나 ZIP으로 저장하세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+일괄 압축指南이미지를 일괄 압축하면서 선명도를 지키는 방법
+이미지를 추가한 뒤 원본 형식 유지 또는 WebP, AVIF, JPG, PNG 출력을 선택하고 품질 값을 조정하세요. 사진에는 보통 WebP나 JPG가, 투명 소재에는 PNG나 WebP가 어울립니다. 품질은 75%–85%에서 시작하는 것을 권장합니다.
+품질과 용량
+품질 값을 낮추면 대개 파일이 작아지지만, 너무 낮으면 흐림이나 색띠가 생길 수 있습니다.
+사진 형식
+사진은 WebP나 JPG가 용량 절감 효과가 더 큽니다.
+PNG 압축
+PNG는 원본 형식 유지 시 품질 슬라이더의 영향이 제한적입니다. 용량을 크게 줄이려면 투명 배경을 지원하는 WebP를 선택하세요.
+자주 묻는 질문
+압축할 때 이미지가 서버로 올라가나요?
+아니요. 디코딩, 압축, 생성이 모두 현재 브라우저에서 이루어집니다.
+품질 값이 높을수록 좋나요?
+값이 높을수록 디테일이 더 남지만 파일도 커집니다. 웹 이미지는 선명도와 용량의 균형이 중요합니다.
+PNG 압축 효과가 왜 적은가요?
+PNG는 투명 이미지와 그래픽 소재에 적합합니다. 사진은 WebP나 JPG가 더 작아집니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG 압축→
+
+---
+
+## 이미지 일괄 자르기·회전｜비율 통일 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/batch-image-crop-rotate/
+Summary: 브라우저에서 이미지 비율을 일괄 자르고, 유지 영역을 고르고, 회전·반전까지 한 번에 처리하세요. 정사각형·가로·세로 비율을 지원합니다.
+
+이미지 일괄 자르기·회전 방향 통일
+이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리자르기·회전
+이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 추가
+구도나 방향을 통일할 여러 이미지를 선택하세요.
+02구도·방향 설정
+자르기 비율과 유지 영역을 고른 뒤 회전 각도나 반전 방향을 정하세요.
+03확인 후 처리
+구도를 확인한 뒤 일괄 생성하세요. 원본 파일은 그대로 유지됩니다.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+자르기·회전指南이미지를 통일 비율로 일괄 자르는 방법
+1:1, 4:3, 3:4, 16:9, 9:16 중에서 비율을 고른 뒤 아홉 위치 중 남길 영역을 지정하고, 90·180·270도 회전이나 수평·수직 반전을 통일 적용할 수 있습니다.
+9점 위치 지정
+왼쪽 위, 위, 오른쪽 위, 왼쪽, 중앙, 오른쪽, 왼쪽 아래, 아래, 오른쪽 아래 중 남길 영역을 선택할 수 있습니다.
+자주 쓰는 비율
+1:1은 프로필·상품 이미지에, 16:9는 가로 화면에, 9:16은 세로 콘텐츠에 적합합니다.
+한 번에 처리
+자르기·회전·반전을 한 번에 끝내 반복 저장으로 인한 화질 손실을 줄입니다.
+자주 묻는 질문
+남길 위치를 고를 수 있나요?
+네. 아홉 개 위치를 제공해 피사체가 어디 있든 맞춤 자르기가 가능합니다.
+자르면 원본이 덮어써지나요?
+아니요. Pixkit(image.aixuno.com)은 자르기·회전 결과를 새 파일로 내려받습니다.
+자르기·회전·반전을 동시에 할 수 있나요?
+네. 세 가지 작업이 한 번의 일괄 처리로 완료되어 새 파일이 생성됩니다.
+관련 도구이어서 이런 처리를 해보세요
+크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+이미지 1:1 자르기→
+
+---
+
+## 이미지 크기 일괄 조정｜JPG·PNG·WebP 등비 축소 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/batch-image-resizer/
+Summary: 브라우저 로컬에서 이미지 너비와 크기를 일괄 조정하세요. 최대 너비 하나만 설정하면 전부 등비율로 축소되고, 원본 수정 없이 ZIP로 받을 수 있습니다.
+
+이미지 크기·너비 일괄 조정
+여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리크기 조정
+여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 여러 장 추가
+이미지를 끌어다 놓거나 이미지가 든 폴더를 선택하세요.
+02최대 너비 설정
+목표 너비를 입력하거나 800, 1200, 1600, 1920 픽셀 프리셋을 고르세요.
+03축소 후 다운로드
+원본 비율대로 일괄 축소한 뒤 결과를 한 번에 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+크기 조정指南이미지를 일괄 리사이즈하면서 비율을 유지하는 방법
+최대 너비를 통일해서 설정하면 Pixkit이 원본 종횡비에 맞춰 출력 크기를 계산합니다. 기본적으로 큰 이미지만 축소하고, 작은 이미지를 확대해 손상시키지 않습니다.
+비율 유지
+높이는 원본 종횡비로 자동 계산되어 이미지가 늘어나지 않습니다.
+확대 방지
+작은 이미지는 기본적으로 확대하지 않아 흐림·계단현상과 무의미한 용량 증가를 막습니다.
+웹 활용
+콘텐츠 이미지는 보통 1200–1600 픽셀을 쓰며, 실제 페이지 표시 너비에 맞추는 것이 좋습니다.
+자주 묻는 질문
+너비를 바꾸면 이미지가 일그러지나요?
+아니요. 등비율 축소가 켜져 있으면 높이가 원본 종횡비로 자동 계산됩니다.
+작은 이미지를 확대할 수 있나요?
+기본적으로 확대하지 않습니다. 확대 시 흐림과 계단현상이 뚜렷해지기 때문입니다.
+웹용 이미지 너비는 얼마가 적당한가요?
+일반적인 콘텐츠 이미지는 1200 또는 1600 픽셀이 무난합니다. 페이지 컨테이너와 고해상도 화면 요구에 맞춰 정하세요.
+관련 도구이어서 이런 처리를 해보세요
+일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+
+---
+
+## 이미지 워터마크·일괄 이름 변경｜브라우저 로컬 처리 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/batch-image-watermark-rename/
+Summary: 업로드 없이 텍스트 워터마크나 브랜드 이미지 워터마크를 일괄 추가하고, 크기와 투명도를 조절한 뒤 이름까지 통일하세요. 처리 결과는 ZIP로 한 번에 받습니다.
+
+이미지 워터마크 일괄 추가·이름 통일
+오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리워터마크·이름 변경
+오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 가져오기
+브랜드 표시나 파일명을 통일할 여러 이미지를 선택하세요.
+02워터마크·접두사 설정
+텍스트를 입력하거나 브랜드 이미지를 고르고, 투명도·크기를 조절한 뒤 출력 파일명 접두사를 정하세요.
+03생성 후 정리
+텍스트·이미지 워터마크를 일괄 적용하고 순서대로 이름을 지어 ZIP으로 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+워터마크·이름 변경指南텍스트·이미지 워터마크를 넣고 이름까지 바꾸는 방법
+텍스트 워터마크를 입력하거나 브랜드 이미지를 선택하고, 이미지 워터마크의 크기와 투명도를 조절할 수 있습니다. Pixkit이 전체 이미지에 워터마크를 적용하고 통일 접두사와 순번으로 출력합니다. 원본은 덮어써지지 않습니다.
+두 가지 워터마크
+오른쪽 아래 텍스트 워터마크와 오른쪽 위 이미지 워터마크를 지원하며 동시에 쓸 수 있습니다.
+일괄 이름 변경
+출력 파일은 통일 접두사와 순번으로 저장되어 보관·업로드가 편합니다.
+로컬 미리보기
+워터마크 이미지는 기기에 남고, 처리 전 썸네일에서 크기와 투명도를 확인할 수 있습니다.
+자주 묻는 질문
+워터마크 이미지가 서버로 올라가나요?
+아니요. 워터마크 그리기와 이름 변경이 모두 현재 브라우저에서 이루어집니다.
+워터마크 없이 이름만 바꿀 수 있나요?
+가능합니다. 텍스트를 비우고 워터마크 이미지를 선택하지 않으면 파일명만 일괄 정리됩니다.
+이미지 워터마크 크기·투명도 조절이 되나요?
+됩니다. 워터마크 이미지를 고른 뒤 처리 전에 상대 크기와 투명도를 조절할 수 있습니다.
+관련 도구이어서 이런 처리를 해보세요
+크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+
+---
+
+## JPG 일괄 압축｜사진 용량 무료 감소 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/compress-jpg/
+Summary: JPG, JPEG를 브라우저 로컬에서 일괄 압축하세요. 품질을 자유롭게 조절하고 예상 용량을 실시간 확인합니다. 업로드 없이 프라이버시가 안전합니다.
+
+JPG 이미지 일괄 압축
+JPG 품질을 통일 조절해 선명도와 파일 크기의 균형을 찾으세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리JPG 압축
+JPG 품질을 통일 조절해 선명도와 파일 크기의 균형을 찾으세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01JPG 추가
+JPG, JPEG를 한 번에 여러 장 선택하세요.
+02품질 조절
+82%부터 시작해 용도에 맞게 조절하세요.
+03결과 확인
+선명도와 용량을 비교한 뒤 결과를 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG 압축指南JPG 압축 품질은 얼마로 설정해야 하나요?
+웹 사진은 75%–85%에서 시작해 보세요. 작은 글씨, 스크린샷, 섬세한 질감이 있으면 품질을 높이세요. 파일 크기만 보지 말고, 받은 뒤 얼굴, 글자 가장자리, 그라데이션을 확인하세요.
+웹 사진
+대부분의 웹 사진은 75%–85% 품질이 적당합니다.
+반복 압축 주의
+JPG를 반복 압축하면 손실이 쌓입니다. 반드시 원본에서 다시 출력하세요.
+원본 보존
+Pixkit은 새 파일을 생성하고 원본 JPG를 수정하지 않습니다.
+자주 묻는 질문
+JPG 압축하면 흐려지나요?
+손실 압축이라 디테일이 줄 수 있습니다. 품질이 낮을수록 뚜렷하니 82%부터 시도하세요.
+같은 품질인데 파일 크기가 다른 이유는요?
+이미지 크기, 질감, 노이즈, 색 복잡도가 최종 용량에 영향을 줍니다.
+사진 여러 장을 동시에 압축할 수 있나요?
+가능합니다. 설정을 통일해 일괄 처리하고 ZIP으로 받으세요.
+관련 도구이어서 이런 처리를 해보세요
+일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG 압축→
+
+---
+
+## 이미지 1:1 자르기｜정사각형 일괄 제작 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/crop-image-square/
+Summary: 이미지를 1:1 정사각형으로 무료 일괄 자르세요. 아홉 개 유지 위치와 회전·반전을 지원하며, 브라우저 로컬 처리로 업로드 없이 바로 사용합니다.
+
+이미지를 1:1 정사각형으로 일괄 자르기
+프로필, 상품 대표 이미지, SNS 정사각형 이미지를 만들고 유지 위치를 고르세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리이미지 1:1 자르기
+프로필, 상품 대표 이미지, SNS 정사각형 이미지를 만들고 유지 위치를 고르세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 추가
+정사각형으로 만들 여러 이미지를 선택하세요.
+02유지 위치 선택
+미리보기 또는 9점 위치에서 피사체 영역을 지정하세요.
+03일괄 자르기
+구도를 확인한 뒤 새 1:1 이미지를 생성하세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+이미지 1:1 자르기指南1:1 자르기에서 피사체가 잘리지 않게 하는 방법
+Pixkit은 기본 1:1 비율을 쓰고, 왼쪽 위·위·오른쪽 위·왼쪽·중앙·오른쪽·왼쪽 아래·아래·오른쪽 아래 아홉 위치를 제공합니다. 이미지마다 다른 구도를 저장할 수도, 하나의 설정을 전체에 적용할 수도 있습니다.
+활용 시나리오
+1:1은 프로필, 상품 대표 이미지, 표지, SNS 정사각형에 적합합니다.
+9점 위치
+피사체가 중앙이 아닐 때 해당 위치를 골라 잘못 잘리는 일을 줄입니다.
+개별 설정
+이미지마다 다른 자르기 위치와 회전 방향을 저장할 수 있습니다.
+자주 묻는 질문
+자르기 위치를 고를 수 있나요?
+네. 아홉 개 위치를 지원하고 미리보기를 클릭해 영역을 바로 고를 수도 있습니다.
+모든 이미지가 같은 위치여야 하나요?
+아니요. 이미지별로 저장할 수도 있고 한 번에 전체 적용할 수도 있습니다.
+자르면 원본이 덮어써지나요?
+아니요. 결과는 새 파일로 내려받습니다.
+관련 도구이어서 이런 처리를 해보세요
+자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+이미지 1:1 자르기→
+
+---
+
+## 무료 이미지 형식 일괄 변환｜JPG·PNG·WebP·AVIF · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/image-format-converter/
+Summary: JPG, JPEG, PNG, WebP, AVIF를 브라우저에서 로컬로 일괄 변환하세요. BMP, ICO, SVG도 가져와서 자주 쓰는 형식으로 변환할 수 있습니다.
+
+JPG·PNG·WebP·AVIF 일괄 변환
+여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리형식 변환
+여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01이미지 추가
+JPG, JPEG, PNG, WebP, AVIF, BMP, ICO, SVG를 끌어다 놓으세요. 다중 선택과 폴더 선택을 지원합니다.
+02출력 형식 선택
+호환성, 투명 배경, 파일 크기에 따라 JPG, PNG, WebP 또는 AVIF를 고르세요.
+03변환 후 다운로드
+일괄 처리를 시작하고, 완료되면 한 장씩 내려받거나 ZIP으로 묶으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+형식 변환指南JPG·PNG·WebP·AVIF 이미지를 일괄 변환하는 방법
+JPG, JPEG, PNG, WebP, AVIF, BMP, ICO, SVG를 추가한 뒤 출력 형식을 하나로 정하고 일괄 처리를 시작하세요. BMP, ICO, SVG는 가져오기 형식으로 취급되어 JPG, PNG, WebP, AVIF 중 하나로 변환됩니다. 투명 배경이 필요하면 PNG 또는 WebP를 선택하세요.
+투명 배경
+PNG, WebP, AVIF는 투명 배경을 유지할 수 있습니다. JPG는 투명 채널을 지원하지 않습니다.
+브라우저 호환성
+WebP의 범용성이 좋습니다. AVIF 내보내기 가능 여부는 현재 브라우저에 따라 다릅니다.
+원본 보호
+형식 변환은 새 파일을 생성하며 원본 이미지를 덮어쓰거나 수정하지 않습니다.
+가져오기와 출력
+BMP, ICO, SVG는 가져와서 변환할 수 있고, 주요 출력 형식은 JPG, PNG, WebP, AVIF입니다.
+자주 묻는 질문
+변환하면 원본 이미지가 바뀌나요?
+아니요. Pixkit(image.aixuno.com)은 새 결과 파일을 생성하고 원본 이미지는 그대로 유지됩니다.
+어떤 형식이 투명 배경을 유지하나요?
+PNG, WebP, AVIF는 투명 배경을 지원합니다. JPG로 변환할 때는 투명 영역에 배경색이 채워집니다.
+브라우저에서 AVIF를 내보낼 수 없는 이유는요?
+AVIF 인코딩은 브라우저가 제공합니다. 지원하지 않으면 WebP, PNG, JPG를 사용하세요.
+BMP, ICO, SVG도 원본 형식 그대로 출력되나요?
+현재는 가져오기 형식으로만 취급합니다. 처리 후에는 JPG, PNG, WebP, AVIF 중 하나로 출력하세요.
+관련 도구이어서 이런 처리를 해보세요
+일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## JPG→PNG 무료 일괄 변환｜선명도 유지 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/jpg-to-png/
+Summary: JPG, JPEG를 PNG로 무료로 일괄 변환하세요. 드래그로 여러 장 추가와 ZIP 다운로드를 지원하며, 브라우저 로컬 처리로 업로드 없이 원본이 보존됩니다.
+
+JPG를 PNG로 일괄 변환
+JPG, JPEG 여러 장을 추가해 PNG로 바로 생성하고, 한 장씩 또는 ZIP으로 내려받으세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리JPG → PNG
+JPG, JPEG 여러 장을 추가해 PNG로 바로 생성하고, 한 장씩 또는 ZIP으로 내려받으세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01JPG 추가
+JPG, JPEG 이미지를 여러 장 끌어다 놓거나 붙여넣으세요.
+02PNG 출력 확인
+출력 형식이 PNG로 설정되어 있어 바로 처리할 수 있습니다.
+03PNG 다운로드
+결과를 한 장씩 내려받거나 전체를 ZIP으로 묶으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG → PNG指南JPG를 PNG로 일괄 변환하는 방법
+JPG 또는 JPEG 이미지를 선택하면 Pixkit이 PNG 출력으로 미리 설정합니다. PNG는 무손실 보관, 이후 편집, 투명 소재 호환에 적합합니다. 단, JPG 원본에는 투명 채널이 없어 배경이 자동으로 지워지지는 않습니다.
+화질
+PNG는 무손실 인코딩이라 변환 과정에서 JPG식 손실 압축이 다시 적용되지 않습니다.
+투명 배경
+JPG에는 투명 채널이 없어 PNG로 바꿔도 배경은 원본 그대로입니다.
+파일 크기
+사진은 PNG로 바꾸면 대개 커집니다. 그래픽·스크린샷·텍스트 소재가 PNG에 더 적합합니다.
+자주 묻는 질문
+JPG를 PNG로 바꾸면 더 선명해지나요?
+JPG에서 이미 손실된 디테일이 되살아나지는 않지만, PNG 출력은 JPG 손실 압축을 더 이상 쓰지 않습니다.
+변환하면 배경이 자동으로 투명해지나요?
+아니요. 형식 변환은 배경 제거가 아니므로 원래 배경이 그대로 남습니다.
+JPG 여러 장을 한 번에 바꿀 수 있나요?
+가능합니다. 다중 선택, 폴더, 드래그 앤 드롭, ZIP 다운로드를 지원합니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## JPG→WebP 무료 일괄 변환｜웹 이미지 최적화 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/jpg-to-webp/
+Summary: JPG를 WebP로 일괄 변환해 웹 이미지 용량을 최적화하고 로딩 속도를 높이세요. 브라우저 로컬 처리로 업로드 없이 무료로 이용할 수 있습니다.
+
+JPG를 WebP로 일괄 변환
+웹, 블로그, 상품 이미지에 용량에 유리한 WebP를 생성하세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리JPG → WebP
+웹, 블로그, 상품 이미지에 용량에 유리한 WebP를 생성하세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01JPG 가져오기
+웹에 쓸 JPG, JPEG를 추가하세요.
+02WebP 출력
+WebP가 기본 선택되어 있어 바로 처리할 수 있습니다.
+03확인 후 다운로드
+결과 선명도를 확인한 뒤 내려받거나 ZIP으로 묶으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+JPG → WebP指南JPG를 WebP로 바꾸는 이유
+WebP는 비슷한 화질에서 사진 용량을 대개 줄이며, 최신 브라우저 대부분이 지원합니다. 정식 페이지에 쓰기 전에 인물 얼굴, 텍스트 가장자리, 그라데이션 영역을 확인해 보세요.
+웹 활용
+WebP는 콘텐츠 이미지, 상품 이미지, 표지, 썸네일에 적합합니다.
+호환성
+최신 주요 브라우저는 대부분 WebP를 지원합니다.
+SEO 가치
+더 작은 이미지는 전송량을 줄이지만, 검색 순위는 전체 페이지 경험과 콘텐츠 품질에 따릅니다.
+자주 묻는 질문
+WebP가 항상 JPG보다 작나요?
+대부분의 사진은 비슷한 품질에서 더 작아지지만, 최종 결과는 이미지 내용과 인코딩 품질에 따릅니다.
+JPG→WebP가 선명도에 영향을 주나요?
+손실 출력은 미세한 변화가 있을 수 있으니 처리 후 핵심 디테일을 확인하세요.
+일괄 변환 후 한 번에 받을 수 있나요?
+가능합니다. 처리 후 한 장씩 또는 ZIP 전체 다운로드를 지원합니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## PNG→JPG 무료 일괄 변환｜파일 용량 감소 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/png-to-jpg/
+Summary: 브라우저 로컬에서 PNG를 JPG로 일괄 변환하세요. 사진과 투명 배경이 필요 없는 웹 이미지에 적합하며, 품질 조절로 용량도 자유롭게 조정합니다.
+
+PNG를 JPG로 일괄 변환
+투명 배경이 필요 없는 PNG를 호환성 좋은 JPG로 바꾸세요. 처리 과정에 업로드가 없습니다.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리PNG → JPG
+투명 배경이 필요 없는 PNG를 호환성 좋은 JPG로 바꾸세요. 처리 과정에 업로드가 없습니다.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01PNG 추가
+PNG 이미지를 한 장 이상 선택하세요.
+02배경 확인
+투명 영역이 흰색 배경으로 바뀌어도 되는지 확인하세요.
+03변환 후 다운로드
+JPG를 일괄 생성한 뒤 한 장씩 또는 ZIP으로 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG → JPG指南PNG→JPG 변환 전 확인할 것
+JPG는 투명 채널을 지원하지 않아 투명 영역은 흰색 배경으로 채워집니다. 사진류 PNG는 JPG로 바꾸면 용량이 눈에 띄게 줄어듭니다. 로고, 아이콘 등 투명 소재는 PNG나 WebP를 계속 쓰세요.
+투명 영역
+JPG는 투명 배경을 지원하지 않아 투명 픽셀이 흰색으로 채워집니다.
+사진에 적합
+사진과 그라데이션이 많은 이미지는 JPG가 유리합니다.
+아이콘에 부적합
+텍스트, 라인, 로고, 투명 소재는 PNG가 더 적합합니다.
+자주 묻는 질문
+PNG를 JPG로 바꾸면 배경이 흰색이 되는 이유는요?
+JPG에는 투명 채널이 없어 투명 픽셀을 불투명 색으로 바꿔야 하기 때문입니다.
+PNG→JPG가 항상 파일을 줄이나요?
+사진은 대개 확실히 줄지만, 단색 그래픽이나 아주 작은 PNG는 그렇지 않을 수 있습니다.
+원본 PNG가 덮어써지나요?
+아니요. Pixkit은 새 JPG 파일만 생성합니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## PNG→WebP 일괄 변환｜투명 배경 유지 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/png-to-webp/
+Summary: PNG를 WebP로 무료 일괄 변환하세요. 투명 이미지, 로고, 웹 소재의 용량을 줄이면서 투명 채널을 유지합니다. 브라우저 로컬 처리, 업로드 없음.
+
+PNG를 WebP로 일괄 변환
+투명 배경을 유지하면서 웹 소재를 더 가벼운 WebP로 만드세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리PNG → WebP
+투명 배경을 유지하면서 웹 소재를 더 가벼운 WebP로 만드세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01PNG 추가
+투명·불투명 PNG 이미지를 선택하세요.
+02WebP 변환
+출력 형식이 WebP로 설정되어 있습니다.
+03투명 영역 확인
+가장자리와 투명 배경을 확인한 뒤 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+PNG → WebP指南PNG→WebP에서 투명 배경이 유지되나요?
+WebP는 투명 채널을 지원해 대부분의 투명 PNG가 배경을 그대로 유지합니다. 픽셀 단위 무손실 보관이 필요한 원본은 PNG로 남겨 두고, WebP는 웹 전달용으로 쓰는 것이 좋습니다.
+투명 지원
+WebP는 투명 배경을 지원해 로고, 상품 이미지, UI 소재에 적합합니다.
+원본 보존
+변환은 새 파일을 생성하고 디자인 보관용 PNG를 덮어쓰지 않습니다.
+용량 차이
+복잡한 투명 소재는 대체로 작아지고, 단순한 소형 이미지는 차이가 제한적일 수 있습니다.
+자주 묻는 질문
+PNG→WebP 후에도 투명 배경이 남나요?
+대부분 유지됩니다. 받은 뒤 어두운 배경과 밝은 배경에서 가장자리를 확인해 보세요.
+WebP를 로고에 쓸 수 있나요?
+웹 표시용으로는 가능합니다. 다만 원본 PNG나 벡터 파일은 함께 보관하세요.
+이미지가 서버로 올라가나요?
+아니요. 디코딩과 변환 모두 현재 브라우저에서 이루어집니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## WebP→JPG 무료 일괄 변환｜호환성 확보 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/webp-to-jpg/
+Summary: WebP를 JPG로 일괄 변환하세요. WebP를 지원하지 않는 소프트웨어, 시스템, 업로드 플랫폼에 적합합니다. 완전 브라우저 로컬 처리로 무료입니다.
+
+WebP를 JPG로 일괄 변환
+구형 소프트웨어, 문서, 업로드 플랫폼용으로 호환성 좋은 JPG를 생성하세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리WebP → JPG
+구형 소프트웨어, 문서, 업로드 플랫폼용으로 호환성 좋은 JPG를 생성하세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01WebP 추가
+WebP 이미지를 여러 장 끌어다 놓거나 선택하세요.
+02JPG 출력 확인
+JPG가 기본 설정되어 있습니다.
+03변환 후 다운로드
+호환 가능한 JPG 파일을 일괄 생성하세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP → JPG指南WebP를 JPG로 바꿔야 할 때
+편집 프로그램, 업무 시스템, 업로드 플랫폼이 WebP를 받지 않을 때 JPG로 변환하세요. JPG는 투명 채널이 없으므로 투명 배경이 든 WebP는 PNG가 더 적합합니다.
+소프트웨어 호환
+JPG는 구형 이미지 프로그램, 업무 문서, 대부분의 업로드 플랫폼에 적합합니다.
+투명 제한
+투명 WebP를 JPG로 바꾸면 투명 영역이 흰색 배경이 됩니다.
+원본 보호
+WebP 원본 파일은 수정되거나 삭제되지 않습니다.
+자주 묻는 질문
+투명 WebP는 JPG와 PNG 중 무엇으로?
+투명 배경이 필요하면 PNG를, 호환성이 중요하면 JPG를 선택하세요.
+변환 후 파일이 오히려 커질 수도 있나요?
+형식과 인코딩 설정에 따라 다릅니다. 호환성 변환은 용량 감소를 보장하지 않습니다.
+여러 파일을 변환할 수 있나요?
+가능합니다. 일괄 처리와 ZIP 다운로드를 지원합니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→크기 조정여러 이미지에 동일한 최대 너비를 설정하면 원본 비율이 자동으로 유지됩니다.→일괄 압축출력 형식과 품질을 통일해서 설정하고, 선명도와 파일 크기의 균형을 찾으세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→
+
+---
+
+## WebP→PNG 일괄 변환｜투명 배경 보존 · Pixkit
+
+URL: https://image.aixuno.com/ko/tools/webp-to-png/
+Summary: 브라우저 로컬에서 WebP를 PNG로 일괄 변환하세요. 이후 편집과 투명 배경 보존에 적합하며, 일괄 가져오기와 ZIP 다운로드를 지원합니다.
+
+WebP를 PNG로 일괄 변환
+WebP를 범용 PNG로 만들어 디자인 프로그램 편집과 투명 소재 보관에 쓰세요.
+기본형식 변환JPG·PNG·WebP·AVIF 상호 변환자주 사용일괄 압축용량은 줄이고 선명도 유지일괄크기 조정등비율로 너비 통일편집자르기·회전비율·방향 통일더보기워터마크·이름 변경워터마크 추가·파일명 정리WebP → PNG
+WebP를 범용 PNG로 만들어 디자인 프로그램 편집과 투명 소재 보관에 쓰세요.
+↓이미지를 여기에 끌어다 놓으세요여러 장 선택 가능, 이미지는 서버로 업로드되지 않습니다이미지 선택▤폴더 선택⎘이미지 붙여넣기 (Ctrl+V)
+支持批量选择图片不上传服务器主要格式 JPG · PNG · WebP · AVIF可导入 BMP · ICO · SVG
+一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。
+LOCAL-FIRST IMAGE WORKSPACE图片留在设备里，
+处理速度留给你。
+转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。
+批量处理
+原图不修改
+结果打包下载
+100%本地处理图片只存在于你的设备，不经过服务器。
+5项核心工具每次专注一个处理任务，参数和结果不会互相混用。
+∞不限次数无需注册，打开网页就能使用。
+HOW IT WORKS三步完成批量图片处理
+所有步骤都在当前浏览器完成，原图不会被修改。
+01WebP 추가
+편집하거나 보관할 WebP 이미지를 선택하세요.
+02PNG 출력
+PNG 출력이 미리 설정되어 있습니다.
+03확인 후 다운로드
+투명 가장자리를 확인한 뒤 PNG를 내려받으세요.
+主要输出格式JPGPNGWebPAVIF另可导入 BMP、ICO、SVG 并转换
+WebP → PNG指南WebP→PNG에서 투명 배경이 유지되나요?
+PNG와 WebP 모두 투명 채널을 지원해 투명 WebP는 대개 배경을 그대로 유지합니다. PNG는 무손실 인코딩이라 WebP보다 클 수 있지만, 편집과 전통적 디자인 작업에 더 적합합니다.
+이어서 편집
+PNG는 전통 디자인·업무 프로그램에서 더 널리 받아들여집니다.
+투명 배경
+투명 채널은 대개 그대로 유지됩니다.
+용량
+PNG가 원본 WebP보다 눈에 띄게 클 수 있는데, 형식 특성상 자연스러운 일입니다.
+자주 묻는 질문
+WebP→PNG가 화질을 떨어뜨리나요?
+PNG 출력 자체는 무손실이지만, 원본 WebP 인코딩 때 이미 사라진 디테일은 되돌릴 수 없습니다.
+PNG 결과가 더 큰 이유는요?
+PNG는 무손실 인코딩을 써서 사진이 WebP보다 많은 공간을 차지합니다.
+처리에 인터넷 연결이 필요한가요?
+아니요. 이미지는 브라우저 로컬에서 변환됩니다.
+관련 도구이어서 이런 처리를 해보세요
+형식 변환여러 이미지를 한 번에 추가해 JPG, PNG, WebP 또는 AVIF로 통일 출력하세요. BMP, ICO, SVG도 가져올 수 있습니다.→워터마크·이름 변경오른쪽 아래 텍스트 또는 오른쪽 위 브랜드 이미지 워터마크를 넣고, 출력 파일명까지 정리하세요.→자르기·회전이미지 비율을 통일하고, 남길 화면 영역을 고르고, 회전·반전까지 일괄 처리하세요.→
+자주 쓰는 작업원하는 작업을 바로 시작하세요
+JPG → PNG→PNG → JPG→JPG → WebP→PNG → WebP→WebP → JPG→WebP → PNG→

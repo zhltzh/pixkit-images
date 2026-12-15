@@ -13,7 +13,7 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
     "build:static": "next build",
-    "postbuild:static": "node scripts/fix-lang.cjs"
+    "postbuild:static": "node scripts/fix-lang.cjs && node scripts/gen-llms-full.cjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

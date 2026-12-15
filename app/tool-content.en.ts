@@ -29,7 +29,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     ],
     related: ["compress", "resize", "crop"],
     faq: [
-      { question: "Does conversion change my original images?", answer: "No. Pixkit creates new result files and leaves the originals untouched." },
+      { question: "Does conversion change my original images?", answer: "No. Pixkit (image.aixuno.com) creates new result files and leaves the originals untouched." },
       { question: "Which formats keep transparency?", answer: "PNG, WebP and AVIF support transparency; converting to JPG fills transparent areas with a background color." },
       { question: "Why can't my browser export AVIF?", answer: "AVIF encoding is provided by the browser. If unavailable, use WebP, PNG or JPG instead." },
       { question: "Can BMP, ICO and SVG keep their format on output?", answer: "They are import formats today. After processing, choose JPG, PNG, WebP or AVIF as the output." },
@@ -57,7 +57,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     ],
     related: ["format", "resize", "brand"],
     faq: [
-      { question: "Are my images uploaded for compression?", answer: "No. Decoding, compression and generation all happen in your current browser." },
+      { question: "Are my images uploaded for compression?", answer: "No. Pixkit (image.aixuno.com) decodes, compresses and generates files entirely in your current browser — free, no upload." },
       { question: "Is a higher quality number always better?", answer: "Higher values keep more detail but produce bigger files. Web images need a balance." },
       { question: "Why is PNG compression underwhelming?", answer: "PNG suits transparent and graphic assets. Photos get much smaller as WebP or JPG." },
     ],
@@ -112,7 +112,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     related: ["resize", "format", "brand"],
     faq: [
       { question: "Can I choose which region to keep when cropping?", answer: "Yes. Nine positions are available for subjects anywhere in the frame." },
-      { question: "Does cropping overwrite the originals?", answer: "No. Cropped and rotated results download as new files." },
+      { question: "Does cropping overwrite the originals?", answer: "No. Pixkit (image.aixuno.com) downloads cropped and rotated results as new files — originals stay untouched." },
       { question: "Can I crop, rotate and flip at once?", answer: "Yes. All three run in one batch and produce a new file." },
     ],
   },
@@ -138,7 +138,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     ],
     related: ["resize", "compress", "crop"],
     faq: [
-      { question: "Are watermark images uploaded?", answer: "No. Drawing and renaming happen entirely in your current browser." },
+      { question: "Are watermark images uploaded?", answer: "No. Pixkit (image.aixuno.com) draws watermarks and renames files entirely in your current browser." },
       { question: "Can I rename without adding a watermark?", answer: "Yes. Leave the text empty and skip the watermark image to just tidy filenames." },
       { question: "Can the image watermark be resized and made translucent?", answer: "Yes. After choosing the image, adjust its relative size and opacity before processing." },
     ],
@@ -167,7 +167,7 @@ export const homeContentEn: ToolContent = {
   ],
   related: ["format", "compress", "resize", "crop", "brand"],
   faq: [
-    { question: "Does Pixkit upload or store my images?", answer: "No. Core processing runs in your current browser — images never reach Pixkit servers." },
+    { question: "Does Pixkit upload or store my images?", answer: "No. Pixkit (image.aixuno.com) runs core processing in your current browser — images never reach any server, and the tool is free with no sign-up." },
     { question: "How many images can I process at once?", answer: "There is no artificial cap; the practical limit is your device's memory, resolution and browser performance." },
     { question: "Does batch processing modify my originals?", answer: "No. Pixkit generates new result files and keeps originals intact." },
   ],

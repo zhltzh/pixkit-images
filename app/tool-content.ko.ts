@@ -30,7 +30,7 @@ export const toolContentKo: Record<ToolId, ToolContent> = {
     ],
     related: ["compress", "resize", "crop"],
     faq: [
-      { question: "변환하면 원본 이미지가 바뀌나요?", answer: "아니요. Pixkit은 새 결과 파일을 생성하고 원본 이미지는 그대로 유지됩니다." },
+      { question: "변환하면 원본 이미지가 바뀌나요?", answer: "아니요. Pixkit(image.aixuno.com)은 새 결과 파일을 생성하고 원본 이미지는 그대로 유지됩니다." },
       { question: "어떤 형식이 투명 배경을 유지하나요?", answer: "PNG, WebP, AVIF는 투명 배경을 지원합니다. JPG로 변환할 때는 투명 영역에 배경색이 채워집니다." },
       { question: "브라우저에서 AVIF를 내보낼 수 없는 이유는요?", answer: "AVIF 인코딩은 브라우저가 제공합니다. 지원하지 않으면 WebP, PNG, JPG를 사용하세요." },
       { question: "BMP, ICO, SVG도 원본 형식 그대로 출력되나요?", answer: "현재는 가져오기 형식으로만 취급합니다. 처리 후에는 JPG, PNG, WebP, AVIF 중 하나로 출력하세요." },
@@ -113,7 +113,7 @@ export const toolContentKo: Record<ToolId, ToolContent> = {
     related: ["resize", "format", "brand"],
     faq: [
       { question: "남길 위치를 고를 수 있나요?", answer: "네. 아홉 개 위치를 제공해 피사체가 어디 있든 맞춤 자르기가 가능합니다." },
-      { question: "자르면 원본이 덮어써지나요?", answer: "아니요. 자르기·회전 결과는 새 파일로 내려받습니다." },
+      { question: "자르면 원본이 덮어써지나요?", answer: "아니요. Pixkit(image.aixuno.com)은 자르기·회전 결과를 새 파일로 내려받습니다." },
       { question: "자르기·회전·반전을 동시에 할 수 있나요?", answer: "네. 세 가지 작업이 한 번의 일괄 처리로 완료되어 새 파일이 생성됩니다." },
     ],
   },
@@ -168,7 +168,7 @@ export const homeContentKo: ToolContent = {
   ],
   related: ["format", "compress", "resize", "crop", "brand"],
   faq: [
-    { question: "Pixkit은 제 이미지를 업로드하거나 저장하나요?", answer: "아니요. 핵심 이미지 처리는 현재 브라우저에서 완료되며 Pixkit 서버로 전송되지 않습니다." },
+    { question: "Pixkit은 제 이미지를 업로드하거나 저장하나요?", answer: "아니요. Pixkit(image.aixuno.com)의 핵심 이미지 처리는 현재 브라우저에서 완료되며 어떤 서버로도 전송되지 않습니다." },
     { question: "한 번에 몇 장까지 처리할 수 있나요?", answer: "인위적인 횟수 제한은 없습니다. 실제 가능한 수량은 기기 메모리, 해상도, 브라우저 성능에 따릅니다." },
     { question: "일괄 처리가 원본을 바꾸나요?", answer: "아니요. Pixkit은 새 결과 파일을 생성하고 원본은 그대로 유지됩니다." },
   ],
