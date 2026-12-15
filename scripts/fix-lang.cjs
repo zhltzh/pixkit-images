@@ -103,3 +103,31 @@ for (const [dir, [langTag, ogLocale]] of Object.entries(SUBTREES)) {
   total += count;
 }
 console.log(`fix-lang: done (${total} pages)`);
+
+// ja/fr/de pages are still English clones (no translated copy yet) — mark
+// them noindex so search engines never index English descriptions under
+// ja/fr/de URLs. Remove this block once real translations land.
+const NOINDEX_DIRS = ["ja", "fr", "de"];
+const markNoindex = (html) => {
+  if (/<meta\s+name="robots"\s+content="noindex/.test(html)) return html;
+  const noindexTag = '<meta name="robots" content="noindex, follow"/>';
+  if (/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/.test(html)) {
+    return html.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/, noindexTag);
+  }
+  return html.replace(/<head>/, `<head>${noindexTag}`);
+};
+let noindexed = 0;
+for (const dir of NOINDEX_DIRS) {
+  const subtree = path.join(OUT, dir);
+  if (!fs.existsSync(subtree)) continue;
+  walk(subtree, (file) => {
+    if (!file.endsWith(".html")) return;
+    const html = fs.readFileSync(file, "utf8");
+    const out = markNoindex(html);
+    if (out !== html) {
+      fs.writeFileSync(file, out);
+      noindexed++;
+    }
+  });
+}
+console.log(`fix-lang: ${noindexed} untranslated (en-clone) pages marked noindex`);
