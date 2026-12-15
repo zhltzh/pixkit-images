@@ -9,7 +9,7 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 // 页面元数据三语表（zh 为正文案）
 const META: Record<string, { title: string; description: string }> = {
-  zh: { title: "Pixkit 更新记录｜批量图片工具版本变化", description: "查看 Pixkit 格式转换、图片压缩、裁剪、水印、SEO 和浏览器本地处理能力的更新记录，了解每次上线的功能改进。" },
+  zh: { title: "Pixkit 更新记录｜批量图片工具版本变化", description: "查看 Pixkit 批量图片工具的更新记录：格式转换、图片压缩、裁剪、水印、批量重命名、SEO 优化与浏览器本地处理能力的每次功能新增与修复内容。" },
   en: {"title":"Pixkit Changelog | Batch image tool updates","description":"Track updates to format conversion, compression, cropping, watermarks, SEO and local browser processing."},
   ko: {"title":"Pixkit 업데이트 내역｜이미지 도구 버전 변화","description":"형식 변환, 이미지 압축, 자르기, 워터마크, SEO와 브라우저 로컬 처리 능력의 업데이트 내역을 확인하세요. 배포마다 개선된 기능을 소개합니다."},
 };

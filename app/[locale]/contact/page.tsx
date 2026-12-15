@@ -10,7 +10,7 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 // 页面元数据三语表（zh 为正文案）
 const META: Record<string, { title: string; description: string }> = {
-  zh: { title: "联系我们｜Pixkit 图片工具反馈", description: "向 Pixkit 团队反馈问题、建议功能或提出合作意向，我们通常会在几天内回复，欢迎告诉我们你想新增的图片工具。" },
+  zh: { title: "联系我们｜Pixkit 图片工具反馈", description: "向 Pixkit 团队反馈使用问题、建议新功能或提出合作意向，支持通过页面渠道或 GitHub 仓库提交，我们通常会在几天内回复，欢迎交流。" },
   en: {"title":"Contact | Pixkit image tool feedback","description":"Send issues, feature ideas or partnership proposals to the Pixkit team — we usually reply within a few days."},
   ko: {"title":"문의하기｜Pixkit 이미지 도구 피드백","description":"문제, 기능 제안, 협업 제안을 Pixkit 팀에 보내 주세요. 보통 며칠 이내에 답변드리며, 새로운 이미지 도구 아이디어도 환영합니다."},
 };

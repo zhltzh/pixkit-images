@@ -8,11 +8,11 @@ const title = "图片处理教程 - 免费在线图片工具";
 export const metadata: Metadata = {
   title: { absolute: title },
   description:
-    "Pixkit 出品的图片处理教程：批量改尺寸、压缩到 200KB、JPG/PNG/WebP 互转、裁剪统一比例、加水印、批量重命名，每篇都附可直接使用的免费在线工具。",
+    "Pixkit 出品的图片处理教程合集：批量改尺寸、压缩到 200KB、JPG/PNG/WebP 互转、裁剪统一比例、加水印与批量重命名，每篇教程都附可直接使用的免费在线工具，照着做即可完成。",
   alternates: { canonical: url },
   openGraph: {
     title,
-    description: "6 篇图片处理实操教程，覆盖尺寸、压缩、格式转换、裁剪、水印与重命名，全部附免费在线工具。",
+    description: "6 篇图片处理实操教程，覆盖批量改尺寸、压缩到目标体积、格式转换、裁剪统一比例、加水印与批量重命名，每篇都附可直接使用的免费在线工具，照着做即可完成。",
     type: "website",
     siteName: "Pixkit",
     locale: "zh_CN",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title,
-    description: "6 篇图片处理实操教程，每篇都附可直接使用的免费在线工具。",
+    description: "6 篇图片处理实操教程，每篇附可直接使用的免费在线工具，浏览器本地处理图片不上传，免费无需注册，支持批量处理与 ZIP 打包下载，电商与自媒体图片整理都适用。",
     images: [absoluteUrl("/og.png")],
   },
 };
@@ -82,7 +82,7 @@ export default function GuidesPage() {
               "@context": "https://schema.org",
               "@type": "CollectionPage",
               name: "图片处理教程",
-              description: "Pixkit 出品的图片处理实操教程，覆盖批量改尺寸、压缩、格式转换、裁剪、水印与重命名。",
+              description: "Pixkit 出品的图片处理实操教程合集，覆盖批量改尺寸、压缩、格式转换、裁剪、水印与重命名六类任务，每篇教程都附可直接使用的免费在线工具。",
               url,
               inLanguage: "zh-CN",
               isPartOf: { "@type": "WebSite", name: "Pixkit", url: SITE_URL },
