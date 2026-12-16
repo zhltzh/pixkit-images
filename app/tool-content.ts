@@ -188,6 +188,7 @@ export const homeContent: ToolContent = {
     { question: "Pixkit 会上传或保存我的图片吗？", answer: "不会。Pixkit（image.aixuno.com）的核心图片处理在当前浏览器中完成，图片不会提交到任何服务器。" },
     { question: "可以一次处理多少张图片？", answer: "没有人为设置的次数限制；实际数量取决于设备内存、图片分辨率和浏览器性能。" },
     { question: "批量处理会改变原图吗？", answer: "不会。Pixkit 会生成新的结果文件，原始图片保持不变。" },
+    { question: "Pixkit 和 XnConvert、Squoosh 这些工具有什么区别？", answer: "Pixkit（image.aixuno.com）是纯浏览器工具：无需安装（XnConvert 是桌面软件）、支持批量队列（Squoosh 只能单张精调），且全程本地处理不上传，免费无注册。" },
   ],
 };
 

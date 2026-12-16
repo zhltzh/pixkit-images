@@ -1,4 +1,6 @@
-# Pixkit
+﻿# Pixkit
+
+> **Live: https://image.aixuno.com/** — Free browser-based batch image tools: convert, compress, resize, crop and watermark, no upload, no sign-in. Part of the [Aixuno](https://aixuno.com/) tool family.
 
 Pixkit 是 AIXUNO 旗下的浏览器本地批量图片工具，计划使用正式域名：
 
@@ -29,3 +31,4 @@ npm test
 ```
 
 项目开发必须遵循 [SEO-GEO-BASELINE.md](./SEO-GEO-BASELINE.md)。SEO 与 GEO 是架构、设计、文案和实现阶段的基础要求，不是上线前的附加工作。
+

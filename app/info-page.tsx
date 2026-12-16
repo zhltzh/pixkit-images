@@ -9,6 +9,7 @@ export function InfoPage({
   eyebrowEn,
   titleEn,
   introEn,
+  ssrLang,
   children,
 }: {
   eyebrow: string;
@@ -17,10 +18,13 @@ export function InfoPage({
   eyebrowEn?: string;
   titleEn?: string;
   introEn?: string;
+  /** 服务端渲染语言（URL 子树语言）；未传时回退客户端 locale（zh|en） */
+  ssrLang?: string;
   children: React.ReactNode;
 }) {
   const { locale, t } = useI18n();
-  const en = locale === "en";
+  const lang = ssrLang ?? locale;
+  const en = lang !== "zh";
   return (
     <main className="info-page">
       <header className="site-header">

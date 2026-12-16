@@ -69,11 +69,33 @@ export default async function DisclaimerPage({ params }: PageProps) {
   const locale = normalizeLocale(rawLocale);
   setRequestLocale(locale);
 
-  return <InfoPage eyebrow="DISCLAIMER" title="免责声明" intro="使用 Pixkit 前请了解以下事项。最后更新：2026 年 11 月 20 日。">
-    <section><h2>处理结果</h2><p>格式转换、压缩、裁剪与水印均为尽力而为的算法处理。结果质量取决于原图与浏览器能力，请在分发或商用前自行检查输出效果。</p></section>
-    <section><h2>批量操作</h2><p>批量处理大量图片时，建议先用少量样本确认参数效果，再处理全部图片，避免参数不当造成批量返工。</p></section>
-    <section><h2>浏览器兼容性</h2><p>AVIF 等新格式的导出能力取决于浏览器实现。不同浏览器的结果可能存在差异，请以你实际使用的浏览器输出为准。</p></section>
-    <section><h2>商标与归属</h2><p>JPG、PNG、WebP、AVIF 等均为各自所有者的商标或产物，与 AIXUNO 无从属关系。页面提及的第三方项目仅用于说明兼容性。</p></section>
-    <section><h2>外部链接</h2><p>页面链接到 AIXUNO 站群或其他资源仅为方便起见，我们对外部站点的内容与做法不承担责任。</p></section>
-  </InfoPage>;
+  return (
+    <InfoPage
+      ssrLang={locale}
+      eyebrow="DISCLAIMER"
+      title="免责声明"
+      intro="使用 Pixkit 前请了解以下事项。最后更新：2026 年 11 月 20 日。"
+      eyebrowEn="DISCLAIMER"
+      titleEn="Disclaimer"
+      introEn="Please read the following before using Pixkit. Last updated: November 20, 2026."
+    >
+      {locale === "zh" ? (
+        <>
+          <section><h2>处理结果</h2><p>格式转换、压缩、裁剪与水印均为尽力而为的算法处理。结果质量取决于原图与浏览器能力，请在分发或商用前自行检查输出效果。</p></section>
+          <section><h2>批量操作</h2><p>批量处理大量图片时，建议先用少量样本确认参数效果，再处理全部图片，避免参数不当造成批量返工。</p></section>
+          <section><h2>浏览器兼容性</h2><p>AVIF 等新格式的导出能力取决于浏览器实现。不同浏览器的结果可能存在差异，请以你实际使用的浏览器输出为准。</p></section>
+          <section><h2>商标与归属</h2><p>JPG、PNG、WebP、AVIF 等均为各自所有者的商标或产物，与 AIXUNO 无从属关系。页面提及的第三方项目仅用于说明兼容性。</p></section>
+          <section><h2>外部链接</h2><p>页面链接到 AIXUNO 站群或其他资源仅为方便起见，我们对外部站点的内容与做法不承担责任。</p></section>
+        </>
+      ) : (
+        <>
+          <section><h2>Processing results</h2><p>Format conversion, compression, cropping and watermarking are best-effort algorithmic processes. Output quality depends on the source image and your browser's capabilities — check the results yourself before distributing or commercial use.</p></section>
+          <section><h2>Batch operations</h2><p>When processing large batches, confirm parameters on a small sample first, then run the full set — a wrong setting otherwise multiplies across every image.</p></section>
+          <section><h2>Browser compatibility</h2><p>Export support for newer formats such as AVIF depends on the browser's implementation. Results may differ between browsers; trust the output of the browser you actually use.</p></section>
+          <section><h2>Trademarks and attribution</h2><p>JPG, PNG, WebP, AVIF and the like are trademarks or products of their respective owners, with no affiliation to AIXUNO. Third-party projects mentioned on pages are cited only to describe compatibility.</p></section>
+          <section><h2>External links</h2><p>Links to the AIXUNO network or other resources are provided for convenience; we take no responsibility for the content or practices of external sites.</p></section>
+        </>
+      )}
+    </InfoPage>
+  );
 }

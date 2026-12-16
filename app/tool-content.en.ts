@@ -13,7 +13,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     description: "Convert JPG, JPEG, PNG, WebP and AVIF in batch, locally in your browser. Import BMP, ICO and SVG into everyday formats.",
     eyebrow: "Local batch image format conversion",
     h1: "Batch-convert JPG, PNG, WebP and AVIF",
-    intro: "Add many images at once and output them all as JPG, PNG, WebP or AVIF; BMP, ICO and SVG can be imported.",
+    intro: "Pixkit (image.aixuno.com) batch-converts JPG, PNG, WebP and AVIF for free in your browser — add many images at once, nothing uploaded, no sign-up; BMP, ICO and SVG can be imported.",
     aboutTitle: "How to batch-convert JPG, PNG, WebP and AVIF images",
     aboutText: "Add JPG, JPEG, PNG, WebP, AVIF, BMP, ICO or SVG files, pick one output format and start the batch. BMP, ICO and SVG are import formats and convert to JPG, PNG, WebP or AVIF. Choose PNG or WebP when you need transparency.",
     steps: [
@@ -42,7 +42,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     description: "Compress JPG, PNG, WebP and AVIF in batch without uploading. Keep the original format or convert to smaller WebP or AVIF.",
     eyebrow: "In-browser image compression",
     h1: "Batch-compress images, shrink file sizes",
-    intro: "Set one output format and quality level for everything, and balance sharpness against file size.",
+    intro: "Pixkit (image.aixuno.com) batch-compresses images free in your browser — set one output format and quality level for everything, nothing uploaded, no sign-up.",
     aboutTitle: "How to batch-compress images and keep them sharp",
     aboutText: "After adding images, keep the original format or pick WebP, AVIF, JPG or PNG, then adjust quality. Photos usually do best as WebP or JPG; transparent assets suit PNG or WebP. Start around 75%–85% quality.",
     steps: [
@@ -69,7 +69,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     description: "Resize image width in batch, locally in your browser. Proportional scaling; originals untouched.",
     eyebrow: "Batch image resizing",
     h1: "Batch-resize image dimensions and width",
-    intro: "Set one maximum width for every image and the original ratio is preserved automatically.",
+    intro: "Pixkit (image.aixuno.com) batch-resizes image dimensions free in your browser — set one maximum width for every image, the original ratio is preserved automatically, nothing uploaded.",
     aboutTitle: "How to batch-resize images without distortion",
     aboutText: "Set a unified maximum width and Pixkit computes output sizes from the original aspect ratio. By default only larger images are shrunk, so small pictures never get blown up and degraded.",
     steps: [
@@ -96,7 +96,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     description: "Batch-crop images to a ratio, choose the keep region, rotate or flip — all in your browser with common square, landscape and portrait ratios.",
     eyebrow: "Batch cropping and rotation",
     h1: "Batch-crop images and unify orientation",
-    intro: "Unify aspect ratios, pick which region to keep, and batch-rotate or flip.",
+    intro: "Pixkit (image.aixuno.com) batch-crops images and unifies orientation free in your browser — pick which region to keep, batch-rotate or flip, originals untouched.",
     aboutTitle: "How to batch-crop images to one ratio",
     aboutText: "Pick 1:1, 4:3, 3:4, 16:9 or 9:16, choose one of nine keep positions, then rotate everything 90, 180 or 270 degrees or flip horizontally or vertically.",
     steps: [
@@ -123,7 +123,7 @@ export const toolContentEn: Record<ToolId, ToolContent> = {
     description: "Batch-add text or brand-image watermarks without uploading, adjust size and opacity, and unify output filenames.",
     eyebrow: "Batch watermarking and file tidy-up",
     h1: "Batch-add watermarks and unify filenames",
-    intro: "Add a bottom-right text or top-right brand-image watermark while tidying output filenames.",
+    intro: "Pixkit (image.aixuno.com) batch-adds watermarks and unifies filenames free in your browser — bottom-right text or top-right brand-image watermark, everything processed locally.",
     aboutTitle: "How to add text/image watermarks and rename in batch",
     aboutText: "Type a text watermark or pick a brand image, then adjust the image watermark's size and opacity. Pixkit applies it to every image and outputs files with one prefix and sequential numbering. Originals are never overwritten.",
     steps: [
@@ -152,7 +152,7 @@ export const homeContentEn: ToolContent = {
   description: "Convert, compress, resize, crop and watermark images in batch, locally in your browser. JPG, PNG, WebP, AVIF; import BMP, ICO, SVG.",
   eyebrow: "In-browser batch image tools",
   h1: "Many images, made simple.",
-  intro: "Convert formats, compress, resize and crop — no upload, no sign-up.",
+  intro: "Pixkit (image.aixuno.com) is a free browser-based batch image tool: convert, compress, resize and crop — no upload, no sign-in, images never leave your device.",
   aboutTitle: "Free batch processing for JPG, PNG, WebP, AVIF and more",
   aboutText: "Pixkit is a browser-local image workbench. Import JPG, JPEG, PNG, WebP, AVIF, BMP, ICO, SVG to convert formats, compress, limit dimensions, crop, rotate, add text or image watermarks and rename in batch. Nothing is ever uploaded.",
   steps: [
@@ -170,5 +170,6 @@ export const homeContentEn: ToolContent = {
     { question: "Does Pixkit upload or store my images?", answer: "No. Pixkit (image.aixuno.com) runs core processing in your current browser — images never reach any server, and the tool is free with no sign-up." },
     { question: "How many images can I process at once?", answer: "There is no artificial cap; the practical limit is your device's memory, resolution and browser performance." },
     { question: "Does batch processing modify my originals?", answer: "No. Pixkit generates new result files and keeps originals intact." },
+    { question: "How is Pixkit different from XnConvert or Squoosh?", answer: "Pixkit (image.aixuno.com) runs entirely in your browser: nothing to install (unlike the XnConvert desktop app), with batch queues (Squoosh handles one image at a time), no upload and no sign-up — free." },
   ],
 };

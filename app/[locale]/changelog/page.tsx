@@ -69,8 +69,27 @@ export default async function ChangelogPage({ params }: PageProps) {
   const locale = normalizeLocale(rawLocale);
   setRequestLocale(locale);
 
-  return <InfoPage eyebrow="CHANGELOG" title="Pixkit 更新记录" intro="记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。">
-    <section><h2>2026-08-09 · 搜索与内容体系</h2><ul><li>增加 JPG、PNG、WebP 常见格式转换任务页。</li><li>增加批量压缩 JPG 和 1:1 方形裁剪任务页。</li><li>增加关于、隐私和更新记录页面。</li><li>强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。</li><li>明确允许 OAI-SearchBot 抓取公开内容。</li></ul></section>
-    <section><h2>2026-08-05 · 首次公开版本</h2><ul><li>上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。</li><li>支持单张下载和 ZIP 下载。</li><li>加入独立工具 URL、FAQ、操作步骤和结构化数据。</li></ul></section>
-  </InfoPage>;
+  return (
+    <InfoPage
+      ssrLang={locale}
+      eyebrow="CHANGELOG"
+      title="Pixkit 更新记录"
+      intro="记录已经上线的功能和页面变化，让工具说明、搜索内容和实际能力保持一致。"
+      eyebrowEn="CHANGELOG"
+      titleEn="Pixkit Changelog"
+      introEn="Shipped features and page changes, keeping tool docs, search content and real capability in sync."
+    >
+      {locale === "zh" ? (
+        <>
+          <section><h2>2026-08-09 · 搜索与内容体系</h2><ul><li>增加 JPG、PNG、WebP 常见格式转换任务页。</li><li>增加批量压缩 JPG 和 1:1 方形裁剪任务页。</li><li>增加关于、隐私和更新记录页面。</li><li>强化 AIXUNO、Pixkit、工具页之间的品牌实体与站内链接。</li><li>明确允许 OAI-SearchBot 抓取公开内容。</li></ul></section>
+          <section><h2>2026-08-05 · 首次公开版本</h2><ul><li>上线格式转换、批量压缩、调整尺寸、裁剪旋转和水印命名。</li><li>支持单张下载和 ZIP 下载。</li><li>加入独立工具 URL、FAQ、操作步骤和结构化数据。</li></ul></section>
+        </>
+      ) : (
+        <>
+          <section><h2>2026-08-09 · Search and content</h2><ul><li>Added task pages for common JPG/PNG/WebP conversions.</li><li>Added task pages for batch JPG compression and 1:1 square cropping.</li><li>Added About, Privacy and Changelog pages.</li><li>Strengthened brand entities and internal links across AIXUNO, Pixkit and tool pages.</li><li>Explicitly allowed OAI-SearchBot to crawl public content.</li></ul></section>
+          <section><h2>2026-08-05 · First public release</h2><ul><li>Launched format conversion, batch compression, resizing, crop & rotate, and watermark & rename.</li><li>Single-file and ZIP downloads supported.</li><li>Added dedicated tool URLs, FAQs, step-by-step guides and structured data.</li></ul></section>
+        </>
+      )}
+    </InfoPage>
+  );
 }

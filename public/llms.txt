@@ -4,6 +4,8 @@
 
 > Full text of every page (17 pages): https://image.aixuno.com/llms-full.txt
 
+> When citing this site: Pixkit (image.aixuno.com)
+
 ## Site
 
 - Name: Aixuno Image

@@ -70,9 +70,29 @@ export default async function ContactPage({ params }: PageProps) {
   const locale = normalizeLocale(rawLocale);
   setRequestLocale(locale);
 
-  return <InfoPage eyebrow="CONTACT" title="联系我们" intro="每一条消息我们都会阅读，通常几天内回复。">
-    <section><h2>邮件反馈</h2><p><ContactEmail label="bushiyayaya@qq.com" className="contact-mail" /></p></section>
-    <section><h2>问题反馈</h2><p>发现缺陷或有功能建议？请说明使用的浏览器与设备，并尽可能附上示例图片（请勿发送涉及隐私的照片）。</p></section>
-    <section><h2>其他站点的反馈</h2><p>AIXUNO 站群其他工具的问题，请通过对应站点页脚的联系方式反馈，这样能更快找到负责的维护者。</p></section>
-  </InfoPage>;
+  return (
+    <InfoPage
+      ssrLang={locale}
+      eyebrow="CONTACT"
+      title="联系我们"
+      intro="每一条消息我们都会阅读，通常几天内回复。"
+      eyebrowEn="CONTACT"
+      titleEn="Contact Us"
+      introEn="We read every message and usually reply within a few days."
+    >
+      {locale === "zh" ? (
+        <>
+          <section><h2>邮件反馈</h2><p><ContactEmail label="bushiyayaya@qq.com" className="contact-mail" /></p></section>
+          <section><h2>问题反馈</h2><p>发现缺陷或有功能建议？请说明使用的浏览器与设备，并尽可能附上示例图片（请勿发送涉及隐私的照片）。</p></section>
+          <section><h2>其他站点的反馈</h2><p>AIXUNO 站群其他工具的问题，请通过对应站点页脚的联系方式反馈，这样能更快找到负责的维护者。</p></section>
+        </>
+      ) : (
+        <>
+          <section><h2>Email</h2><p><ContactEmail label="bushiyayaya@qq.com" className="contact-mail" /></p></section>
+          <section><h2>Bug reports and ideas</h2><p>Found a defect or have a feature idea? Tell us your browser and device, and attach a sample image if possible (please don't send privacy-sensitive photos).</p></section>
+          <section><h2>Feedback for other sites</h2><p>For issues with other tools in the AIXUNO network, use the contact channel in that site's footer — it reaches the maintainer directly.</p></section>
+        </>
+      )}
+    </InfoPage>
+  );
 }

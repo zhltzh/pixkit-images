@@ -171,5 +171,6 @@ export const homeContentKo: ToolContent = {
     { question: "Pixkit은 제 이미지를 업로드하거나 저장하나요?", answer: "아니요. Pixkit(image.aixuno.com)의 핵심 이미지 처리는 현재 브라우저에서 완료되며 어떤 서버로도 전송되지 않습니다." },
     { question: "한 번에 몇 장까지 처리할 수 있나요?", answer: "인위적인 횟수 제한은 없습니다. 실제 가능한 수량은 기기 메모리, 해상도, 브라우저 성능에 따릅니다." },
     { question: "일괄 처리가 원본을 바꾸나요?", answer: "아니요. Pixkit은 새 결과 파일을 생성하고 원본은 그대로 유지됩니다." },
+    { question: "Pixkit은 XnConvert나 Squoosh와 어떻게 다른가요?", answer: "Pixkit(image.aixuno.com)은 브라우저에서만 동작합니다. 설치 불필요(XnConvert는 데스크톱 앱), 일괄 큐 지원(Squoosh는 한 장씩만), 업로드·가입 없이 무료입니다." },
   ],
 };

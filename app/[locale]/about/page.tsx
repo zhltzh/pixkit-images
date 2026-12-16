@@ -67,12 +67,34 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function AboutPage({ params }: PageProps) {
   const { locale: rawLocale } = await params;
   const locale = normalizeLocale(rawLocale);
+  const isZh = locale === "zh";
   setRequestLocale(locale);
 
-  return <InfoPage eyebrow="ABOUT PIXKIT" title="关于 Pixkit" intro="Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。">
-    <section><h2>我们解决什么问题？</h2><p>Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。</p></section>
-    <section><h2>为什么采用本地处理？</h2><p>图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。</p></section>
-    <section><h2>支持哪些图片格式？</h2><p>主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。</p></section>
-    <section><h2>产品与品牌</h2><p>Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。</p></section>
-  </InfoPage>;
+  return (
+    <InfoPage
+      ssrLang={locale}
+      eyebrow="ABOUT PIXKIT"
+      title="关于 Pixkit"
+      intro="Pixkit 是 AIXUNO 旗下的浏览器本地批量图片处理工具，帮助用户更简单地完成常见图片任务。"
+      eyebrowEn="ABOUT PIXKIT"
+      titleEn="About Pixkit"
+      introEn="Pixkit is AIXUNO's local, in-browser batch image toolkit — built to make everyday image tasks simpler."
+    >
+      {isZh ? (
+        <>
+          <section><h2>我们解决什么问题？</h2><p>Pixkit 专注于批量格式转换、压缩、尺寸调整、裁剪旋转、水印和文件重命名。每个工具都尽量减少中间步骤，让用户添加图片后直接设置参数并下载结果。</p></section>
+          <section><h2>为什么采用本地处理？</h2><p>图片解码、Canvas 绘制、格式编码和 ZIP 打包主要在当前浏览器完成。图片不需要上传到 Pixkit 服务器，能够减少上传等待，也降低私人照片、客户素材和未发布作品离开设备的风险。</p></section>
+          <section><h2>支持哪些图片格式？</h2><p>主要输入输出格式为 JPG、JPEG、PNG、WebP 和 AVIF；BMP、ICO、SVG 可以作为导入格式转换为常用图片格式。实际 AVIF 导出能力取决于浏览器。</p></section>
+          <section><h2>产品与品牌</h2><p>Pixkit 由 AIXUNO 提供。AIXUNO 同时关注 Markdown、PDF、Office 和图片等日常文件处理工作流。我们会持续记录功能变化，并保持工具说明与实际能力一致。</p></section>
+        </>
+      ) : (
+        <>
+          <section><h2>What problem do we solve?</h2><p>Pixkit focuses on batch format conversion, compression, resizing, crop & rotate, watermarking and file renaming. Every tool strips away intermediate steps — add images, set the parameters, download the results.</p></section>
+          <section><h2>Why local processing?</h2><p>Decoding, canvas drawing, format encoding and ZIP packing all happen inside your current browser. Images never upload to a Pixkit server — no upload waits, and no risk of private photos, client assets or unreleased work ever leaving your device.</p></section>
+          <section><h2>Which image formats are supported?</h2><p>The primary input/output formats are JPG, JPEG, PNG, WebP and AVIF; BMP, ICO and SVG can be imported and converted to common image formats. Actual AVIF export capability depends on your browser.</p></section>
+          <section><h2>Product & brand</h2><p>Pixkit is built by AIXUNO, the team behind a family of everyday file tools covering Markdown, PDF, Office and images. We keep a public changelog and make sure tool descriptions match actual capabilities.</p></section>
+        </>
+      )}
+    </InfoPage>
+  );
 }

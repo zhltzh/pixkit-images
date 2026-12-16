@@ -22,5 +22,23 @@ export default async function LocaleLayout({ children, params }: Props) {
   // (otherwise the provider resolves them via request headers).
   const messages = await getMessages();
 
-  return <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>;
+  const orgSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://aixuno.com/#organization",
+    name: "Aixuno",
+    url: "https://aixuno.com/",
+    sameAs: ["https://github.com/zhltzh"],
+    subOrganization: { "@type": "Organization", name: "Pixkit", url: "https://image.aixuno.com/" },
+  };
+
+  return (
+    <NextIntlClientProvider messages={messages}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+      />
+      {children}
+    </NextIntlClientProvider>
+  );
 }
