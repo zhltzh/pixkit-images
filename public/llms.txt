@@ -11,23 +11,23 @@
 - Name: Aixuno Image
 - Homepage: https://image.aixuno.com/
 - Purpose: edit and convert images without uploading them
-- All tools: https://image.aixuno.com/tools/
+- All tools: https://image.aixuno.com/en/tools/
 
 ## Tools
 
-- Image format converter: https://image.aixuno.com/tools/image-format-converter/
-- Batch image compressor: https://image.aixuno.com/tools/batch-image-compressor/
-- Batch image resizer: https://image.aixuno.com/tools/batch-image-resizer/
-- Batch crop and rotate: https://image.aixuno.com/tools/batch-image-crop-rotate/
-- Batch watermark and rename: https://image.aixuno.com/tools/batch-image-watermark-rename/
-- Compress JPG: https://image.aixuno.com/tools/compress-jpg/
-- Crop to square: https://image.aixuno.com/tools/crop-image-square/
-- JPG to PNG: https://image.aixuno.com/tools/jpg-to-png/
-- JPG to WebP: https://image.aixuno.com/tools/jpg-to-webp/
-- PNG to JPG: https://image.aixuno.com/tools/png-to-jpg/
-- PNG to WebP: https://image.aixuno.com/tools/png-to-webp/
-- WebP to JPG: https://image.aixuno.com/tools/webp-to-jpg/
-- WebP to PNG: https://image.aixuno.com/tools/webp-to-png/
+- Image format converter: https://image.aixuno.com/en/tools/image-format-converter/
+- Batch image compressor: https://image.aixuno.com/en/tools/batch-image-compressor/
+- Batch image resizer: https://image.aixuno.com/en/tools/batch-image-resizer/
+- Batch crop and rotate: https://image.aixuno.com/en/tools/batch-image-crop-rotate/
+- Batch watermark and rename: https://image.aixuno.com/en/tools/batch-image-watermark-rename/
+- Compress JPG: https://image.aixuno.com/en/tools/compress-jpg/
+- Crop to square: https://image.aixuno.com/en/tools/crop-image-square/
+- JPG to PNG: https://image.aixuno.com/en/tools/jpg-to-png/
+- JPG to WebP: https://image.aixuno.com/en/tools/jpg-to-webp/
+- PNG to JPG: https://image.aixuno.com/en/tools/png-to-jpg/
+- PNG to WebP: https://image.aixuno.com/en/tools/png-to-webp/
+- WebP to JPG: https://image.aixuno.com/en/tools/webp-to-jpg/
+- WebP to PNG: https://image.aixuno.com/en/tools/webp-to-png/
 
 ## Key facts
 
