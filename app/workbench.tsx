@@ -91,7 +91,7 @@ function loadBitmap(file: Blob): Promise<HTMLImageElement> {
     };
     image.onerror = () => {
       URL.revokeObjectURL(url);
-      reject(new Error("无法读取图片"));
+      reject(new Error("Could not read this image"));
     };
     image.src = url;
   });
@@ -100,7 +100,7 @@ function loadBitmap(file: Blob): Promise<HTMLImageElement> {
 function canvasBlob(canvas: HTMLCanvasElement, type: string, quality: number) {
   return new Promise<Blob>((resolve, reject) => {
     canvas.toBlob(
-      (blob) => (blob && blob.type === type ? resolve(blob) : reject(new Error(`${type.split("/")[1].toUpperCase()} 编码暂不受此浏览器支持`))),
+      (blob) => (blob && blob.type === type ? resolve(blob) : reject(new Error(`${type.split("/")[1].toUpperCase()} encoding is not supported by this browser`))),
       type,
       quality,
     );
@@ -322,13 +322,13 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     if (!activeItem) return;
     const next = currentCropSettings();
     setCropSettingsById((current) => ({ ...current, [activeItem.id]: next }));
-    setNotice({ tone: "info", text: `已保存“${activeItem.file.name}”的裁剪设置。` });
+    setNotice({ tone: "info", text: L(`已保存“${activeItem.file.name}”的裁剪设置。`, `Crop settings saved for “${activeItem.file.name}”.`) });
   }
 
   function applyCropSettingsToAll() {
     const next = currentCropSettings();
     setCropSettingsById(Object.fromEntries(items.map((item) => [item.id, next])));
-    setNotice({ tone: "info", text: `当前裁剪设置已应用到全部 ${items.length} 张图片。` });
+    setNotice({ tone: "info", text: L(`当前裁剪设置已应用到全部 ${items.length} 张图片。`, `Crop settings applied to all ${items.length} images.`) });
   }
 
   function selectCropItem(itemId: string) {
@@ -362,16 +362,16 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
   const estimate = useMemo(() => {
     if (!items.length) return null;
     let ratio = 1;
-    let detail = "实际结果取决于图片内容";
+    let detail = L("实际结果取决于图片内容", "Actual output depends on image content");
     if (activeTool === "format") {
       ratio = format === "image/avif" ? 0.5 : format === "image/webp" ? 0.68 : format === "image/jpeg" ? 0.78 : format === "image/png" ? 1.05 : 1;
-      detail = format === "original" ? "保持原格式重新生成" : format === "image/jpeg" ? "预计输出为 JPG；透明区域会填充为白色" : `预计输出为 ${formatExt[format]?.toUpperCase() || "原格式"}`;
+      detail = format === "original" ? L("保持原格式重新生成", "Re-encoded in the original format") : format === "image/jpeg" ? L("预计输出为 JPG；透明区域会填充为白色", "Expected JPG output; transparency filled with white") : L(`预计输出为 ${formatExt[format]?.toUpperCase() || "原格式"}`, `Expected output: ${formatExt[format]?.toUpperCase() || "original format"}`);
     } else if (activeTool === "compress") {
       ratio = Math.max(0.18, Math.min(0.96, 0.12 + Math.pow(quality / 100, 1.7) * 0.84));
       if (compressFormat === "image/webp") ratio *= 0.82;
       if (compressFormat === "image/avif") ratio *= 0.65;
       if (compressFormat === "image/png") ratio *= 1.05;
-      detail = `${compressFormat === "original" ? "保持原格式" : `输出 ${formatExt[compressFormat].toUpperCase()}`} · 当前质量 ${quality}%`;
+      detail = L(`${compressFormat === "original" ? "保持原格式" : `输出 ${formatExt[compressFormat].toUpperCase()}`} · 当前质量 ${quality}%`, `${compressFormat === "original" ? "Keeping original format" : `Output ${formatExt[compressFormat].toUpperCase()}`} · quality ${quality}%`);
     } else if (activeTool === "resize") {
       const sourcePixels = items.reduce((sum, item) => sum + item.width * item.height, 0);
       const outputPixels = items.reduce((sum, item) => {
@@ -379,18 +379,22 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
         return sum + item.width * item.height * scale * scale;
       }, 0);
       ratio = sourcePixels ? outputPixels / sourcePixels : 1;
-      detail = resize ? `最大宽度 ${width}px，保持原比例` : "尚未启用尺寸限制";
+      detail = resize ? L(`最大宽度 ${width}px，保持原比例`, `Max width ${width}px, aspect kept`) : L("尚未启用尺寸限制", "Width limit not enabled");
     } else if (activeTool === "crop") {
-      const focusLabel: Record<CropFocus, string> = {
+      const focusLabel: Record<CropFocus, string> = isZh ? {
         "top-left": "左上", top: "上方", "top-right": "右上",
         left: "左侧", center: "居中", right: "右侧",
         "bottom-left": "左下", bottom: "下方", "bottom-right": "右下",
+      } : {
+        "top-left": "top-left", top: "top", "top-right": "top-right",
+        left: "left", center: "center", right: "right",
+        "bottom-left": "bottom-left", bottom: "bottom", "bottom-right": "bottom-right",
       };
-      const flips = [flipHorizontal && "水平翻转", flipVertical && "垂直翻转"].filter(Boolean).join(" · ");
-      detail = `${crop === "none" ? "保持原比例" : `${focusLabel[cropFocus]}裁剪为 ${crop}`} · 旋转 ${rotation}°${flips ? ` · ${flips}` : ""}`;
+      const flips = [flipHorizontal && L("水平翻转", "flip horizontal"), flipVertical && L("垂直翻转", "flip vertical")].filter(Boolean).join(" · ");
+      detail = L(`${crop === "none" ? "保持原比例" : `${focusLabel[cropFocus]}裁剪为 ${crop}`} · 旋转 ${rotation}°${flips ? ` · ${flips}` : ""}`, `${crop === "none" ? "Original ratio kept" : `Crop to ${crop} from ${focusLabel[cropFocus]}`} · rotate ${rotation}°${flips ? ` · ${flips}` : ""}`);
     } else {
-      const watermarkTypes = [watermarkImage && "图片", watermark.trim() && "文字"].filter(Boolean).join(" + ");
-      detail = watermarkTypes ? `缩略图正在预览${watermarkTypes}水印` : "添加文字或图片后可即时预览水印";
+      const watermarkTypes = [watermarkImage && L("图片", "image"), watermark.trim() && L("文字", "text")].filter(Boolean).join(" + ");
+      detail = watermarkTypes ? L(`缩略图正在预览${watermarkTypes}水印`, `Thumbnails preview the ${watermarkTypes} watermark`) : L("添加文字或图片后可即时预览水印", "Add text or an image to preview the watermark");
     }
     return {
       bytes: Math.max(1, Math.round(totalSize * ratio)),
@@ -445,7 +449,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     if (lockedRef.current) return;
     const remaining = MAX_IMAGES - itemsRef.current.length;
     if (remaining <= 0) {
-      setNotice({ tone: "warning", text: `最多同时处理 ${MAX_IMAGES} 张图片，请先处理或移除部分图片后再添加。` });
+      setNotice({ tone: "warning", text: L(`最多同时处理 ${MAX_IMAGES} 张图片，请先处理或移除部分图片后再添加。`, `Up to ${MAX_IMAGES} images at a time — process or remove some before adding more.`) });
       return;
     }
     const incoming = Array.from(list);
@@ -486,13 +490,13 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     if (!activeItemId && valid[0]) setActiveItemId(valid[0].id);
     const skipped = duplicateCount + unsupportedCount + failedCount + overCount;
     if (largeCount) {
-      setNotice({ tone: "warning", text: `已添加 ${valid.length} 张图片，其中 ${largeCount} 张为大图，处理时可能需要更长时间和更多内存。${skipped ? `另有 ${skipped} 个文件未加入。` : ""}${overCount ? `最多 ${MAX_IMAGES} 张，已忽略 ${overCount} 张图片。` : ""}` });
+      setNotice({ tone: "warning", text: L(`已添加 ${valid.length} 张图片，其中 ${largeCount} 张为大图，处理时可能需要更长时间和更多内存。${skipped ? `另有 ${skipped} 个文件未加入。` : ""}${overCount ? `最多 ${MAX_IMAGES} 张，已忽略 ${overCount} 张图片。` : ""}`, `Added ${valid.length} image${valid.length === 1 ? "" : "s"}, ${largeCount} of them large — processing may take longer and use more memory.${skipped ? ` ${skipped} file${skipped === 1 ? "" : "s"} skipped.` : ""}${overCount ? ` Max ${MAX_IMAGES}; ${overCount} ignored.` : ""}`) });
     } else if (skipped) {
-      setNotice({ tone: "warning", text: `已添加 ${valid.length} 张图片；跳过 ${duplicateCount} 张重复图片、${unsupportedCount} 个不支持的文件${failedCount ? `，另有 ${failedCount} 张当前浏览器无法读取` : ""}${overCount ? `；最多 ${MAX_IMAGES} 张，已忽略 ${overCount} 张图片` : ""}。` });
+      setNotice({ tone: "warning", text: L(`已添加 ${valid.length} 张图片；跳过 ${duplicateCount} 张重复图片、${unsupportedCount} 个不支持的文件${failedCount ? `，另有 ${failedCount} 张当前浏览器无法读取` : ""}${overCount ? `；最多 ${MAX_IMAGES} 张，已忽略 ${overCount} 张图片` : ""}。`, `Added ${valid.length} image${valid.length === 1 ? "" : "s"}; skipped ${duplicateCount} duplicate${duplicateCount === 1 ? "" : "s"}, ${unsupportedCount} unsupported file${unsupportedCount === 1 ? "" : "s"}${failedCount ? `, ${failedCount} unreadable by this browser` : ""}${overCount ? `; max ${MAX_IMAGES}, ${overCount} ignored` : ""}.`) });
     } else if (valid.length) {
       setNotice(null);
     } else {
-      setNotice({ tone: "warning", text: "没有找到可读取的新图片，请检查文件格式后重试。" });
+      setNotice({ tone: "warning", text: L("没有找到可读取的新图片，请检查文件格式后重试。", "No readable new images found — check the file format and try again.") });
     }
 
     // 文件加入后把「开始处理」按钮滚入视野，避免操作按钮落在第二三屏
@@ -523,13 +527,13 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     event.target.value = "";
     if (!file) return;
     if (!isSupportedImage(file)) {
-      setNotice({ tone: "warning", text: "这张水印图片格式不受支持，请选择 PNG、WebP、JPG、SVG、BMP 或 ICO。" });
+      setNotice({ tone: "warning", text: L("这张水印图片格式不受支持，请选择 PNG、WebP、JPG、SVG、BMP 或 ICO。", "Unsupported watermark image format — use PNG, WebP, JPG, SVG, BMP or ICO.") });
       return;
     }
     const url = URL.createObjectURL(file);
     setWatermarkImage(file);
     setWatermarkImageUrl(url);
-    setNotice({ tone: "info", text: `已添加图片水印“${file.name}”，可继续调整大小和透明度。` });
+    setNotice({ tone: "info", text: L(`已添加图片水印“${file.name}”，可继续调整大小和透明度。`, `Watermark image “${file.name}” added — adjust size and opacity as needed.`) });
   }
 
   function clearWatermarkImage() {
@@ -574,7 +578,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     setCropSettingsById({});
     setProcessedCount(0);
     setNotice(null);
-    document.title = "Pixkit 批量图片压缩转换 - 免费在线，本地处理不上传";
+    document.title = L("Pixkit 批量图片压缩转换 - 免费在线，本地处理不上传", "Pixkit Batch Image Tools — Free Online, Local Processing");
   }
 
   async function transform(item: SourceItem, index: number) {
@@ -619,7 +623,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     canvas.width = sideways ? baseH : baseW;
     canvas.height = sideways ? baseW : baseH;
     const context = canvas.getContext("2d", { alpha: true });
-    if (!context) throw new Error("浏览器无法创建画布");
+    if (!context) throw new Error("Canvas context unavailable");
     const selectedFormat = activeTool === "format"
       ? format
       : activeTool === "compress"
@@ -714,7 +718,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
         setItems((current) => current.map((entry) => entry.id === item.id ? {
           ...entry,
           status: "error",
-          message: error instanceof Error ? error.message : "处理失败",
+          message: error instanceof Error ? error.message : L("处理失败", "Processing failed"),
         } : entry));
         failureCount++;
       }
@@ -737,15 +741,15 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
     setNotice({
       tone: failureCount ? "warning" : "success",
       text: failureCount
-        ? `已完成 ${successCount} 张，${failureCount} 张处理失败。请查看图片卡片中的原因。`
+        ? L(`已完成 ${successCount} 张，${failureCount} 张处理失败。请查看图片卡片中的原因。`, `Finished ${successCount}; ${failureCount} failed. Check the image cards for reasons.`)
         : keptOriginalCount
-          ? `${successCount} 张图片已完成；其中 ${keptOriginalCount} 张压缩后未变小（多为 PNG 无损格式），已保留原文件。需要更小体积建议选择 WebP 输出。`
+          ? L(`${successCount} 张图片已完成；其中 ${keptOriginalCount} 张压缩后未变小（多为 PNG 无损格式），已保留原文件。需要更小体积建议选择 WebP 输出。`, `${successCount} done; ${keptOriginalCount} didn't shrink (mostly lossless PNG) and kept their original files. Choose WebP output for smaller files.`)
           : fallbackCount
-            ? `${successCount} 张图片已完成；其中 ${fallbackCount} 张因原格式仅支持导入或当前浏览器不能编码，已自动输出为兼容格式。`
-            : `${successCount} 张图片处理完成，文件已就绪，点击「下载」即可保存。`,
+            ? L(`${successCount} 张图片已完成；其中 ${fallbackCount} 张因原格式仅支持导入或当前浏览器不能编码，已自动输出为兼容格式。`, `${successCount} done; ${fallbackCount} fell back to a compatible format (the original was import-only or unsupported for encoding here).`)
+            : L(`${successCount} 张图片处理完成，文件已就绪，点击「下载」即可保存。`, `${successCount} image${successCount === 1 ? "" : "s"} processed and ready — click “Download” to save.`),
     });
     if (successCount && typeof document !== "undefined") {
-      document.title = `✓ ${successCount} 张处理完成 · Pixkit`;
+      document.title = L(`✓ ${successCount} 张处理完成 · Pixkit`, `✓ ${successCount} done · Pixkit`);
     }
   }
 
@@ -774,9 +778,9 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
       triggerDownload(url, name);
       setTimeout(() => URL.revokeObjectURL(url), 10_000);
       markDownloaded();
-      setNotice({ tone: "info", text: `已将 ${done.length} 张处理结果打包为 ZIP，下载已经开始。` });
+      setNotice({ tone: "info", text: L(`已将 ${done.length} 张处理结果打包为 ZIP，下载已经开始。`, `Packed ${done.length} results into a ZIP — the download has started.`) });
     } catch {
-      setNotice({ tone: "warning", text: "ZIP 打包没有完成，请稍后重试，或先使用单张下载。" });
+      setNotice({ tone: "warning", text: L("ZIP 打包没有完成，请稍后重试，或先使用单张下载。", "ZIP packing didn't finish — try again shortly, or download individually.") });
     } finally {
       setZipBusy(false);
       lockedRef.current = false;
@@ -785,7 +789,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
 
   function selectTool(tool: Tool) {
     if (lockedRef.current) {
-      setNotice({ tone: "warning", text: zipBusy ? "正在打包 ZIP，请下载开始后再切换工具。" : "当前批量任务尚未完成，请处理结束后再切换工具。" });
+      setNotice({ tone: "warning", text: zipBusy ? L("正在打包 ZIP，请下载开始后再切换工具。", "Packing the ZIP — switch tools after the download starts.") : L("当前批量任务尚未完成，请处理结束后再切换工具。", "The current batch isn't finished — switch tools after it completes.") });
       return;
     }
     setActiveTool(tool);
@@ -892,7 +896,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                 className={`dropzone ${dragging ? "is-dragging" : ""}`}
                 role="group"
                 tabIndex={locked ? -1 : 0}
-                aria-label="图片上传区域，按回车选择图片或将文件拖入"
+                aria-label={L("图片上传区域，按回车选择图片或将文件拖入", "Image upload area: press Enter to choose images or drop files here")}
                 aria-disabled={locked}
                 onClick={(event) => {
                   if ((event.target as HTMLElement).closest("button")) return;
@@ -998,7 +1002,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                       <button type="button" className="add" disabled={locked} onClick={() => inputRef.current?.click()} aria-label={L("继续添加图片", "Add more images")}>＋</button>
                     </div>
                     <div className="crop-canvas-layout">
-                      <div className="crop-thumb-rail" aria-label="图片列表">
+                      <div className="crop-thumb-rail" aria-label={L("图片列表", "Image list")}>
                          {items.map((item, index) => (
                            <button
                              type="button"
@@ -1017,7 +1021,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                         <div
                           className="crop-stage-image"
                           onPointerDown={setCropFocusFromPreview}
-                          aria-label="裁剪预览：点击画面可选择需要保留的位置"
+                          aria-label={L("裁剪预览：点击画面可选择需要保留的位置", "Crop preview: click the image to pick the area to keep")}
                         >
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img
@@ -1036,7 +1040,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                               aria-hidden="true"
                             />
                           )}
-                          {crop !== "none" && !activeItem.resultUrl && <span className="crop-stage-tip">点击画面，选择需要保留的位置</span>}
+                          {crop !== "none" && !activeItem.resultUrl && <span className="crop-stage-tip">{L("点击画面，选择需要保留的位置", "Click the image to choose the area to keep")}</span>}
                         </div>
                         <footer>
                           <div>
@@ -1108,80 +1112,80 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
 
                 <fieldset className="settings-fieldset" disabled={locked}>
                 {activeTool === "format" && <section className="focused-setting">
-            <div className="setting-title"><b>↻</b><div><strong>选择输出格式</strong><span>透明图片建议选择 PNG 或 WebP</span></div></div>
-            <label>输出格式
+            <div className="setting-title"><b>↻</b><div><strong>{L("选择输出格式", "Choose the output format")}</strong><span>{L("透明图片建议选择 PNG 或 WebP", "For transparency, pick PNG or WebP")}</span></div></div>
+            <label>{L("输出格式", "Output format")}
               <select value={format} onChange={(e) => {
                 const nextFormat = e.target.value as Format;
                 setFormat(nextFormat);
-                if (nextFormat === "image/jpeg") setNotice({ tone: "warning", text: "JPG 不支持透明背景，透明区域将在导出时填充为白色。" });
+                if (nextFormat === "image/jpeg") setNotice({ tone: "warning", text: L("JPG 不支持透明背景，透明区域将在导出时填充为白色。", "JPG has no transparency — transparent areas will be filled with white on export.") });
               }}>
-                <option value="original">保持原格式</option>
+                <option value="original">{L("保持原格式", "Keep original")}</option>
                 <option value="image/jpeg">JPG</option>
-                <option value="image/png">PNG（保留透明背景）</option>
-                <option value="image/webp" disabled={encodingSupport?.webp === false}>WebP{encodingSupport?.webp === false ? "（当前浏览器不能导出）" : ""}</option>
-                <option value="image/avif" disabled={encodingSupport?.avif === false}>AVIF{encodingSupport?.avif === false ? "（当前浏览器不能导出）" : ""}</option>
+                <option value="image/png">{L("PNG（保留透明背景）", "PNG (keeps transparency)")}</option>
+                <option value="image/webp" disabled={encodingSupport?.webp === false}>WebP{encodingSupport?.webp === false ? L("（当前浏览器不能导出）", " (not supported by this browser)") : ""}</option>
+                <option value="image/avif" disabled={encodingSupport?.avif === false}>AVIF{encodingSupport?.avif === false ? L("（当前浏览器不能导出）", " (not supported by this browser)") : ""}</option>
               </select>
             </label>
-            <div className="format-hints"><span>JPG<small>照片兼容性最好</small></span><span>PNG<small>保留透明背景</small></span><span>WebP<small>{encodingSupport?.webp === false ? "当前浏览器不支持" : "体积与质量平衡"}</small></span><span>AVIF<small>{encodingSupport?.avif === false ? "当前浏览器不支持" : "新一代高压缩"}</small></span></div>
+            <div className="format-hints"><span>JPG<small>{L("照片兼容性最好", "Best photo compatibility")}</small></span><span>PNG<small>{L("保留透明背景", "Keeps transparency")}</small></span><span>WebP<small>{encodingSupport?.webp === false ? L("当前浏览器不支持", "Not supported here") : L("体积与质量平衡", "Size/quality balance")}</small></span><span>AVIF<small>{encodingSupport?.avif === false ? L("当前浏览器不支持", "Not supported here") : L("新一代高压缩", "Next-gen compression")}</small></span></div>
           </section>}
 
                 {activeTool === "compress" && <section className="focused-setting">
-            <div className="setting-title"><b>⌁</b><div><strong>控制压缩强度</strong><span>数值越高，细节保留越多</span></div></div>
-            <label className="compress-format">压缩后格式
+            <div className="setting-title"><b>⌁</b><div><strong>{L("控制压缩强度", "Compression strength")}</strong><span>{L("数值越高，细节保留越多", "Higher values keep more detail")}</span></div></div>
+            <label className="compress-format">{L("压缩后格式", "Output format")}
               <select value={compressFormat} onChange={(e) => {
                 const nextFormat = e.target.value as Format;
                 setCompressFormat(nextFormat);
-                if (nextFormat === "image/jpeg") setNotice({ tone: "warning", text: "JPG 不支持透明背景，透明区域将在压缩导出时填充为白色。" });
+                if (nextFormat === "image/jpeg") setNotice({ tone: "warning", text: L("JPG 不支持透明背景，透明区域将在压缩导出时填充为白色。", "JPG has no transparency — transparent areas will be filled with white on export.") });
               }}>
-                <option value="original">保持原格式</option>
-                <option value="image/jpeg">JPG（照片兼容）</option>
-                <option value="image/png">PNG（保留透明）</option>
-                <option value="image/webp" disabled={encodingSupport?.webp === false}>WebP（推荐）{encodingSupport?.webp === false ? "（当前浏览器不能导出）" : ""}</option>
-                <option value="image/avif" disabled={encodingSupport?.avif === false}>AVIF（更小体积）{encodingSupport?.avif === false ? "（当前浏览器不能导出）" : ""}</option>
+                <option value="original">{L("保持原格式", "Keep original")}</option>
+                <option value="image/jpeg">{L("JPG（照片兼容）", "JPG (photo-friendly)")}</option>
+                <option value="image/png">{L("PNG（保留透明）", "PNG (keeps transparency)")}</option>
+                <option value="image/webp" disabled={encodingSupport?.webp === false}>{L("WebP（推荐）", "WebP (recommended)")}{encodingSupport?.webp === false ? L("（当前浏览器不能导出）", " (not supported here)") : ""}</option>
+                <option value="image/avif" disabled={encodingSupport?.avif === false}>{L("AVIF（更小体积）", "AVIF (smallest)")}{encodingSupport?.avif === false ? L("（当前浏览器不能导出）", " (not supported here)") : ""}</option>
               </select>
             </label>
-            <label className="range-label"><span>图片质量 <output>{quality}%</output></span>
+            <label className="range-label"><span>{L("图片质量", "Quality")} <output>{quality}%</output></span>
               <input type="range" min="20" max="100" value={quality} onChange={(e) => setQuality(Number(e.target.value))} />
             </label>
-            <div className="quality-scale"><span>文件更小</span><span>推荐 75–85%</span><span>画质更高</span></div>
-            {compressFormat === "original" && items.some((item) => item.file.type === "image/png") && <p className="compatibility-note">PNG 使用无损编码，保持原格式时质量滑杆对体积影响有限；需要明显减小文件时建议选择 WebP。</p>}
+            <div className="quality-scale"><span>{L("文件更小", "Smaller files")}</span><span>{L("推荐 75–85%", "Recommended 75–85%")}</span><span>{L("画质更高", "Higher quality")}</span></div>
+            {compressFormat === "original" && items.some((item) => item.file.type === "image/png") && <p className="compatibility-note">{L("PNG 使用无损编码，保持原格式时质量滑杆对体积影响有限；需要明显减小文件时建议选择 WebP。", "PNG is lossless, so the quality slider barely changes file size when keeping the original format — pick WebP for a real reduction.")}</p>}
           </section>}
 
                 {activeTool === "resize" && <section className="focused-setting">
-            <div className="setting-title"><b>↔</b><div><strong>调整尺寸</strong><span>等比例缩小，不放大图片</span></div></div>
-            <label className="switch-row"><span>限制最大宽度</span><input type="checkbox" checked={resize} onChange={(e) => setResize(e.target.checked)} /></label>
-            <label>最大宽度（像素）
+            <div className="setting-title"><b>↔</b><div><strong>{L("调整尺寸", "Resize")}</strong><span>{L("等比例缩小，不放大图片", "Proportional downscale only — never upscales")}</span></div></div>
+            <label className="switch-row"><span>{L("限制最大宽度", "Limit max width")}</span><input type="checkbox" checked={resize} onChange={(e) => setResize(e.target.checked)} /></label>
+            <label>{L("最大宽度（像素）", "Max width (px)")}
               <input type="number" min="64" max="12000" value={width} disabled={!resize} onChange={(e) => setWidth(Number(e.target.value))} />
             </label>
             <div className="preset-row">{[800, 1200, 1600, 1920].map((value) => <button key={value} onClick={() => { setResize(true); setWidth(value); }}>{value}px</button>)}</div>
           </section>}
 
                 {activeTool === "crop" && <section className="focused-setting">
-            <div className="setting-title"><b>⌗</b><div><strong>裁剪图片</strong><span>先选比例，再设置尺寸和格式</span></div></div>
-            <div className="crop-ratio-presets" aria-label="常用裁剪比例">
+            <div className="setting-title"><b>⌗</b><div><strong>{L("裁剪图片", "Crop")}</strong><span>{L("先选比例，再设置尺寸和格式", "Pick a ratio first, then size and format")}</span></div></div>
+            <div className="crop-ratio-presets" aria-label={L("常用裁剪比例", "Common crop ratios")}>
               {([
-                ["none", "自由"], ["16:9", "16:9"], ["9:16", "9:16"],
-                ["4:3", "4:3"], ["3:4", "3:4"], ["1:1", "1:1"], ["custom", "自定义"],
+                ["none", L("自由", "Free")], ["16:9", "16:9"], ["9:16", "9:16"],
+                ["4:3", "4:3"], ["3:4", "3:4"], ["1:1", "1:1"], ["custom", L("自定义", "Custom")],
               ] as [CropRatio, string][]).map(([ratio, label]) => (
                 <button type="button" key={ratio} className={crop === ratio ? "active" : ""} onClick={() => setCrop(ratio)}>{label}</button>
               ))}
             </div>
             <div className="crop-size-panel">
-              <div className="crop-size-heading"><strong>输出尺寸</strong><span>像素</span></div>
+              <div className="crop-size-heading"><strong>{L("输出尺寸", "Output size")}</strong><span>{L("像素", "px")}</span></div>
               <div className="crop-size-inputs">
-                <label>宽度<input type="number" min="1" max="20000" value={cropWidth} onFocus={() => setCrop("custom")} onChange={(e) => { setCrop("custom"); setCropWidth(Number(e.target.value)); }} /></label>
+                <label>{L("宽度", "Width")}<input type="number" min="1" max="20000" value={cropWidth} onFocus={() => setCrop("custom")} onChange={(e) => { setCrop("custom"); setCropWidth(Number(e.target.value)); }} /></label>
                 <span>×</span>
-                <label>高度<input type="number" min="1" max="20000" value={cropHeight} onFocus={() => setCrop("custom")} onChange={(e) => { setCrop("custom"); setCropHeight(Number(e.target.value)); }} /></label>
+                <label>{L("高度", "Height")}<input type="number" min="1" max="20000" value={cropHeight} onFocus={() => setCrop("custom")} onChange={(e) => { setCrop("custom"); setCropHeight(Number(e.target.value)); }} /></label>
               </div>
             </div>
             <div className="crop-focus-setting">
-              <span>裁剪区域位置</span>
-              <small>直接点击左侧画面，或使用九宫格精确选择</small>
-              <div className="crop-focus-grid" aria-label="裁剪区域位置">
+              <span>{L("裁剪区域位置", "Crop focus position")}</span>
+              <small>{L("直接点击左侧画面，或使用九宫格精确选择", "Click the image directly, or use the nine-point grid")}</small>
+              <div className="crop-focus-grid" aria-label={L("裁剪区域位置", "Crop focus position")}>
                 {([
-                  ["top-left", "↖", "左上"], ["top", "↑", "上方"], ["top-right", "↗", "右上"],
-                  ["left", "←", "左侧"], ["center", "●", "居中"], ["right", "→", "右侧"],
-                  ["bottom-left", "↙", "左下"], ["bottom", "↓", "下方"], ["bottom-right", "↘", "右下"],
+                  ["top-left", "↖", L("左上", "Top left")], ["top", "↑", L("上方", "Top")], ["top-right", "↗", L("右上", "Top right")],
+                  ["left", "←", L("左侧", "Left")], ["center", "●", L("居中", "Center")], ["right", "→", L("右侧", "Right")],
+                  ["bottom-left", "↙", L("左下", "Bottom left")], ["bottom", "↓", L("下方", "Bottom")], ["bottom-right", "↘", L("右下", "Bottom right")],
                 ] as [CropFocus, string, string][]).map(([focus, icon, label]) => (
                   <button
                     type="button"
@@ -1189,7 +1193,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                     className={cropFocus === focus ? "active" : ""}
                     disabled={crop === "none"}
                     onClick={() => setCropFocus(focus)}
-                    aria-label={`裁剪位置：${label}`}
+                    aria-label={L(`裁剪位置：${label}`, `Crop focus: ${label}`)}
                     title={label}
                   >
                     {icon}
@@ -1198,83 +1202,83 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
               </div>
             </div>
             <div className="crop-control-block">
-              <span>旋转图片</span>
-              <div className="rotation-group" aria-label="旋转角度">
+              <span>{L("旋转图片", "Rotate")}</span>
+              <div className="rotation-group" aria-label={L("旋转角度", "Rotation angle")}>
                 {[0, 90, 180, 270].map((angle) => <button key={angle} className={rotation === angle ? "active" : ""} onClick={() => setRotation(angle)}>{angle}°</button>)}
               </div>
             </div>
             <div className="crop-control-block">
-              <span>翻转图片</span>
-              <div className="flip-group" aria-label="翻转图片">
-                <button type="button" className={flipHorizontal ? "active" : ""} onClick={() => setFlipHorizontal((value) => !value)}>↔ 水平翻转</button>
-                <button type="button" className={flipVertical ? "active" : ""} onClick={() => setFlipVertical((value) => !value)}>↕ 垂直翻转</button>
+              <span>{L("翻转图片", "Flip")}</span>
+              <div className="flip-group" aria-label={L("翻转图片", "Flip image")}>
+                <button type="button" className={flipHorizontal ? "active" : ""} onClick={() => setFlipHorizontal((value) => !value)}>↔ {L("水平翻转", "Flip horizontal")}</button>
+                <button type="button" className={flipVertical ? "active" : ""} onClick={() => setFlipVertical((value) => !value)}>↕ {L("垂直翻转", "Flip vertical")}</button>
               </div>
             </div>
-            <label>保存格式
+            <label>{L("保存格式", "Output format")}
               <select value={cropFormat} onChange={(e) => setCropFormat(e.target.value as Format)}>
-                <option value="original">保持原格式</option>
+                <option value="original">{L("保持原格式", "Keep original")}</option>
                 <option value="image/jpeg">JPG</option>
-                <option value="image/png">PNG（保留透明）</option>
+                <option value="image/png">{L("PNG（保留透明）", "PNG (keeps transparency)")}</option>
                 <option value="image/webp" disabled={encodingSupport?.webp === false}>WebP</option>
                 <option value="image/avif" disabled={encodingSupport?.avif === false}>AVIF</option>
               </select>
             </label>
             <div className="crop-apply-actions">
-              <button type="button" className="apply-current" onClick={saveCurrentCropSettings}>✓ 应用到当前图片</button>
-              <button type="button" className="apply-all" onClick={applyCropSettingsToAll}>✓✓ 应用到所有图片</button>
+              <button type="button" className="apply-current" onClick={saveCurrentCropSettings}>✓ {L("应用到当前图片", "Apply to this image")}</button>
+              <button type="button" className="apply-all" onClick={applyCropSettingsToAll}>✓✓ {L("应用到所有图片", "Apply to all images")}</button>
             </div>
           </section>}
 
                 {activeTool === "brand" && <section className="focused-setting">
-            <div className="setting-title"><b>A</b><div><strong>命名与水印</strong><span>整理输出文件</span></div></div>
-            <label>文件名前缀<input type="text" value={rename} maxLength={40} onChange={(e) => setRename(e.target.value)} placeholder="例如：product" /></label>
-            <label>右下角文字水印<input type="text" value={watermark} maxLength={60} onChange={(e) => setWatermark(e.target.value)} placeholder="可选，例如：© 品牌名" /></label>
+            <div className="setting-title"><b>A</b><div><strong>{L("命名与水印", "Rename & watermark")}</strong><span>{L("整理输出文件", "Tidy up the output files")}</span></div></div>
+            <label>{L("文件名前缀", "Filename prefix")}<input type="text" value={rename} maxLength={40} onChange={(e) => setRename(e.target.value)} placeholder={L("例如：product", "e.g. product")} /></label>
+            <label>{L("右下角文字水印", "Bottom-right text watermark")}<input type="text" value={watermark} maxLength={60} onChange={(e) => setWatermark(e.target.value)} placeholder={L("可选，例如：© 品牌名", "Optional, e.g. © YourBrand")} /></label>
             <div className="watermark-upload">
-              <span>右上角图片水印</span>
+              <span>{L("右上角图片水印", "Top-right image watermark")}</span>
               <input ref={watermarkInputRef} type="file" accept={acceptedInputTypes} onChange={onWatermarkImageChoose} hidden />
               <button type="button" className="button ghost" onClick={() => watermarkInputRef.current?.click()}>
-                {watermarkImage ? "更换水印图片" : "选择水印图片"}
+                {watermarkImage ? L("更换水印图片", "Replace watermark image") : L("选择水印图片", "Choose watermark image")}
               </button>
               {watermarkImage && (
                 <div className="watermark-file">
                   <span title={watermarkImage.name}>{watermarkImage.name}</span>
-                  <button type="button" onClick={clearWatermarkImage} aria-label="移除图片水印">移除</button>
+                  <button type="button" onClick={clearWatermarkImage} aria-label={L("移除图片水印", "Remove watermark image")}>{L("移除", "Remove")}</button>
                 </div>
               )}
             </div>
-            <label className="range-label"><span>图片水印大小 <output>{watermarkScale}%</output></span>
+            <label className="range-label"><span>{L("图片水印大小", "Watermark size")} <output>{watermarkScale}%</output></span>
               <input type="range" min="8" max="45" value={watermarkScale} disabled={!watermarkImage} onChange={(e) => setWatermarkScale(Number(e.target.value))} />
             </label>
-            <label className="range-label"><span>图片水印透明度 <output>{watermarkOpacity}%</output></span>
+            <label className="range-label"><span>{L("图片水印透明度", "Watermark opacity")} <output>{watermarkOpacity}%</output></span>
               <input type="range" min="15" max="100" value={watermarkOpacity} disabled={!watermarkImage} onChange={(e) => setWatermarkOpacity(Number(e.target.value))} />
             </label>
           </section>}
                   {estimate && (
                     <aside className="result-estimate" aria-live="polite">
-                      <span>{estimate.showSize ? "预计输出" : "即时预览"}</span>
-                      <strong>{estimate.showSize ? `${prettyBytes(totalSize)} → 约 ${prettyBytes(estimate.bytes)}` : estimate.detail}</strong>
-                      <small>{estimate.showSize ? `${estimate.detail} · 仅供处理前参考，实际体积以导出结果为准` : "当前效果仅显示在缩略图中，处理后生成最终文件"}</small>
+                      <span>{estimate.showSize ? L("预计输出", "Estimated output") : L("即时预览", "Live preview")}</span>
+                      <strong>{estimate.showSize ? L(`${prettyBytes(totalSize)} → 约 ${prettyBytes(estimate.bytes)}`, `${prettyBytes(totalSize)} → ~${prettyBytes(estimate.bytes)}`) : estimate.detail}</strong>
+                      <small>{estimate.showSize ? L(`${estimate.detail} · 仅供处理前参考，实际体积以导出结果为准`, `${estimate.detail} · pre-processing estimate; actual size follows the export`) : L("当前效果仅显示在缩略图中，处理后生成最终文件", "The current effect shows in thumbnails only; final files are produced after processing")}</small>
                     </aside>
                   )}
                 </fieldset>
                 </div>
                 <div className="editor-action-panel" aria-live="polite">
                   <div className="editor-action-status">
-                    <strong>{busy ? `正在处理 ${processedCount}/${items.length} 张` : zipBusy ? `正在打包 ${done.length} 张图片` : done.length ? `${done.length} 张已处理完成` : `准备处理 ${items.length} 张图片`}</strong>
-                    <small>{done.length && !busy ? `${prettyBytes(totalSize)} → ${prettyBytes(resultSize)}` : "设置完成后开始处理"}</small>
+                    <strong>{busy ? L(`正在处理 ${processedCount}/${items.length} 张`, `Processing ${processedCount}/${items.length}`) : zipBusy ? L(`正在打包 ${done.length} 张图片`, `Packing ${done.length} images`) : done.length ? L(`${done.length} 张已处理完成`, `${done.length} image${done.length === 1 ? "" : "s"} done`) : L(`准备处理 ${items.length} 张图片`, `Ready to process ${items.length} image${items.length === 1 ? "" : "s"}`)}</strong>
+                    <small>{done.length && !busy ? `${prettyBytes(totalSize)} → ${prettyBytes(resultSize)}` : L("设置完成后开始处理", "Adjust the settings, then start")}</small>
                   </div>
                   {busy && <div className="action-progress" role="progressbar" aria-valuemin={0} aria-valuemax={items.length} aria-valuenow={processedCount}><i style={{ width: `${items.length ? processedCount / items.length * 100 : 0}%` }} /></div>}
-                  <button className={`button primary editor-start${items.length > 0 && !busy && !done.length ? " attention" : ""}`} disabled={locked} onClick={processAll}>{busy ? "正在处理…" : "开始处理 →"}</button>
+                  <button className={`button primary editor-start${items.length > 0 && !busy && !done.length ? " attention" : ""}`} disabled={locked} onClick={processAll}>{busy ? L("正在处理…", "Processing…") : L("开始处理 →", "Start →")}</button>
                   {done.length > 0 && !busy && downloadFlash && (
                     <div className="done-guide done-guide--ok" role="status">
                       <b>✓</b>
-                      <span>已开始下载，文件保存在浏览器的下载目录</span>
+                      <span>{L("已开始下载，文件保存在浏览器的下载目录", "Download started — files are in your browser's download folder")}</span>
                     </div>
                   )}
                   {done.length > 0 && !busy && !downloaded && (
                     <div className="done-guide" role="status">
-                      <b>下一步</b>
-                      <span>{done.length > 1 ? `点击下方「下载全部 ZIP ↓」打包保存 ${done.length} 张图片` : "点击下方「下载结果 ↓」保存图片"}</span>
+                      <b>{L("下一步", "Next")}</b>
+                      <span>{done.length > 1 ? L(`点击下方「下载全部 ZIP ↓」打包保存 ${done.length} 张图片`, `Click “Download all as ZIP ↓” below to save ${done.length} images`) : L("点击下方「下载结果 ↓」保存图片", "Click “Download result ↓” below to save the image")}</span>
                     </div>
                   )}
                   <button
@@ -1282,7 +1286,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                     disabled={locked || !done.length}
                     onClick={() => done.length > 1 ? downloadZip() : done[0] && downloadOne(done[0])}
                   >
-                    {zipBusy ? "正在生成 ZIP…" : done.length > 1 ? "下载全部 ZIP ↓" : "下载结果 ↓"}
+                    {zipBusy ? L("正在生成 ZIP…", "Building ZIP…") : done.length > 1 ? L("下载全部 ZIP ↓", "Download all as ZIP ↓") : L("下载结果 ↓", "Download result ↓")}
                   </button>
                 </div>
               </div>
@@ -1449,15 +1453,15 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
               processAll();
             }
           }}
-          aria-label={zipBusy ? "正在打包" : done.length ? "下载结果" : "开始处理"}
+          aria-label={zipBusy ? L("正在打包", "Packing") : done.length ? L("下载结果", "Download results") : L("开始处理", "Start processing")}
         >
           {zipBusy
-            ? "打包中…"
+            ? L("打包中…", "Packing…")
             : busy
-              ? `处理中 ${Math.min(processedCount + 1, items.length)}/${items.length}`
+              ? L(`处理中 ${Math.min(processedCount + 1, items.length)}/${items.length}`, `Processing ${Math.min(processedCount + 1, items.length)}/${items.length}`)
               : done.length
-                ? "下载结果 ↓"
-                : `开始处理 →`}
+                ? L("下载结果 ↓", "Download results ↓")
+                : L(`开始处理 →`, "Start →")}
         </button>
       )}
     </main>
