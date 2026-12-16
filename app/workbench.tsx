@@ -5,6 +5,7 @@ import { useLocale } from "next-intl";
 import { absoluteUrl } from "./site-config";
 import { homeContent, type ToolId } from "./tool-content";
 import { getToolContent, getHomeContent, getTaskPages, normalizeLocale } from "./i18n-content";
+import { GUIDES } from "./guides/guide-data";
 
 type SourceItem = {
   id: string;
@@ -801,6 +802,11 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
   ];
   const activeContent = customContent || (showHomeContent ? getHomeContent(locale) : tc(activeTool));
 
+  // 与当前工具相关的图文教程（guides 为中文内容，站内所有工具页/首页通用入口）
+  const toolGuides = showHomeContent
+    ? []
+    : GUIDES.filter((g) => g.toolSlug === activeContent.slug);
+
   // 上传前轮播高亮工具卡片，提示可用的功能；上传后停止
   useEffect(() => {
     if (items.length > 0 || tools.length === 0) return;
@@ -1350,6 +1356,16 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
             ))}
           </div>
         </nav>
+        {toolGuides.length > 0 && (
+          <nav className="task-pages" aria-label={locale === "zh" ? "图片处理教程" : locale === "ko" ? "이미지 가이드" : "Image guides"}>
+            <div><span>{locale === "zh" ? "教程" : locale === "ko" ? "가이드" : "Guides"}</span><h2>{locale === "zh" ? "图文教程：怎么做" : locale === "ko" ? "단계별 가이드" : "How-to guides"}</h2></div>
+            <div>
+              {toolGuides.map((g) => (
+                <a href={`/guides/${g.slug}/`} key={g.slug}>{g.title}<span aria-hidden="true">→</span></a>
+              ))}
+            </div>
+          </nav>
+        )}
       </section>
       <footer>
         <span>Pixkit · <a href="https://md.aixuno.com">AIXUNO 旗下图片工具</a></span>
@@ -1364,7 +1380,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           <a href="https://watermark.aixuno.com/">视频去水印</a>
           <a href="https://devtools.aixuno.com/">效率工具箱</a>
         </nav>
-        <nav aria-label="站点信息"><a href={`/${locale}/about`}>关于</a><a href={`/${locale}/contact`}>联系</a><a href={`/${locale}/privacy`}>隐私</a><a href={`/${locale}/terms`}>条款</a><a href={`/${locale}/disclaimer`}>免责声明</a><a href={`/${locale}/changelog`}>更新记录</a></nav>
+        <nav aria-label="站点信息"><a href={`/${locale}/about`}>关于</a><a href={`/${locale}/contact`}>联系</a><a href={`/guides/`}>{locale === "zh" ? "教程" : locale === "ko" ? "가이드" : "Guides"}</a><a href={`/${locale}/privacy`}>隐私</a><a href={`/${locale}/terms`}>条款</a><a href={`/${locale}/disclaimer`}>免责声明</a><a href={`/${locale}/changelog`}>更新记录</a></nav>
         <span>隐私优先 · 浏览器本地处理</span>
       </footer>
       <script
