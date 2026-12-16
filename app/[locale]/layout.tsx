@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { LocaleProvider } from "@/app/i18n";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -33,12 +34,16 @@ export default async function LocaleLayout({ children, params }: Props) {
   };
 
   return (
-    <NextIntlClientProvider messages={messages}>
+    <NextIntlClientProvider locale={locale} messages={messages}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
       />
-      {children}
+      {/* SSG 首屏语言：按路由子树初始化 UI 字典（zh 中文 / 其余英文层），
+          替代默认 zh——此前 ko/ja/fr/de 页面首屏及水合后都显示中文。 */}
+      <LocaleProvider initialLocale={locale === "zh" ? "zh" : "en"}>
+        {children}
+      </LocaleProvider>
     </NextIntlClientProvider>
   );
 }

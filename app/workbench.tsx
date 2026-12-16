@@ -5,7 +5,7 @@ import { useLocale } from "next-intl";
 import { absoluteUrl } from "./site-config";
 import { homeContent, type ToolId } from "./tool-content";
 import { getToolContent, getHomeContent, getTaskPages, normalizeLocale } from "./i18n-content";
-import { GUIDES } from "./guides/guide-data";
+import { GUIDES, guideCopy } from "./guides/guide-data";
 
 type SourceItem = {
   id: string;
@@ -175,6 +175,9 @@ function triggerDownload(url: string, name: string) {
 export function ImageWorkbench({ initialTool = "format", initialFormat = "image/webp", homePage = false, pageContent }: { initialTool?: Tool; initialFormat?: Format; homePage?: boolean; pageContent?: typeof homeContent } = {}) {
   // 语言：工具卡/相关工具/切换逻辑按 locale 取内容（zh 为兜底）
   const locale = normalizeLocale(useLocale());
+  // 双语硬编码文案：zh 中文，其余语言英文（与内容层回退策略一致）
+  const isZh = locale === "zh";
+  const L = (zh: string, en: string) => (isZh ? zh : en);
   const tc = (id: ToolId) => getToolContent(id, locale);
   const [items, setItems] = useState<SourceItem[]>([]);
   const [format, setFormat] = useState<Format>(initialFormat);
@@ -940,19 +943,19 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                 className="notice-download"
                 onClick={() => done.length > 1 ? downloadZip() : done[0] && downloadOne(done[0])}
               >
-                {done.length > 1 ? "打包下载 ZIP ↓" : "下载结果 ↓"}
+                {done.length > 1 ? L("打包下载 ZIP ↓", "Download ZIP ↓") : L("下载结果 ↓", "Download result ↓")}
               </button>
             )}
-            <button type="button" onClick={() => { setNotice(null); document.title = "Pixkit 批量图片压缩转换 - 免费在线，本地处理不上传"; }} aria-label="关闭提示">×</button>
+            <button type="button" onClick={() => { setNotice(null); document.title = isZh ? "Pixkit 批量图片压缩转换 - 免费在线，本地处理不上传" : "Pixkit Batch Image Tools — Free Online, Local Processing"; }} aria-label={L("关闭提示", "Dismiss")}>×</button>
           </div>
         )}
 
         {!items.length && (
-          <div className="upload-assurance" aria-label="上传说明">
-            <span>支持批量选择</span>
-            <span>图片不上传服务器</span>
-            <span>主要格式 JPG · PNG · WebP · AVIF</span>
-            <span>可导入 BMP · ICO · SVG</span>
+          <div className="upload-assurance" aria-label={L("上传说明", "Upload notes")}>
+            <span>{L("支持批量选择", "Batch selection supported")}</span>
+            <span>{L("图片不上传服务器", "Images never leave your device")}</span>
+            <span>{L("主要格式 JPG · PNG · WebP · AVIF", "Main formats: JPG · PNG · WebP · AVIF")}</span>
+            <span>{L("可导入 BMP · ICO · SVG", "Import BMP · ICO · SVG")}</span>
           </div>
         )}
 
@@ -973,37 +976,37 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
               <div className="done-celebration" role="status">
                 <span className="done-check" aria-hidden="true"><i /></span>
                 <div className="done-copy">
-                  <strong>全部处理完成！</strong>
-                  <small>{done.length} 张图片已就绪，可以下载了</small>
+                  <strong>{L("全部处理完成！", "All done!")}</strong>
+                  <small>{L(`${done.length} 张图片已就绪，可以下载了`, `${done.length} image${done.length === 1 ? "" : "s"} ready to download`)}</small>
                 </div>
-                <button type="button" className="done-close" onClick={() => setCelebrate(false)} aria-label="关闭完成提示">×</button>
+                <button type="button" className="done-close" onClick={() => setCelebrate(false)} aria-label={L("关闭完成提示", "Dismiss")}>×</button>
               </div>
             )}
             <div className={`processing-layout tool-${activeTool}`}>
               <div className="media-column">
                 <div className="queue-head">
-                  <div><strong>{items.length} 张图片</strong><span>共 {prettyBytes(totalSize)}</span></div>
-                  <div className="status-key" aria-live="polite"><i className={`ready-dot ${busy ? "working" : done.length ? "complete" : ""}`} />{busy ? `正在处理 ${Math.min(processedCount + 1, items.length)}/${items.length}` : done.length ? `${done.length} 张已完成` : "准备就绪"}</div>
+                  <div><strong>{L(`${items.length} 张图片`, `${items.length} image${items.length === 1 ? "" : "s"}`)}</strong><span>{L("共", "Total")} {prettyBytes(totalSize)}</span></div>
+                  <div className="status-key" aria-live="polite"><i className={`ready-dot ${busy ? "working" : done.length ? "complete" : ""}`} />{busy ? L(`正在处理 ${Math.min(processedCount + 1, items.length)}/${items.length}`, `Processing ${Math.min(processedCount + 1, items.length)}/${items.length}`) : done.length ? L(`${done.length} 张已完成`, `${done.length} done`) : L("准备就绪", "Ready")}</div>
                 </div>
                 {activeTool === "crop" && activeItem ? (
                   <div className="crop-workspace">
-                    <div className="crop-command-bar" aria-label="当前图片操作">
-                      <button type="button" disabled={locked || activeIndex <= 0} onClick={() => moveCropItem(-1)} aria-label="上一张图片">←</button>
-                      <button type="button" disabled={locked || activeIndex >= items.length - 1} onClick={() => moveCropItem(1)} aria-label="下一张图片">→</button>
+                    <div className="crop-command-bar" aria-label={L("当前图片操作", "Current image actions")}>
+                      <button type="button" disabled={locked || activeIndex <= 0} onClick={() => moveCropItem(-1)} aria-label={L("上一张图片", "Previous image")}>←</button>
+                      <button type="button" disabled={locked || activeIndex >= items.length - 1} onClick={() => moveCropItem(1)} aria-label={L("下一张图片", "Next image")}>→</button>
                       <span>{activeIndex + 1} / {items.length}</span>
-                      <button type="button" className="danger" disabled={locked} onClick={() => removeItem(activeItem.id)} aria-label="删除当前图片">🗑</button>
-                      <button type="button" className="add" disabled={locked} onClick={() => inputRef.current?.click()} aria-label="继续添加图片">＋</button>
+                      <button type="button" className="danger" disabled={locked} onClick={() => removeItem(activeItem.id)} aria-label={L("删除当前图片", "Remove current image")}>🗑</button>
+                      <button type="button" className="add" disabled={locked} onClick={() => inputRef.current?.click()} aria-label={L("继续添加图片", "Add more images")}>＋</button>
                     </div>
                     <div className="crop-canvas-layout">
                       <div className="crop-thumb-rail" aria-label="图片列表">
-                        {items.map((item, index) => (
-                          <button
-                            type="button"
-                            key={item.id}
-                            className={item.id === activeItem.id ? "active" : ""}
-                            onClick={() => selectCropItem(item.id)}
-                            aria-label={`编辑第 ${index + 1} 张：${item.file.name}`}
-                          >
+                         {items.map((item, index) => (
+                           <button
+                             type="button"
+                             key={item.id}
+                             className={item.id === activeItem.id ? "active" : ""}
+                             onClick={() => selectCropItem(item.id)}
+                             aria-label={L(`编辑第 ${index + 1} 张：${item.file.name}`, `Edit image ${index + 1}: ${item.file.name}`)}
+                           >
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src={item.resultUrl || item.url} alt="" />
                             <span>{index + 1}</span>
@@ -1040,7 +1043,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                             <strong>{activeItem.outputName || activeItem.file.name}</strong>
                             <span>{activeItem.width} × {activeItem.height} → {outputDimensions(activeItem).width} × {outputDimensions(activeItem).height}</span>
                           </div>
-                          {activeItem.status === "done" && <button type="button" onClick={() => downloadOne(activeItem)}>下载当前图片 ↓</button>}
+                          {activeItem.status === "done" && <button type="button" onClick={() => downloadOne(activeItem)}>{L("下载当前图片 ↓", "Download this image ↓")}</button>}
                         </footer>
                       </article>
                     </div>
@@ -1075,19 +1078,19 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                             />
                           )}
                           {activeTool === "brand" && watermark.trim() && !item.resultUrl && <span className="watermark-preview">{watermark.trim()}</span>}
-                          <button disabled={locked} onClick={() => removeItem(item.id)} aria-label={`删除 ${item.file.name}`}>×</button>
+                          <button disabled={locked} onClick={() => removeItem(item.id)} aria-label={L(`删除 ${item.file.name}`, `Remove ${item.file.name}`)}>×</button>
                           <span className={`card-status ${item.status}`}>
-                            {item.status === "ready" && "待处理"}
-                            {item.status === "working" && "处理中"}
-                            {item.status === "done" && "已完成"}
-                            {item.status === "error" && "失败"}
+                            {item.status === "ready" && L("待处理", "Queued")}
+                            {item.status === "working" && L("处理中", "Processing")}
+                            {item.status === "done" && L("已完成", "Done")}
+                            {item.status === "error" && L("失败", "Failed")}
                           </span>
                         </div>
                         <div className="card-meta">
                           <strong title={item.outputName || item.file.name}>{item.outputName || item.file.name}</strong>
                           <span>{displayWidth} × {displayHeight}{willResize ? ` → ${predicted.width} × ${predicted.height}` : ""} · {prettyBytes(item.result?.size || item.file.size)}</span>
                           {item.message && <small className="error-message">{item.message}</small>}
-                          {item.status === "done" && <button className="text-button" disabled={locked} onClick={() => downloadOne(item)}>单张下载 ↓</button>}
+                          {item.status === "done" && <button className="text-button" disabled={locked} onClick={() => downloadOne(item)}>{L("单张下载 ↓", "Download ↓")}</button>}
                         </div>
                       </article>
                     );
@@ -1100,7 +1103,7 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
                 <div className="editor-panel" key={activeTool}>
                   <div className="editor-panel-head">
                     <div><span className="step">02</span><div><h2>{tools.find((tool) => tool.id === activeTool)?.title}</h2><p>{tools.find((tool) => tool.id === activeTool)?.description}</p></div></div>
-                    <span>{activeTool === "crop" ? `正在编辑 ${Math.max(1, activeIndex + 1)}/${items.length}` : "应用到全部图片"}</span>
+                    <span>{activeTool === "crop" ? L(`正在编辑 ${Math.max(1, activeIndex + 1)}/${items.length}`, `Editing ${Math.max(1, activeIndex + 1)}/${items.length}`) : L("应用到全部图片", "Apply to all images")}</span>
                   </div>
 
                 <fieldset className="settings-fieldset" disabled={locked}>
@@ -1289,31 +1292,31 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
       </section>
       </section>
 
-      <section className="tool-shot" aria-label="批量处理界面预览"><div className="tool-shot-inner"><img src="/batch-interface.webp" alt="批量处理界面：五张图片同时导入，显示各自的尺寸与体积，以及压缩后的总体积" width="2368" height="1568" loading="lazy" decoding="async" /><p>一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。</p></div></section>
+      <section className="tool-shot" aria-label={L("批量处理界面预览", "Batch workspace preview")}><div className="tool-shot-inner"><img src="/batch-interface.webp" alt={L("批量处理界面：五张图片同时导入，显示各自的尺寸与体积，以及压缩后的总体积", "Batch workspace: five images imported at once, each showing its dimensions and size, with the total after compression")} width="2368" height="1568" loading="lazy" decoding="async" /><p>{L("一次导入多张图片，每张的尺寸和体积都能看到，压缩前后对比一目了然。", "Import many images at once — every size and dimension is visible, with before/after compression at a glance.")}</p></div></section>
 
-      <section className="brand-story" aria-label="Pixkit 本地图片处理">
+      <section className="brand-story" aria-label={L("Pixkit 本地图片处理", "Pixkit local image processing")}>
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/og.png" alt="Pixkit 批量图片本地处理流程" />
+          <img src="/og.png" alt={L("Pixkit 批量图片本地处理流程", "Pixkit local batch image workflow")} />
         </div>
         <article>
           <span>LOCAL-FIRST IMAGE WORKSPACE</span>
-          <h2>图片留在设备里，<br />处理速度留给你。</h2>
-          <p>转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。</p>
-          <ul><li>批量处理</li><li>原图不修改</li><li>结果打包下载</li></ul>
+          <h2>{L("图片留在设备里，", "Images stay on your device,")}<br />{L("处理速度留给你。", "speed stays with you.")}</h2>
+          <p>{L("转换、压缩、调整尺寸与裁剪都在当前浏览器中完成。无需等待上传，也不会改变原始图片。", "Convert, compress, resize and crop — all inside your current browser. No upload waits, and originals are never modified.")}</p>
+          <ul><li>{L("批量处理", "Batch processing")}</li><li>{L("原图不修改", "Originals untouched")}</li><li>{L("结果打包下载", "ZIP download")}</li></ul>
         </article>
       </section>
 
       <section className="features" id="features">
-        <div><span>100%</span><strong>本地处理</strong><p>图片只存在于你的设备，不经过服务器。</p></div>
-        <div><span>5项</span><strong>核心工具</strong><p>每次专注一个处理任务，参数和结果不会互相混用。</p></div>
-        <div><span>∞</span><strong>不限次数</strong><p>无需注册，打开网页就能使用。</p></div>
+        <div><span>100%</span><strong>{L("本地处理", "Local processing")}</strong><p>{L("图片只存在于你的设备，不经过服务器。", "Images live only on your device — nothing passes through a server.")}</p></div>
+        <div><span>{L("5项", "5 tools")}</span><strong>{L("核心工具", "Core tools")}</strong><p>{L("每次专注一个处理任务，参数和结果不会互相混用。", "One focused task at a time — settings and results never mix.")}</p></div>
+        <div><span>∞</span><strong>{L("不限次数", "Unlimited runs")}</strong><p>{L("无需注册，打开网页就能使用。", "No sign-up — open the page and start working.")}</p></div>
       </section>
       <section className="home-guide" aria-labelledby="how-pixkit-works">
         <div className="guide-heading">
           <span>HOW IT WORKS</span>
-          <h2 id="how-pixkit-works">三步完成批量图片处理</h2>
-          <p>所有步骤都在当前浏览器完成，原图不会被修改。</p>
+          <h2 id="how-pixkit-works">{L("三步完成批量图片处理", "Batch-process images in three steps")}</h2>
+          <p>{L("所有步骤都在当前浏览器完成，原图不会被修改。", "Every step runs in your current browser; originals are never modified.")}</p>
         </div>
         <div className="guide-grid">
           {activeContent.steps.map((item, index) => (
@@ -1321,13 +1324,13 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
           ))}
         </div>
         <div className="format-strip">
-          <strong>主要输出格式</strong><span>JPG</span><span>PNG</span><span>WebP</span><span>AVIF</span>
-          <small>另可导入 BMP、ICO、SVG 并转换</small>
+          <strong>{L("主要输出格式", "Main output formats")}</strong><span>JPG</span><span>PNG</span><span>WebP</span><span>AVIF</span>
+          <small>{L("另可导入 BMP、ICO、SVG 并转换", "BMP, ICO and SVG can also be imported and converted")}</small>
         </div>
       </section>
       <section className="seo-content" aria-labelledby="about-pixkit">
         <div className="seo-lead">
-          <span>{activeContent.title}指南</span>
+          <span>{isZh ? `${activeContent.title}指南` : `${activeContent.title} guide`}</span>
           <h2 id="about-pixkit">{activeContent.aboutTitle}</h2>
           <p>{activeContent.aboutText}</p>
         </div>
@@ -1361,27 +1364,27 @@ export function ImageWorkbench({ initialTool = "format", initialFormat = "image/
             <div><span>{locale === "zh" ? "教程" : locale === "ko" ? "가이드" : "Guides"}</span><h2>{locale === "zh" ? "图文教程：怎么做" : locale === "ko" ? "단계별 가이드" : "How-to guides"}</h2></div>
             <div>
               {toolGuides.map((g) => (
-                <a href={`/guides/${g.slug}/`} key={g.slug}>{g.title}<span aria-hidden="true">→</span></a>
+                <a href={`/${locale}/guides/${g.slug}/`} key={g.slug}>{guideCopy(g, locale).title}<span aria-hidden="true">→</span></a>
               ))}
             </div>
           </nav>
         )}
       </section>
       <footer>
-        <span>Pixkit · <a href="https://md.aixuno.com">AIXUNO 旗下图片工具</a></span>
-        <nav aria-label="Aixuno 站群">
-          <a href="https://md.aixuno.com/">Markdown 转换</a>
-          <a href="https://compress.aixuno.com/">文件压缩</a>
-          <a href="https://pdf.aixuno.com/">PDF 工具</a>
-          <a href="https://bg.aixuno.com/">AI 抠图</a>
-          <a href="https://scan.aixuno.com/">文档扫描</a>
-          <a href="https://aixuno.com/">证件照制作</a>
-          <a href="https://restore.aixuno.com/">老照片修复</a>
-          <a href="https://watermark.aixuno.com/">视频去水印</a>
-          <a href="https://devtools.aixuno.com/">效率工具箱</a>
+        <span>Pixkit · <a href="https://md.aixuno.com">{L("AIXUNO 旗下图片工具", "AIXUNO image toolkit")}</a></span>
+        <nav aria-label="Aixuno">
+          <a href="https://md.aixuno.com/">{L("Markdown 转换", "Markdown")}</a>
+          <a href="https://compress.aixuno.com/">{L("文件压缩", "File Compress")}</a>
+          <a href="https://pdf.aixuno.com/">{L("PDF 工具", "PDF Tools")}</a>
+          <a href="https://bg.aixuno.com/">{L("AI 抠图", "AI Cutout")}</a>
+          <a href="https://scan.aixuno.com/">{L("文档扫描", "Document Scan")}</a>
+          <a href="https://aixuno.com/">{L("证件照制作", "ID Photo")}</a>
+          <a href="https://restore.aixuno.com/">{L("老照片修复", "Photo Restore")}</a>
+          <a href="https://watermark.aixuno.com/">{L("视频去水印", "Watermark Remover")}</a>
+          <a href="https://devtools.aixuno.com/">{L("效率工具箱", "Devtools")}</a>
         </nav>
-        <nav aria-label="站点信息"><a href={`/${locale}/about`}>关于</a><a href={`/${locale}/contact`}>联系</a><a href={`/guides/`}>{locale === "zh" ? "教程" : locale === "ko" ? "가이드" : "Guides"}</a><a href={`/${locale}/privacy`}>隐私</a><a href={`/${locale}/terms`}>条款</a><a href={`/${locale}/disclaimer`}>免责声明</a><a href={`/${locale}/changelog`}>更新记录</a></nav>
-        <span>隐私优先 · 浏览器本地处理</span>
+        <nav aria-label={L("站点信息", "Site")}><a href={`/${locale}/about`}>{L("关于", "About")}</a><a href={`/${locale}/contact`}>{L("联系", "Contact")}</a><a href={`/guides/`}>{locale === "zh" ? "教程" : locale === "ko" ? "가이드" : "Guides"}</a><a href={`/${locale}/privacy`}>{L("隐私", "Privacy")}</a><a href={`/${locale}/terms`}>{L("条款", "Terms")}</a><a href={`/${locale}/disclaimer`}>{L("免责声明", "Disclaimer")}</a><a href={`/${locale}/changelog`}>{L("更新记录", "Changelog")}</a></nav>
+        <span>{L("隐私优先 · 浏览器本地处理", "Privacy first · processed locally in your browser")}</span>
       </footer>
       <script
         type="application/ld+json"

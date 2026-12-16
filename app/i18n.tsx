@@ -441,10 +441,31 @@ const LocaleContext = createContext<I18nValue>({
   t: (key) => DICT.zh[key],
 });
 
-export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("zh");
+export function LocaleProvider({
+  children,
+  initialLocale,
+}: {
+  children: ReactNode;
+  /**
+   * 服务端渲染语言：由 [locale]/layout 按路由子树传入（zh → "zh"，
+   * 其余语言 UI 走英文层）。不传时保持 "zh"（root 布局外的页面）。
+   */
+  initialLocale?: Locale;
+}) {
+  const [locale, setLocaleState] = useState<Locale>(initialLocale ?? "zh");
 
   useEffect(() => {
+    // URL 语言子树优先：/ko/ /ja/ /fr/ /de/ 的 UI 固定英文层，
+    // /zh/ /en/ 就地切换；localStorage 仅在无语言前缀的路径上生效。
+    const seg = window.location.pathname.replace(/^\/+/, "").split("/")[0];
+    if (seg === "zh" || seg === "en") {
+      setLocaleState(seg);
+      return;
+    }
+    if (seg === "ko" || seg === "ja" || seg === "fr" || seg === "de") {
+      setLocaleState("en");
+      return;
+    }
     try {
       const saved = localStorage.getItem(LOCALE_KEY) as Locale | null;
       if (saved === "en" || saved === "zh") {

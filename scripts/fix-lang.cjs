@@ -138,6 +138,28 @@ console.log(`fix-lang: ${noindexed} untranslated (en-clone) pages marked noindex
 // language page. fix-lang rewrites them per subtree (the SiteNetwork labels
 // and dropzone aria are a small fixed set — full DICT locales land later).
 const NETWORK_MAP = {
+  en: {
+    "Aixuno 产品线": "Aixuno products",
+    "图片上传区域，按回车选择图片或将文件拖入": "Image drop zone: press Enter to choose images or drop files here",
+    "分享这篇内容": "Share this content",
+    "复制链接": "Copy link",
+    "已复制": "Copied",
+    "分享到 X": "Share on X",
+    "分享到微博": "Share on Weibo",
+    "微博": "Weibo",
+    "Markdown 转换": "Markdown",
+    "Pixkit 图片批量处理": "Pixkit Image Tools",
+    "文件压缩": "File Compress",
+    "PDF 工具": "PDF Tools",
+    "AI 抠图": "AI Cutout",
+    "文档扫描": "Document Scan",
+    "证件照制作": "ID Photo",
+    "老照片修复": "Photo Restore",
+    "视频去水印": "Watermark Remover",
+    "效率工具箱": "Devtools",
+    "邮件反馈": "Email feedback",
+    "隐私说明": "Privacy",
+  },
   ja: {
     "Aixuno 产品线": "Aixuno ツール群",
     "图片上传区域，按回车选择图片或将文件拖入": "画像アップロード領域：Enter キーで画像を選択、またはファイルをドロップ",
