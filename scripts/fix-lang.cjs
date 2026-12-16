@@ -132,3 +132,99 @@ for (const dir of NOINDEX_DIRS) {
   });
 }
 console.log(`fix-lang: ${noindexed} untranslated (en-clone) pages marked noindex`);
+
+// Site-network bar + misc UI: SSG renders the client DICT with its default
+// zh locale, so the site bar and a few aria labels come out Chinese on every
+// language page. fix-lang rewrites them per subtree (the SiteNetwork labels
+// and dropzone aria are a small fixed set — full DICT locales land later).
+const NETWORK_MAP = {
+  ja: {
+    "Aixuno 产品线": "Aixuno ツール群",
+    "图片上传区域，按回车选择图片或将文件拖入": "画像アップロード領域：Enter キーで画像を選択、またはファイルをドロップ",
+    "Markdown 转换": "Markdown 変換",
+    "Pixkit 图片批量处理": "Pixkit 画像ツール",
+    "文件压缩": "ファイル圧縮",
+    "PDF 工具": "PDF ツール",
+    "AI 抠图": "AI 背景除去",
+    "文档扫描": "ドキュメントスキャン",
+    "证件照制作": "証明写真",
+    "老照片修复": "写真復元",
+    "视频去水印": "ウォーターマーク削除",
+    "效率工具箱": "効率ツールボックス",
+    "邮件反馈": "メールフィードバック",
+    "隐私说明": "プライバシー",
+  },
+  ko: {
+    "Aixuno 产品线": "Aixuno 도구 모음",
+    "图片上传区域，按回车选择图片或将文件拖入": "이미지 업로드 영역: Enter 키로 이미지 선택 또는 파일 끌어다 놓기",
+    "Markdown 转换": "마크다운 변환",
+    "Pixkit 图片批量处理": "Pixkit 이미지 도구",
+    "文件压缩": "파일 압축",
+    "PDF 工具": "PDF 도구",
+    "AI 抠图": "AI 배경 제거",
+    "文档扫描": "문서 스캔",
+    "证件照制作": "증명사진",
+    "老照片修复": "옛날사진 복원",
+    "视频去水印": "영상 워터마크 제거",
+    "效率工具箱": "효율 도구상자",
+    "邮件反馈": "이메일 피드백",
+    "隐私说明": "개인정보",
+  },
+  fr: {
+    "Aixuno 产品线": "Produits Aixuno",
+    "图片上传区域，按回车选择图片或将文件拖入": "Zone d’import d’images : Entrée pour choisir des images ou déposez des fichiers ici",
+    "Markdown 转换": "Convertisseur Markdown",
+    "Pixkit 图片批量处理": "Outils image Pixkit",
+    "文件压缩": "Compression de fichiers",
+    "PDF 工具": "Outils PDF",
+    "AI 抠图": "Détourage IA",
+    "文档扫描": "Scan de documents",
+    "证件照制作": "Photo d’identité",
+    "老照片修复": "Restauration photo",
+    "视频去水印": "Suppression de filigrane",
+    "效率工具箱": "Utilitaires dev",
+    "邮件反馈": "Retours par e-mail",
+    "隐私说明": "Confidentialité",
+  },
+  de: {
+    "Aixuno 产品线": "Aixuno-Produkte",
+    "图片上传区域，按回车选择图片或将文件拖入": "Bild-Upload-Bereich: Enter zum Auswählen oder Dateien hier hineinziehen",
+    "Markdown 转换": "Markdown-Konverter",
+    "Pixkit 图片批量处理": "Pixkit Bild-Tools",
+    "文件压缩": "Dateikomprimierung",
+    "PDF 工具": "PDF-Tools",
+    "AI 抠图": "KI-Freisteller",
+    "文档扫描": "Dokument-Scan",
+    "证件照制作": "ID-Foto",
+    "老照片修复": "Fotorestaurierung",
+    "视频去水印": "Wasserzeichen-Entfernung",
+    "效率工具箱": "Dev-Werkzeuge",
+    "邮件反馈": "E-Mail-Feedback",
+    "隐私说明": "Datenschutz",
+  },
+};
+
+let retagged = 0;
+for (const [lang, map] of Object.entries(NETWORK_MAP)) {
+  const subtree = path.join(OUT, lang);
+  if (!fs.existsSync(subtree)) continue;
+  let count = 0;
+  walk(subtree, (file) => {
+    if (!file.endsWith(".html")) return;
+    let html = fs.readFileSync(file, "utf8");
+    let changed = false;
+    for (const [zh, target] of Object.entries(map)) {
+      if (html.includes(zh)) {
+        html = html.split(zh).join(target);
+        changed = true;
+      }
+    }
+    if (changed) {
+      fs.writeFileSync(file, html);
+      count++;
+    }
+  });
+  retagged += count;
+  console.log(`fix-lang: ${count} ${lang} pages re-labeled (site bar/UI)`);
+}
+console.log(`fix-lang: site-bar/UI relabel done (${retagged} pages)`);
