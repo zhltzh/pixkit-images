@@ -65,20 +65,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // 教程页（中文内容，无语言变体，不参与 hreflang 互指）
-  entries.push({
-    url: absoluteUrl(`${GUIDE_LIST_PATH}/`),
-    lastModified,
-    changeFrequency: "weekly" as const,
-    priority: 0.8,
-  });
-  for (const guide of GUIDES) {
+  // 教程页（zh 中文正文，其余语言英文正文；zh/en 全译收录，回退语言不重复提交）
+  const guideLocales = ["zh", "en"] as const;
+  for (const locale of guideLocales) {
     entries.push({
-      url: absoluteUrl(`${GUIDE_LIST_PATH}/${guide.slug}/`),
-      lastModified: new Date(guide.dateModified + "T00:00:00+08:00"),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
+      url: absoluteUrl(`/${locale}${GUIDE_LIST_PATH}/`),
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+      alternates: { languages: languages(GUIDE_LIST_PATH) },
     });
+  }
+  for (const guide of GUIDES) {
+    for (const locale of guideLocales) {
+      entries.push({
+        url: absoluteUrl(`/${locale}${GUIDE_LIST_PATH}/${guide.slug}/`),
+        lastModified: new Date(guide.dateModified + "T00:00:00+08:00"),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        alternates: { languages: languages(`${GUIDE_LIST_PATH}/${guide.slug}`) },
+      });
+    }
   }
 
   return entries;

@@ -106,8 +106,9 @@ console.log(`fix-lang: done (${total} pages)`);
 
 // ja/fr/de pages are still English clones (no translated copy yet) — mark
 // them noindex so search engines never index English descriptions under
-// ja/fr/de URLs. Remove this block once real translations land.
-const NOINDEX_DIRS = ["ja", "fr", "de"];
+// non-English URLs. ko has real Korean tool pages, but ko/guides renders the
+// English body layer, so that subtree is marked too.
+const NOINDEX_DIRS = ["ja", "fr", "de", "ko/guides"];
 const markNoindex = (html) => {
   if (/<meta\s+name="robots"\s+content="noindex/.test(html)) return html;
   const noindexTag = '<meta name="robots" content="noindex, follow"/>';

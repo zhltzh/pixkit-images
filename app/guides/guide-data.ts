@@ -4,11 +4,11 @@
  */
 export interface GuideMeta {
   slug: string;
-  /** 页面 H1 与 metadata title（不含站点后缀） */
+  /** 页面 H1 与 metadata title（不含站点后缀）——zh */
   title: string;
-  /** meta description，150 字以内 */
+  /** meta description，150 字以内——zh */
   description: string;
-  /** 列表页卡片摘要 */
+  /** 列表页卡片摘要——zh */
   summary: string;
   /** 对应站内工具 slug */
   toolSlug: string;
@@ -17,6 +17,13 @@ export interface GuideMeta {
   related: string[];
   datePublished: string;
   dateModified: string;
+  /** 英文版元数据：非 zh 路由使用（ko/ja/fr/de 亦回退到此层） */
+  en: {
+    title: string;
+    description: string;
+    summary: string;
+    toolName: string;
+  };
 }
 
 export const GUIDE_LIST_PATH = "/guides";
@@ -36,6 +43,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["compress-image-to-200kb", "crop-images-to-square", "jpg-png-webp-conversion"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to batch-resize images: unify 50 widths in one pass",
+      description:
+        "Dozens of images with mismatched widths? This guide covers choosing a target width, keeping the aspect ratio undistorted, and batch-resizing everything in your browser with a ZIP download — all locally, nothing uploaded.",
+      summary: "Pick the target width, keep proportions intact — 50 images done in one run.",
+      toolName: "Batch Resize",
+    },
   },
   {
     slug: "compress-image-to-200kb",
@@ -48,6 +62,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["batch-resize-images", "jpg-png-webp-conversion", "add-watermark-to-images"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to compress images under 200KB — try this order",
+      description:
+        "Upload portals demanding images under 200KB? Here's how to tune quality and format, why PNG barely compresses, and the resize-then-reformat fallback order when the first pass isn't enough.",
+      summary: "From quality settings to resizing — the order that gets files under 200KB.",
+      toolName: "Batch Compress",
+    },
   },
   {
     slug: "jpg-png-webp-conversion",
@@ -60,6 +81,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["compress-image-to-200kb", "batch-resize-images", "crop-images-to-square"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "JPG, PNG or WebP? A batch format-conversion guide",
+      description:
+        "Photos, transparent assets or web graphics — which format fits? A comparison of JPG, PNG and WebP across transparency, file size and compatibility, plus step-by-step batch conversion, locally in your browser.",
+      summary: "Compare transparency, size and compatibility — pick the format, then batch-convert.",
+      toolName: "Format Converter",
+    },
   },
   {
     slug: "crop-images-to-square",
@@ -72,6 +100,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["batch-resize-images", "add-watermark-to-images", "compress-image-to-200kb"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to crop images to 1:1 squares in batch",
+      description:
+        "Product shots, avatars and covers all need consistent ratios? How to choose between 1:1, 4:3 and 16:9, use the nine anchor positions, and avoid cutting off the subject when cropping in bulk — locally in your browser.",
+      summary: "Nine-point anchoring keeps the subject safe; unify 1:1 and 16:9 in one run.",
+      toolName: "Crop & Rotate",
+    },
   },
   {
     slug: "add-watermark-to-images",
@@ -84,6 +119,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["batch-rename-images", "batch-resize-images", "compress-image-to-200kb"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to batch-watermark images: text and brand logo",
+      description:
+        "Add text or logo watermarks to stop images from being forwarded freely. Position, size and opacity explained, plus the exact steps to apply one watermark across an entire batch — free, nothing uploaded.",
+      summary: "Bottom-right text or top-right logo — one setting applied to every image.",
+      toolName: "Watermark & Rename",
+    },
   },
   {
     slug: "batch-rename-images",
@@ -96,6 +138,13 @@ export const GUIDES: GuideMeta[] = [
     related: ["add-watermark-to-images", "batch-resize-images", "crop-images-to-square"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to batch-rename images with a prefix and sequence numbers",
+      description:
+        "Messy filenames across product photos, albums and deliverables? Rename everything with one prefix plus ordered numbers — sort criteria, illegal-character handling and how originals stay untouched.",
+      summary: "One prefix plus 01, 02… — the import order becomes the naming order.",
+      toolName: "Watermark & Rename",
+    },
   },
 ];
 
@@ -103,6 +152,17 @@ export function getGuideBySlug(slug: string) {
   return GUIDES.find((guide) => guide.slug === slug);
 }
 
-export function guideUrl(slug: string) {
-  return `/guides/${slug}/`;
+/** locale-aware 文案访问：zh 用正主字段，其余（en/ja/fr/de/ko）用 en 层 */
+export function guideCopy(guide: GuideMeta, locale: string) {
+  const isZh = locale === "zh";
+  return {
+    title: isZh ? guide.title : guide.en.title,
+    description: isZh ? guide.description : guide.en.description,
+    summary: isZh ? guide.summary : guide.en.summary,
+    toolName: isZh ? guide.toolName : guide.en.toolName,
+  };
+}
+
+export function guideUrl(locale: string, slug: string) {
+  return `/${locale}/guides/${slug}/`;
 }
