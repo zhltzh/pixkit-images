@@ -42,18 +42,33 @@ export function SiteNetwork({ brand }: { brand?: { href: string; mark: string; l
     <nav aria-label="Aixuno 产品线" className="border-b border-gray-200 bg-white">
       <div className="mx-auto flex max-w-[1216px] items-center gap-1 overflow-x-auto px-4 py-1 sm:px-6 lg:px-8">
         {brand ? (
-          <a
-            href={brandHref}
-            aria-label={brand.label}
-            className="mr-2 flex shrink-0 items-center gap-1.5 pr-3 border-r border-gray-200"
-          >
-            <span className="brand-mark">{brand.mark}</span>
-            <span className="text-[17px] font-extrabold tracking-tight text-gray-900">{brand.label}</span>
-          </a>
+          <>
+            <a
+              href="https://aixuno.com/"
+              aria-label="Aixuno"
+              title="Aixuno"
+              className="mr-1 flex shrink-0 items-center rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-blue-600 transition-colors"
+            >
+              Aixuno
+            </a>
+            <a
+              href={brandHref}
+              aria-label={brand.label}
+              className="mr-2 flex shrink-0 items-center gap-1.5 pr-3 border-r border-gray-200"
+            >
+              <span className="brand-mark">{brand.mark}</span>
+              <span className="text-[17px] font-extrabold tracking-tight text-gray-900">{brand.label}</span>
+            </a>
+          </>
         ) : (
-          <span className="mr-1 shrink-0 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+          <a
+            href="https://aixuno.com/"
+            aria-label="Aixuno"
+            title="Aixuno"
+            className="mr-1 shrink-0 text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-blue-600 transition-colors"
+          >
             Aixuno
-          </span>
+          </a>
         )}
         {SITES.map((site) => {
           const isCurrent = site.id === CURRENT;
