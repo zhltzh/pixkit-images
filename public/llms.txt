@@ -15,19 +15,19 @@
 
 ## Tools
 
-- Image format converter: https://image.aixuno.com/en/image-format-converter/
-- Batch image compressor: https://image.aixuno.com/en/batch-image-compressor/
-- Batch image resizer: https://image.aixuno.com/en/batch-image-resizer/
-- Batch crop and rotate: https://image.aixuno.com/en/batch-image-crop-rotate/
-- Batch watermark and rename: https://image.aixuno.com/en/batch-image-watermark-rename/
-- Compress JPG: https://image.aixuno.com/en/compress-jpg/
-- Crop to square: https://image.aixuno.com/en/crop-image-square/
-- JPG to PNG: https://image.aixuno.com/en/jpg-to-png/
-- JPG to WebP: https://image.aixuno.com/en/jpg-to-webp/
-- PNG to JPG: https://image.aixuno.com/en/png-to-jpg/
-- PNG to WebP: https://image.aixuno.com/en/png-to-webp/
-- WebP to JPG: https://image.aixuno.com/en/webp-to-jpg/
-- WebP to PNG: https://image.aixuno.com/en/webp-to-png/
+- Image format converter: https://image.aixuno.com/en/tools/image-format-converter/
+- Batch image compressor: https://image.aixuno.com/en/tools/batch-image-compressor/
+- Batch image resizer: https://image.aixuno.com/en/tools/batch-image-resizer/
+- Batch crop and rotate: https://image.aixuno.com/en/tools/batch-image-crop-rotate/
+- Batch watermark and rename: https://image.aixuno.com/en/tools/batch-image-watermark-rename/
+- Compress JPG: https://image.aixuno.com/en/tools/compress-jpg/
+- Crop to square: https://image.aixuno.com/en/tools/crop-image-square/
+- JPG to PNG: https://image.aixuno.com/en/tools/jpg-to-png/
+- JPG to WebP: https://image.aixuno.com/en/tools/jpg-to-webp/
+- PNG to JPG: https://image.aixuno.com/en/tools/png-to-jpg/
+- PNG to WebP: https://image.aixuno.com/en/tools/png-to-webp/
+- WebP to JPG: https://image.aixuno.com/en/tools/webp-to-jpg/
+- WebP to PNG: https://image.aixuno.com/en/tools/webp-to-png/
 
 ## Key facts
 

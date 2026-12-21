@@ -3,7 +3,7 @@
 // Checks per page (404 and noindex pages skipped):
 //   title 5..70 chars | description 25..160 chars | exactly one <h1>
 //   exactly one canonical | index pages must have og:image
-import { readFileSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join, isAbsolute, resolve } from 'node:path'
 
 const target = process.argv[2] || '.'
@@ -55,6 +55,31 @@ const walk = (dir) => {
 }
 
 walk(root)
+
+// --- llms.txt / llms-full.txt internal link guard (offline) ---
+// Every https://image.aixuno.com/... link must map to an exported file in the
+// same directory. Tool pages live under /<locale>/tools/<slug>/, so a stale
+// /<locale>/<slug>/ entry (18.12 incident: 13 dead links) fails the build.
+for (const name of ['llms.txt', 'llms-full.txt']) {
+  const llmsFile = join(root, name)
+  if (!existsSync(llmsFile)) continue
+  const txt = readFileSync(llmsFile, 'utf8')
+  const urls = [...new Set([...txt.matchAll(/https?:\/\/[^\s)\]"'<>]+/g)].map((m) => m[0].replace(/[.,;:]+$/, '')))]
+  let checked = 0
+  for (const u of urls) {
+    let url
+    try { url = new URL(u) } catch { continue }
+    if (!/(^|\.)image\.aixuno\.com$/.test(url.hostname)) continue
+    const p = decodeURIComponent(url.pathname)
+    if (p === '/llms.txt' || p === '/llms-full.txt') continue
+    const dir = p.endsWith('/') ? p : p + '/'
+    const candidates = [join(root, p, 'index.html'), join(root, dir, 'index.html'), join(root, p), join(root, p + '.html')]
+    checked++
+    if (!candidates.some((c) => existsSync(c) && statSync(c).isFile())) bad(`${name}: dead internal link ${u}`)
+  }
+  if (checked) console.log(`llms-lint checked ${checked} links in ${name}`)
+}
+
 console.log(`seo-lint checked ${pages} pages in ${root}`)
 if (errors) { console.error(`FAILED: ${errors} violation(s)`); process.exit(1) }
 console.log('OK: all pages pass title/description/h1/canonical/og-image rules')
